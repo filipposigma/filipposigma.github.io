@@ -224,3 +224,6 @@ main{flex:1}
 body.about-page{--bg:#702DFF;background:#702DFF}
 .about-card{background:#702DFF;color:#fff}
 .about-card a,.ac-name,.ac-close{color:#fff}
+
+/* Homepage category words: five spaces apart */
+.cats{column-gap:1.25em}
