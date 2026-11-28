@@ -147,3 +147,11 @@ main{flex:1}
  .cs-story{grid-template-columns:1fr 1fr;column-gap:20px}
  .cs-story .col:first-child{padding-right:0}
 }
+
+/* Intro text 22/25 in columns 2-6; small info lines 14/16 */
+.cs-meta{font-size:14px;line-height:16px}
+@media(min-width:768px){
+ .cs-lead{font-size:22px;line-height:25px;letter-spacing:-.26px;margin-top:30px}
+ .cs-lead p{max-width:calc(70vw - 34px)}
+ .cs-meta{font-size:14px;line-height:16px;margin-top:55px}
+}
