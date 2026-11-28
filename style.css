@@ -249,3 +249,5 @@ body.about-page{--bg:#702DFF;background:#702DFF}
 .site-head a{color:inherit}
 .cs-cats{color:#fff;mix-blend-mode:difference}
 body.about-page .site-head{mix-blend-mode:normal}
+/* Header always visible (no hide on scroll) */
+.site-head,.site-head.hide{transform:none!important}
