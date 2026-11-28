@@ -135,3 +135,15 @@ main{flex:1}
 .site-head a,.site-head a:focus,.site-head a:active,.ac-name,.ac-close{outline:0;border:0;-webkit-tap-highlight-color:transparent}
 .card .cap{font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400}
 .cards.proj .cap{letter-spacing:-.26px}
+
+/* Project pages (desktop): content sits in columns 2 to 9 of the 10-column grid */
+@media(min-width:768px){
+ .cs-hero{margin-left:calc(18px + 10%);margin-right:calc(18px + 10%)}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:calc(18px + 10%);padding-right:calc(18px + 10%)}
+ .cs-lead p.clamp{display:block;overflow:visible;-webkit-line-clamp:unset}
+ .cs-lead p.clamp br{display:inline}
+ .cs-lead .more{display:none}
+ .pair{margin-left:auto;margin-right:auto;width:80.42%;gap:20px}
+ .cs-story{grid-template-columns:1fr 1fr;column-gap:20px}
+ .cs-story .col:first-child{padding-right:0}
+}
