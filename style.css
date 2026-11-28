@@ -192,15 +192,3 @@ main{flex:1}
  .cs-lead p.clamp br{display:inline}
  .cs-lead .more{display:none}
 }
-
-/* About page: bio 22/25, contact column 16/18 */
-.about-card{font-size:22px;line-height:25px;letter-spacing:-.26px}
-.ac-right{font-size:16px;line-height:18px;letter-spacing:0}
-.ac-right section{margin:0 0 36px}
-.ac-right section p:first-child{margin-bottom:18px}
-@media(min-width:768px){
- .about-card{font-size:22px;line-height:25px;letter-spacing:-.26px}
- .about-card .ac-left p{margin-bottom:25px}
- .about-card .ac-left p:last-child{margin-bottom:0}
- .ac-right{font-size:16px;line-height:18px;letter-spacing:0}
-}
