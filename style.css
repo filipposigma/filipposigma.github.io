@@ -192,3 +192,10 @@ main{flex:1}
  .cs-lead p.clamp br{display:inline}
  .cs-lead .more{display:none}
 }
+
+/* About page on iPad 11" portrait: one column */
+@media(min-width:768px) and (max-width:834px){
+ .about-card{display:block;padding:135.5px 20px 40px}
+ .ac-left{margin-bottom:80px}
+ .ac-head{font-size:24px;line-height:27px;letter-spacing:-.24px;padding:17.5px 20px 0}
+}
