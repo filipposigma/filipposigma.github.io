@@ -258,3 +258,9 @@ body.about-page .site-head{mix-blend-mode:normal}
 /* Project pages: the header shows the project title; the in-page title is only a spacer on tablet/desktop */
 @media(min-width:768px){ .cs-cats{visibility:hidden} }
 .cs-cats{visibility:hidden}
+/* Desktop project pages: 20px margins */
+@media(min-width:1195px){
+ .cs-hero{margin-left:20px;margin-right:20px}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:20px;padding-right:20px}
+}
+@media(min-width:1195px){ .pair{width:auto;margin-left:0;margin-right:0;gap:20px} }
