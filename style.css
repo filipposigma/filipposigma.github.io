@@ -243,3 +243,9 @@ body.about-page{--bg:#702DFF;background:#702DFF}
  .cs-cats{top:16.5px;margin-top:130px;font-size:24px;line-height:27px;letter-spacing:-.24px}
  .cs-hero{margin-top:34.5px}
 }
+
+/* Header text inverts over whatever is behind it; no header background */
+.site-head,.cspage .site-head,.cspage .site-head.over{background:transparent;color:#fff;mix-blend-mode:difference}
+.site-head a{color:inherit}
+.cs-cats{color:#fff;mix-blend-mode:difference}
+body.about-page .site-head{mix-blend-mode:normal}
