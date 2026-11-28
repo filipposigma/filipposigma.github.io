@@ -212,8 +212,8 @@ main{flex:1}
  .cs-cats{padding-top:182.5px;font-size:24px;line-height:27px;letter-spacing:-.24px}
  .cs-hero{margin:29.5px 20px 0}
  .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:20px;padding-right:20px}
- .cs-lead{margin-top:24.5px;font-size:30px;line-height:33px;letter-spacing:0}
- .cs-lead p{max-width:990px}
+ .cs-lead{margin-top:24.5px;font-size:22px;line-height:25px;letter-spacing:-.26px}
+ .cs-lead p{max-width:calc(70vw - 34px)}
  .cs-meta{margin-top:83px}
  .cs-blocks{margin-top:25px}
  .pair{width:auto;margin-left:0;margin-right:0}
