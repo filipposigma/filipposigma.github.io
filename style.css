@@ -219,3 +219,8 @@ main{flex:1}
  .pair{width:auto;margin-left:0;margin-right:0}
  .cs-blocks>.blk:last-child{margin-bottom:52px}
 }
+
+/* About page: purple background, white text */
+body.about-page{--bg:#702DFF;background:#702DFF}
+.about-card{background:#702DFF;color:#fff}
+.about-card a,.ac-name,.ac-close{color:#fff}
