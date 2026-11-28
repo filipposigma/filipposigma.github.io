@@ -264,3 +264,7 @@ body.about-page .site-head{mix-blend-mode:normal}
  .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:20px;padding-right:20px}
 }
 @media(min-width:1195px){ .pair{width:auto;margin-left:0;margin-right:0;gap:20px} }
+/* Header text 36px on desktop and iPad landscape */
+@media(min-width:835px){
+ .site-head,.ac-head{font-size:36px;line-height:40px;letter-spacing:-.36px}
+}
