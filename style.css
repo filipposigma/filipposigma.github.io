@@ -251,3 +251,7 @@ body.about-page{--bg:#702DFF;background:#702DFF}
 body.about-page .site-head{mix-blend-mode:normal}
 /* Header always visible (no hide on scroll) */
 .site-head,.site-head.hide{transform:none!important}
+/* Project title starts level with the header text */
+@media(min-width:768px){ .cs-cats{margin-top:0} .cs-hero{margin-top:159px} }
+@media(min-width:835px) and (max-width:1194px){ .cs-cats{margin-top:0} .cs-hero{margin-top:206px} }
+@media(min-width:768px) and (max-width:834px){ .cs-cats{margin-top:0} .cs-hero{margin-top:164.5px} }
