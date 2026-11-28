@@ -227,3 +227,19 @@ body.about-page{--bg:#702DFF;background:#702DFF}
 
 /* Homepage category words: five spaces apart */
 .cats{column-gap:1.25em}
+
+/* Project pages: transparent header; the title sticks in the header row once it reaches it (tablet and desktop) */
+.cspage .site-head{background:transparent}
+@media(min-width:768px){
+ .cs-cats{position:sticky;top:19.4px;z-index:11;margin-top:126px;padding:0 20px;pointer-events:none;font-size:30px;line-height:33px;letter-spacing:-.3px}
+ .cs-cats .mb{display:none}
+ .cs-hero{margin-top:33px}
+}
+@media(min-width:835px) and (max-width:1194px){
+ .cs-cats{margin-top:179.5px}
+ .cs-hero{margin-top:26.5px}
+}
+@media(min-width:768px) and (max-width:834px){
+ .cs-cats{top:16.5px;margin-top:130px;font-size:24px;line-height:27px;letter-spacing:-.24px}
+ .cs-hero{margin-top:34.5px}
+}
