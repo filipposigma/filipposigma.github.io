@@ -317,3 +317,49 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  .ac-right section:last-child{margin-bottom:0}
  .ac-right section p:first-child{margin-bottom:23px}
 }
+
+/* ===== New layout: header with "Selected", 3 project boxes, About grid, project page ===== */
+.hmid{display:none}
+.hn-proj{display:none}
+.cspage .hn-name{display:none}
+.cspage .hn-proj{display:inline}
+.cards.p3{display:grid;grid-template-columns:1fr;gap:34px;padding:0 25px;margin-top:83px}
+.cards.p3 .im{aspect-ratio:1;background:#000;overflow:hidden}
+.cards.p3 .card{display:block;color:#000}
+.cards.p3 .cap{margin:16px 0 0}
+@media(min-width:768px){
+ .site-head{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:25px}
+ .site-head>:last-child{justify-self:end}
+ .hmid{display:flex;gap:20px}
+ .cspage .hn-name{display:inline}
+ .cspage .hn-proj{display:none}
+ .cards.p3{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 25px;margin-top:103px}
+ .cards.p3 .cap{margin-top:16px}
+ body .cs-meta,body .cs-meta *{font-size:18px!important;line-height:24px!important;color:#808080}
+}
+
+/* ===== Desktop (>=1195): positions measured from the v12 / v15 / v11 designs ===== */
+@media(min-width:1195px){
+ .site-head{padding-top:24.4px}
+ /* About: 3-column grid, details start at column 3 */
+ .about-card{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:25px;padding-top:23.5px}
+ .ac-head{padding-top:23.5px}
+ .ac-left{grid-column:1 / 3;max-width:690px}
+ .ac-right{grid-column:3 / 4}
+ body .about-card .ac-right,body .about-card .ac-right *{font-size:24px!important;line-height:31px!important}
+ .ac-right section{margin:0 0 62px}
+ .ac-right section:last-child{margin-bottom:0}
+ .ac-right section p:first-child{margin-bottom:31px}
+ .about-card .ac-left p{margin-bottom:31px}
+ .about-card .ac-left p:last-child{margin-bottom:0}
+ /* Project page */
+ .cs-hero{margin:215px 25px 0!important;width:auto;height:900px}
+ .cs-lead{margin-top:27px}
+ .cs-lead p{max-width:1213px}
+ .cs-meta{margin-top:123px}
+ .cs-blocks{margin-top:23.5px}
+ .cs-blocks .b2{aspect-ratio:auto;height:900px}
+ .cs-story{margin-top:4px}
+ .cs-story h2{margin:0 0 31px}
+ .cs-story .row{margin:0 0 62px}
+}
