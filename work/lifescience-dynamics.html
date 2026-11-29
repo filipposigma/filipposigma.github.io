@@ -8,7 +8,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="../style.css?v=145">
+<link rel="stylesheet" href="../style.css?v=147">
 </head><body class="cspage lsd">
 <header class="site-head over"><a href="/">Lifescience Dynamics</a><a href="/about">Info</a></header>
 <main>
@@ -17,7 +17,7 @@
 <div class="cs-body">
 <h1 class="sr">Lifescience Dynamics</h1>
 <div class="cs-lead">
-<p id="lead"><span class="nm">Lifescience Dynamics</span> helps biopharma companies turn insight into foresight, from market research and competitive intelligence to market access. But a consultancy whose work is complex has to look simple, or clients never get past the first page. This proposal rethinks the brand and the website around that idea: one clear message at the top, and every service explained in plain, scannable language. <br><br>The design pairs a bold purple hero and deep purple pages with calm white ones, a clear type hierarchy where a short statement leads and the detail follows, and a 12-column grid that holds the desktop, tablet and mobile layouts together. Even dense content, like the list of medical conferences, becomes a clean table that stays easy to read on a phone.</p>
+<p id="lead"><span class="nm">Lifescience Dynamics</span> helps biopharma companies turn insight into foresight, from market research and competitive intelligence to market access. But a consultancy whose work is complex has to look simple, or clients never get past the first page. This proposal rethinks the brand and the website around that idea: one clear message at the top, and every service explained in plain, scannable language.<span class="rest"><br><br>The design pairs a bold purple hero and deep purple pages with calm white ones, a clear type hierarchy where a short statement leads and the detail follows, and a 12-column grid that holds the desktop, tablet and mobile layouts together. Even dense content, like the list of medical conferences, becomes a clean table that stays easy to read on a phone.</span></p>
 <button class="more" type="button" aria-controls="lead" aria-expanded="false" hidden>read more</button>
 </div>
 <ul class="cs-meta">
@@ -41,7 +41,7 @@
   function check(){
     if(p.classList.contains("open")) return;
     p.classList.add("clamp");
-    b.hidden = !(p.scrollHeight > p.clientHeight + 1);
+    b.hidden = !(p.scrollHeight > p.clientHeight + 1 || p.querySelector(".rest"));
   }
   b.addEventListener("click",function(){
     var open=p.classList.toggle("open");

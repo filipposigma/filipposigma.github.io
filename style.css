@@ -296,3 +296,17 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  .ac-right section p:first-child{margin-bottom:31px}
 }
 @media(min-width:835px){ body .about-card .ac-left p,body .about-card .ac-right *{letter-spacing:-.3px!important} }
+
+/* Project pages (desktop and iPad landscape): full-width 700px hero, header overlaid */
+@media(min-width:835px){
+ .cs-cats{display:none}
+ .cs-hero{margin:0!important;width:100%;height:700px;aspect-ratio:auto}
+ .cs-hero img{width:100%;height:100%;object-fit:cover}
+ .cs-lead{margin-top:30px}
+ .cs-lead .more{margin-top:31px}
+}
+@media(min-width:768px){
+ .cs-meta{margin-top:74px}
+ body .cs-meta,body .cs-meta *{font-size:16px!important;line-height:21px!important}
+}
+@media(min-width:768px){.cs-lead p.clamp .rest{display:none}}
