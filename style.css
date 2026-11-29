@@ -364,3 +364,13 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  .cs-story .row{margin:0 0 62px}
 }
 @media(min-width:768px){ .hmid{justify-content:center} }
+
+/* About v2 (desktop): 6-column grid, bio + Contact left, Projects / Services / credit at column 5 */
+@media(min-width:1195px){
+ .about-card{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .ac-left{grid-column:1 / 4;max-width:690px}
+ .ac-right{grid-column:5 / 7}
+ .ac-left .contact{margin-top:62px}
+ .ac-left .contact p:first-child{margin-bottom:31px}
+ .ac-left .contact p:last-child{margin-bottom:0}
+}
