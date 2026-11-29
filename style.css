@@ -317,10 +317,3 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  .ac-right section:last-child{margin-bottom:0}
  .ac-right section p:first-child{margin-bottom:23px}
 }
-
-/* Desktop: header text, About bio and Close at 36/42 */
-@media(min-width:1195px){
- body .site-head,body .site-head *,body .about-card .ac-left,body .about-card .ac-left p,body .ac-head .ac-close{font-size:36px!important;line-height:42px!important}
- body .about-card .ac-left p{letter-spacing:-.36px!important}
-}
-@media(min-width:1195px){ .about-card .ac-left p{margin-bottom:42px} .about-card .ac-left p:last-child{margin-bottom:0} }
