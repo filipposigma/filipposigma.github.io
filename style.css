@@ -287,8 +287,8 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
 @media(min-width:835px){
  .about-card{padding:16px 20px 40px}
  .ac-name{display:none}
- .ac-head{justify-content:flex-end;padding:15px 20px 0}
- body .ac-head .ac-close{font-size:20px!important;line-height:25px!important}
+ .ac-head{justify-content:flex-end;padding:16px 20px 0}
+ body .ac-head .ac-close{font-size:24px!important;line-height:31px!important}
  .about-card .ac-left p{margin-bottom:31px}
  .about-card .ac-left p:last-child{margin-bottom:0}
  .ac-right section{margin:0 0 62px}
