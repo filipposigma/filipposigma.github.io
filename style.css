@@ -2,8 +2,8 @@
 @font-face{font-family:"Inter";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/Inter-Medium.woff") format("woff")}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{--bg:#fff;margin:0;background:var(--bg);color:#000;font-family:Inter,Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;line-height:21px;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-body.cspage{--bg:#fff}
+body{--bg:#E8E8E8;margin:0;background:var(--bg);color:#000;font-family:Inter,Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;line-height:21px;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body.cspage{--bg:#E8E8E8}
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 img{display:block;max-width:100%}
@@ -12,21 +12,21 @@ ul{list-style:none}
 main{flex:1}
 
 /* ---------- header: hides on scroll down, returns on scroll up ---------- */
-.site-head{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;padding:16px 20px 12px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:22px;line-height:25px;letter-spacing:-.26px;background:var(--bg);transition:transform .3s ease,background-color .2s ease,color .2s ease}
+.site-head{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;padding:16px 25px 12px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:22px;line-height:25px;letter-spacing:-.26px;background:var(--bg);transition:transform .3s ease,background-color .2s ease,color .2s ease}
 .site-head.hide{transform:translateY(-100%)}
 .site-head:focus-within{transform:none}
 @media(max-width:767px){.site-head.over{background:transparent;color:#fff}}
 @media(prefers-reduced-motion:reduce){.site-head{transition:none}}
 
 /* ---------- home ---------- */
-.cards{display:grid;grid-template-columns:1fr;gap:34px;padding:0 20px;margin-top:83px}
+.cards{display:grid;grid-template-columns:1fr;gap:34px;padding:0 25px;margin-top:83px}
 .card{display:block}
 .card .im{aspect-ratio:690/480;background:#C9C9C8;overflow:hidden}
 .card .im img{width:100%;height:100%;object-fit:cover}
 .card .cap{margin-top:8px}
 .home-end{height:70px}
 .slider{display:none}
-.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;padding:83px 20px 0;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:22px;line-height:25px;letter-spacing:-.26px}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;padding:83px 25px 0;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:22px;line-height:25px;letter-spacing:-.26px}
 .cards.proj{margin-top:28px}
 .cs-cats{display:none}
 .card .cap .yr{display:inline}
@@ -38,13 +38,13 @@ main{flex:1}
 .cs-hero.fit img{object-fit:contain}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .nm{color:#702DFF}
-.cs-lead{padding:0 20px;margin-top:14px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:22px;line-height:25px;letter-spacing:-.26px}
+.cs-lead{padding:0 25px;margin-top:14px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:22px;line-height:25px;letter-spacing:-.26px}
 .cs-lead p.clamp br{display:none}
 .cs-lead p.clamp{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .more{display:inline-block;padding:0;margin:16px 0 0;background:none;border:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 .more[hidden]{display:none}
-.cs-meta{padding:0 20px;margin-top:34px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:16px;line-height:18px;letter-spacing:0;color:#6F6F6F}
-.cs-blocks{padding:0 20px;margin-top:12px}
+.cs-meta{padding:0 25px;margin-top:34px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:16px;line-height:18px;letter-spacing:0;color:#6F6F6F}
+.cs-blocks{padding:0 25px;margin-top:12px}
 .blk{width:100%;margin:0 0 25px;background:#B0B0B0;overflow:hidden}
 .blk.b2{aspect-ratio:1400/930}
 .blk>img{display:block;width:100%;height:100%;object-fit:cover}
@@ -54,7 +54,7 @@ main{flex:1}
 .singer .blk.b3{aspect-ratio:1400/930}
 .blk.b3 video{position:absolute;left:0;width:100%;height:auto;top:50%;transform:translateY(-50%);display:block}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:0 10.1429% 25px}
-.cs-story{padding:0 20px;margin-top:15px}
+.cs-story{padding:0 25px;margin-top:15px}
 .cs-story .row{margin:0 0 50px}
 .cs-story h2{font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:22px;line-height:25px;letter-spacing:-.26px;color:#000;margin:0 0 25px}
 .cs-story p{font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:22px;line-height:25px;letter-spacing:-.26px;margin:0}
@@ -63,15 +63,15 @@ main{flex:1}
 
 @media(min-width:768px){
  .cs-cats{display:flex}
- .cs-hero{position:relative;height:auto;aspect-ratio:1400/930;min-height:0;margin:35.5px 20px 0;width:auto}
+ .cs-hero{position:relative;height:auto;aspect-ratio:1400/930;min-height:0;margin:35.5px 25px 0;width:auto}
  .cs-story{margin-top:0}
  .cs-lead{letter-spacing:0}
  .cs-story h2,.cs-story p{letter-spacing:-.3px}
  .card .cap{font-size:22px;line-height:25px}
- .site-head{font-size:30px;line-height:33px;letter-spacing:-.3px;padding:19.4px 20px 12px}
+ .site-head{font-size:30px;line-height:33px;letter-spacing:-.3px;padding:19.4px 25px 12px}
  .lsd .blk.b3{aspect-ratio:1400/930}
  body{font-size:18px;line-height:23.5px}
- .site-head{display:grid;grid-template-columns:1fr auto;padding:19.4px 20px 12px}
+ .site-head{display:grid;grid-template-columns:1fr auto;padding:19.4px 25px 12px}
  .cards{grid-template-columns:1fr 1fr;gap:65.057px 20px;margin-top:103px}
  .card .cap{margin-top:16px}
  .home-end{height:123px}
@@ -83,10 +83,10 @@ main{flex:1}
  .slide img{width:100%;height:100%;object-fit:cover}
  .slide-cap{margin-top:43px;text-align:center;letter-spacing:-.25px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:30px;line-height:33px;transition:opacity .25s ease}
  .slide-cap.swap{opacity:0}
- .cats{gap:0 28px;padding:129px 20px 0;font-size:24px;line-height:27.5px;letter-spacing:-.24px}
- .cards.proj{gap:20px;padding:0 calc(20px + (100% - 40px)*.101429);margin-top:38.5px}
+ .cats{gap:0 28px;padding:129px 25px 0;font-size:24px;line-height:27.5px;letter-spacing:-.24px}
+ .cards.proj{gap:20px;padding:0 calc(25px + (100% - 50px)*.101429);margin-top:38.5px}
  .slider+.home-end,.cards.full+.home-end{height:100px}
- .ab{grid-template-columns:50.893% 1fr;gap:0;padding:103px 20px 80px}
+ .ab{grid-template-columns:50.893% 1fr;gap:0;padding:103px 25px 80px}
  .ab .col1{max-width:690px}
  .ab p{margin-bottom:23.5px}
  .cs-lead{margin-top:18px;font-size:30px;line-height:33px}
@@ -114,22 +114,22 @@ main{flex:1}
 }
 
 /* ---------- About card: slides in from the right ---------- */
-.about-card{position:relative;min-height:100vh;box-sizing:border-box;background:#fff;padding:83px 20px 40px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:22px;line-height:25px;letter-spacing:-.26px}
+.about-card{position:relative;min-height:100vh;box-sizing:border-box;background:#fff;padding:83px 25px 40px;font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:400;font-size:22px;line-height:25px;letter-spacing:-.26px}
 .about-card p{margin:0 0 25px}
 .about-card a{color:inherit}
 .ac-left{margin-bottom:50px}
 .ac-right section{margin:0 0 50px}
 .ac-right p{margin:0}
 .ac-right section p:first-child{margin-bottom:25px}
-.ac-head{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:16px 20px 0}
+.ac-head{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:16px 25px 0}
 .ac-close{text-decoration:none;font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 @media(min-width:768px){
- .about-card{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));column-gap:20px;align-content:start;padding:127px 20px 40px;font-size:30px;line-height:33px;letter-spacing:-.3px}
+ .about-card{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));column-gap:20px;align-content:start;padding:127px 25px 40px;font-size:30px;line-height:33px;letter-spacing:-.3px}
  .ac-left{grid-column:1 / 6;margin:0}
  .about-card .ac-left p{margin-bottom:33px}
  .about-card .ac-left p:last-child{margin-bottom:0}
  .ac-right{grid-column:7 / 11;font-size:22px;line-height:25px;letter-spacing:-.26px}
- .ac-head{padding:19.4px 20px 0}
+ .ac-head{padding:19.4px 25px 0}
 }
 
 .site-head a,.site-head a:focus,.site-head a:active,.ac-name,.ac-close{outline:0;border:0;-webkit-tap-highlight-color:transparent}
@@ -158,26 +158,26 @@ main{flex:1}
 
 /* Up to iPad 11" portrait (834px): 20px margins left and right */
 @media(min-width:768px) and (max-width:834px){
- .cs-hero{margin-left:20px;margin-right:20px}
- .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:20px;padding-right:20px}
+ .cs-hero{margin-left:25px;margin-right:25px}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:25px;padding-right:25px}
  .cs-lead p{max-width:none}
  .pair{width:auto;margin-left:0;margin-right:0}
 }
 
 /* iPad 11" portrait (up to 834px): header 24px, tagline 20px, two project tiles across the 8-column grid */
 @media(min-width:768px) and (max-width:834px){
- .site-head{font-size:24px;line-height:27px;letter-spacing:-.24px;padding:16.5px 20px 12px}
- .cats{font-size:20px;line-height:25px;letter-spacing:-.2px;padding:131px 20px 0}
- .cards.proj{padding:0 20px;gap:20px;margin-top:29px}
+ .site-head{font-size:24px;line-height:27px;letter-spacing:-.24px;padding:16.5px 25px 12px}
+ .cats{font-size:20px;line-height:25px;letter-spacing:-.2px;padding:131px 25px 0}
+ .cards.proj{padding:0 25px;gap:20px;margin-top:29px}
 }
 
 /* Project pages on mobile: header 20px, title 18/21, text 18/21, info lines 14/16 */
 .cs-cats .mb{display:none}
 @media(max-width:767px){
  .cs-cats .mb{display:inline}
- .cspage .site-head{font-size:20px;line-height:23px;letter-spacing:-.2px;padding:16.5px 20px 12px}
+ .cspage .site-head{font-size:20px;line-height:23px;letter-spacing:-.2px;padding:16.5px 25px 12px}
  .cspage .site-head.over{background:var(--bg);color:#000}
- .cs-cats{display:flex;justify-content:center;text-align:center;padding:90.5px 20px 0;font-size:18px;line-height:21px;letter-spacing:-.18px}
+ .cs-cats{display:flex;justify-content:center;text-align:center;padding:90.5px 25px 0;font-size:18px;line-height:21px;letter-spacing:-.18px}
  .cs-hero{margin-top:26.5px}
  .cs-lead{margin-top:18px;font-size:18px;line-height:21px;letter-spacing:-.18px}
  .cs-meta{margin-top:48px}
@@ -195,9 +195,9 @@ main{flex:1}
 
 /* About page on iPad 11" portrait: one column */
 @media(min-width:768px) and (max-width:834px){
- .about-card{display:block;padding:135.5px 20px 40px}
+ .about-card{display:block;padding:135.5px 25px 40px}
  .ac-left{margin-bottom:80px}
- .ac-head{font-size:24px;line-height:27px;letter-spacing:-.24px;padding:17.5px 20px 0}
+ .ac-head{font-size:24px;line-height:27px;letter-spacing:-.24px;padding:17.5px 25px 0}
 }
 
 /* Wider phones and small tablets (481-767px): taller hero, same ratio as the image blocks below */
@@ -210,8 +210,8 @@ main{flex:1}
 /* iPad 11" landscape (835-1194px): 20px margins, 8-column grid */
 @media(min-width:835px) and (max-width:1194px){
  .cs-cats{padding-top:182.5px;font-size:24px;line-height:27px;letter-spacing:-.24px}
- .cs-hero{margin:29.5px 20px 0}
- .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:20px;padding-right:20px}
+ .cs-hero{margin:29.5px 25px 0}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:25px;padding-right:25px}
  .cs-lead{margin-top:24.5px;font-size:22px;line-height:25px;letter-spacing:-.26px}
  .cs-lead p{max-width:1001.21px}
  .cs-meta{margin-top:83px}
@@ -231,7 +231,7 @@ body.about-page{--bg:#702DFF;background:#702DFF}
 /* Project pages: transparent header; the title sticks in the header row once it reaches it (tablet and desktop) */
 .cspage .site-head{background:transparent}
 @media(min-width:768px){
- .cs-cats{position:sticky;top:19.4px;z-index:11;margin-top:126px;padding:0 20px;pointer-events:none;font-size:30px;line-height:33px;letter-spacing:-.3px}
+ .cs-cats{position:sticky;top:19.4px;z-index:11;margin-top:126px;padding:0 25px;pointer-events:none;font-size:30px;line-height:33px;letter-spacing:-.3px}
  .cs-cats .mb{display:none}
  .cs-hero{margin-top:33px}
 }
@@ -260,8 +260,8 @@ body.about-page .site-head{mix-blend-mode:normal}
 .cs-cats{visibility:hidden}
 /* Desktop project pages: 20px margins */
 @media(min-width:1195px){
- .cs-hero{margin-left:20px;margin-right:20px}
- .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:20px;padding-right:20px}
+ .cs-hero{margin-left:25px;margin-right:25px}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:25px;padding-right:25px}
 }
 @media(min-width:1195px){ .pair{width:auto;margin-left:0;margin-right:0;gap:20px} }
 /* Header text 36px on desktop and iPad landscape */
@@ -285,9 +285,9 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
 
 /* About page (desktop and iPad landscape): bio left, details right, Close only at the top */
 @media(min-width:835px){
- .about-card{padding:16px 20px 40px}
+ .about-card{padding:16px 25px 40px}
  .ac-name{display:none}
- .ac-head{justify-content:flex-end;padding:16px 20px 0}
+ .ac-head{justify-content:flex-end;padding:16px 25px 0}
  body .ac-head .ac-close{font-size:24px!important;line-height:31px!important}
  .about-card .ac-left p{margin-bottom:31px}
  .about-card .ac-left p:last-child{margin-bottom:0}
