@@ -273,5 +273,12 @@ body.about-page .site-head{mix-blend-mode:normal}
 @font-face{font-family:"Suisse Intl";src:url("fonts/SuisseIntl-Regular-WebM.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
 @media(min-width:768px){
- body,body *{font-size:20px!important;line-height:25px!important;letter-spacing:0!important}
+ body,body *{font-size:24px!important;line-height:31px!important;letter-spacing:0!important}
+}
+/* Project description: 5 lines, then "read more" (desktop and iPad) */
+@media(min-width:768px){
+ .cs-lead p.clamp{display:-webkit-box;overflow:hidden;-webkit-line-clamp:5;-webkit-box-orient:vertical}
+ .cs-lead p.clamp br{display:none}
+ .cs-lead .more{display:inline-block;margin-top:25px}
+ .cs-lead .more[hidden]{display:none}
 }
