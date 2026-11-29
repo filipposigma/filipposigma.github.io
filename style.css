@@ -221,8 +221,8 @@ main{flex:1}
 }
 
 /* About page: purple background, white text */
-body.about-page{--bg:#00D67A;background:#00D67A}
-.about-card{background:#00D67A;color:#000}
+body.about-page{--bg:#fff;background:#fff}
+.about-card{background:#fff;color:#000}
 .about-card a,.ac-name,.ac-close{color:#000}
 
 /* Homepage category words: five spaces apart */
@@ -363,3 +363,4 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  .cs-story h2{margin:0 0 31px}
  .cs-story .row{margin:0 0 62px}
 }
+@media(min-width:768px){ .hmid{justify-content:center} }
