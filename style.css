@@ -310,3 +310,10 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  body .cs-meta,body .cs-meta *{font-size:16px!important;line-height:21px!important}
 }
 @media(min-width:768px){.cs-lead p.clamp .rest{display:none}}
+/* About page right column: 16/21 (desktop and iPad landscape) */
+@media(min-width:835px){
+ body .about-card .ac-right,body .about-card .ac-right *{font-size:16px!important;line-height:21px!important}
+ .ac-right section{margin:0 0 42px}
+ .ac-right section:last-child{margin-bottom:0}
+ .ac-right section p:first-child{margin-bottom:21px}
+}
