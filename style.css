@@ -282,3 +282,17 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  .cs-lead .more{display:inline-block;margin-top:25px}
  .cs-lead .more[hidden]{display:none}
 }
+
+/* About page (desktop and iPad landscape): bio left, details right, Close only at the top */
+@media(min-width:835px){
+ .about-card{padding:16px 20px 40px}
+ .ac-name{display:none}
+ .ac-head{justify-content:flex-end;padding:15px 20px 0}
+ body .ac-head .ac-close{font-size:20px!important;line-height:25px!important}
+ .about-card .ac-left p{margin-bottom:31px}
+ .about-card .ac-left p:last-child{margin-bottom:0}
+ .ac-right section{margin:0 0 62px}
+ .ac-right section:last-child{margin-bottom:0}
+ .ac-right section p:first-child{margin-bottom:31px}
+}
+@media(min-width:835px){ body .about-card .ac-left p,body .about-card .ac-right *{letter-spacing:-.3px!important} }
