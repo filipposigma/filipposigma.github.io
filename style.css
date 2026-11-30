@@ -653,3 +653,22 @@ html body:not(#x).about-page .ab-name{font-size:20px!important;line-height:25px!
 .ab-wrap{max-width:345px}
 @media(min-width:768px){ .ab{padding-top:189.5px} .ab-wrap{max-width:775px} }
 @media(min-width:1024px){ .ab-wrap{max-width:1140px} }
+/* project pages: header 24/30, services 16/20 (all sizes) */
+@media(min-width:0px){
+ html body:not(#x).cspage .site-head,html body:not(#x).cspage .site-head *{font-size:24px!important;line-height:30px!important}
+ html body:not(#x).cspage .cs-meta,html body:not(#x).cspage .cs-meta *{font-size:16px!important;line-height:20px!important}
+}
+
+/* project page header: back arrow, centred name, dot to About */
+body.cspage .site-head.ph{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center;padding:20.5px 20px 0!important;gap:0}
+body.cspage .ph-back{justify-self:start;display:block}
+body.cspage .ph-back svg{display:block;width:17px;height:14px}
+body.cspage .ph-name{text-align:center;white-space:nowrap;letter-spacing:0!important}
+body.cspage .ph-dot{justify-self:end;width:13.75px;height:13.75px;border-radius:50%;background:#fff;display:block}
+@media(min-width:768px){
+ body.cspage .site-head.ph{padding:25.5px 25px 0!important}
+ body.cspage .ph-back svg{width:22px;height:18px}
+ body.cspage .ph-dot{width:18px;height:18px;margin-top:-1.5px}
+}
+@media(min-width:1195px){ body.cspage .site-head.ph{padding-left:140px!important;padding-right:140px!important} }
+body.cspage .ph-back svg{stroke-width:2.3}

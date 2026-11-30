@@ -10,9 +10,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=2"></script>
-<link rel="stylesheet" href="../style.css?v=206">
+<link rel="stylesheet" href="../style.css?v=208">
 </head><body class="cspage">
-<header class="site-head over"><a class="hn" href="/"><span class="hn-name">Filippos Saltsidis</span><span class="hn-proj">Capital City College</span></a><span class="hmid"><span class="hproj">Capital City College</span></span><a href="/about">Info</a></header>
+<header class="site-head ph over"><a class="ph-back" href="/" aria-label="Back"><svg viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M21 9H1.5M9 1.5L1.5 9L9 16.5"/></svg></a><a class="ph-name" href="/">Filippos Saltsidis</a><a class="ph-dot" href="/about" aria-label="About"></a></header>
 <main>
 <nav class="cats cs-cats" aria-label="Project title"><span>Capital City College</span></nav>
 <div class="cs-hero fit ccc" role="presentation"><img src="../img/ccc-hero.jpg" alt="The Capital City College student portal on a laptop"></div>
@@ -83,6 +83,10 @@
   }
   window.addEventListener("scroll",function(){ if(!busy){ busy=true; requestAnimationFrame(update); } },{passive:true});
   window.addEventListener("resize",update); update();
+  var bk=document.querySelector(".ph-back");
+  if(bk) bk.addEventListener("click",function(e){
+    try{ if(history.length>1 && document.referrer && new URL(document.referrer).origin===location.origin){ e.preventDefault(); history.back(); } }catch(x){}
+  });
 })();
 </script>
 </body></html>
