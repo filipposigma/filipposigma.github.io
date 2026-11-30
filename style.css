@@ -690,3 +690,20 @@ html body:not(#x):not(#w) .hh-name,html body:not(#x):not(#w) .ph-name,html:not(#
 html,body,html body,body.home-page,body.cspage,body.about-page{--bg:#fff!important;background:#fff!important}
 #gate{background:#fff!important}
 .site-head,.site-head.over{background:transparent!important}
+/* project page desktop v30: text from column 2, 4 columns wide */
+.nm{color:inherit!important}
+@media(min-width:1195px){
+ .cs-lead,.cs-meta{padding-left:338px!important;padding-right:0!important}
+ .cs-lead{margin-top:96px}
+ .cs-lead p{max-width:766px!important}
+ .cs-meta{margin-top:85px}
+ .cs-blocks{margin-top:100px}
+}
+/* iPad landscape: text from column 2, 4 columns wide */
+@media(min-width:1024px) and (max-width:1194px){
+ .cs-lead,.cs-meta{padding-left:calc(50px + (100vw - 175px)/6)!important;padding-right:0!important}
+ .cs-lead{margin-top:103px}
+ .cs-lead p{max-width:calc(4*(100vw - 175px)/6 + 75px)!important}
+ .cs-meta{margin-top:86px}
+ .cs-blocks{margin-top:100px}
+}
