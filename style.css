@@ -438,7 +438,7 @@ html,body,#gate *{font-family:"Circular Std",Helvetica,Arial,sans-serif!importan
 
 /* ===== CCC project page, iPad portrait (768-1023): 25px margins, 20/25 ===== */
 @media(min-width:768px) and (max-width:1023px){
- body.cspage,body.cspage *{font-size:20px!important;line-height:25px!important}
+ body.cspage,body.cspage *{font-size:20px!important;line-height:23px!important}
  body.cspage .cs-meta,body.cspage .cs-meta *{font-size:18px!important;line-height:23px!important}
  body.cspage .site-head{padding-top:24px}
  .cs-hero{margin:158px 25px 0!important;width:auto;height:auto;aspect-ratio:784/509}
@@ -552,7 +552,7 @@ html,body,#gate *{font-family:"Circular Std",Helvetica,Arial,sans-serif!importan
 
 /* ===== All pages, every size (desktop, iPad both orientations, mobile): 20px text on 25px line height; services list keeps its own size ===== */
 @media(min-width:0px){
- html body:not(#x),html body:not(#x) *{font-size:20px!important;line-height:25px!important}
+ html body:not(#x),html body:not(#x) *{font-size:20px!important;line-height:23px!important}
  html body:not(#x) .cs-meta,html body:not(#x) .cs-meta *{font-size:18px!important;line-height:23px!important}
  .cs-lead .more{margin-top:25px}
  .about-card .ac-left p{margin-bottom:25px}
@@ -656,7 +656,7 @@ html body:not(#x).about-page .ab-name{font-size:20px!important;line-height:25px!
 /* project pages: header 24/30, services 16/20 (all sizes) */
 @media(min-width:0px){
  html body:not(#x).cspage .site-head,html body:not(#x).cspage .site-head *{font-size:24px!important;line-height:30px!important}
- html body:not(#x).cspage .cs-meta,html body:not(#x).cspage .cs-meta *{font-size:16px!important;line-height:20px!important}
+ html body:not(#x).cspage .cs-meta,html body:not(#x).cspage .cs-meta *{font-size:19px!important;line-height:19px!important}
 }
 
 /* project page header: back arrow, centred name, dot to About */
@@ -676,7 +676,7 @@ body.cspage .ph-back svg{stroke-width:2.3}
 
 /* homepage v30b: bio + contact text, black, 20/25 */
 .ph-dot{display:none!important}
-html body:not(#x).home-page .hp-contact,html body:not(#x).home-page .hp-contact *{font-size:20px!important;line-height:25px!important;color:#000!important;letter-spacing:-.2px!important}
+html body:not(#x).home-page .hp-contact,html body:not(#x).home-page .hp-contact *{font-size:20px!important;line-height:23px!important;color:#000!important;letter-spacing:-.2px!important}
 body.home-page .hp-links{margin-top:25px!important}
 @media(min-width:768px){ body.home-page .hp-contact:not(.hp-links){margin-top:174.5px} }
 body.home-page .hp-contact{padding:0 20px;text-wrap:balance} @media(min-width:768px){body.home-page .hp-contact{padding:0 25px}}
