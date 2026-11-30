@@ -24,7 +24,8 @@
     g.innerHTML =
       '<div class="g-name">Filippos Saltsidis</div>' +
       '<div class="g-grid">' +
-      '<p class="g-txt">Portfolio by invitation.<br>Don\'t have the password? Email <a href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></p>' +
+      '<p class="g-txt">Portfolio by invitation.<br>Don\'t have the password?</p>' +
+      '<p class="g-mail">Email <a href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></p>' +
       '<form class="g-form" autocomplete="off">' +
       '<input type="password" name="pw" placeholder="Password" aria-label="Password" autocomplete="current-password" autofocus>' +
       '<button type="submit">Enter</button>' +

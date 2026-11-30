@@ -371,26 +371,31 @@ html,body,body *{font-family:"Circular Std",Helvetica,Arial,sans-serif!important
  .ac-left .contact p:last-child{margin-bottom:0}
 }
 
-/* ===== Password gate ===== */
-html.locked,html.locked body{overflow:hidden}
+/* ===== Password gate v30: centred block, white (grey on mobile) ===== */
 html.locked body>*:not(#gate){display:none!important}
-#gate{position:fixed;inset:0;z-index:1000;background:#E8E8E8;color:#000}
-#gate .g-name{position:absolute;left:25px;top:19.4px}
-#gate .g-grid{position:absolute;left:25px;right:25px;top:150px;display:block}
-#gate .g-txt{margin:0 0 30px}
-#gate a{color:#000;text-decoration:underline;text-underline-offset:3px}
-#gate .g-form{display:flex;flex-direction:column}
-#gate input{font:inherit;background:transparent;border:0;border-bottom:1px solid #808080;border-radius:0;padding:0 0 10px;margin:0;outline:0;width:100%;color:#000;-webkit-appearance:none;appearance:none}
+#gate{position:fixed;inset:0;z-index:1000;background:#EDEDED;color:#000;overflow:auto}
+#gate .g-name{position:absolute;left:0;right:0;top:20.5px;text-align:center}
+#gate .g-grid{position:absolute;left:50%;top:calc(50% - 1.5px);transform:translate(-50%,-50%);width:min(420px,calc(100vw - 40px));text-align:center}
+#gate .g-txt,#gate .g-mail{margin:0}
+#gate .g-mail{margin-top:30px}
+#gate a{color:#000;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+#gate .g-form{display:flex;flex-direction:column;width:min(368px,100%);margin:74px auto 0}
+#gate input{font:inherit;text-align:left;background:transparent;border:0;border-bottom:1.5px solid #808080;border-radius:0;padding:0 0 7.2px;margin:0;outline:0;width:100%;color:#000;-webkit-appearance:none;appearance:none}
 #gate input::placeholder{color:#808080;opacity:1}
-#gate button{font:inherit;background:#000;color:#fff;border:0;border-radius:0;margin:15px 0 0;padding:13px 0;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none}
-#gate .g-err{margin-top:14px;color:#808080;font-size:18px!important;line-height:24px!important}
-#gate .g-err[hidden]{display:none}
+#gate button{font:inherit;background:#000;color:#fff;border:0;border-radius:0;margin:24.5px 0 0;height:58.5px;padding:0;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none}
+#gate .g-err{display:block;margin-top:17.2px;color:#808080}
+#gate .g-err[hidden]{display:block!important;visibility:hidden}
+html body:not(#x) #gate,html body:not(#x) #gate *,html:not(#y) #gate,html:not(#y) #gate *{letter-spacing:-.1px}
+html:not(#y) #gate .g-name{font-size:20px!important;line-height:25px!important;letter-spacing:0!important}
+html:not(#y) #gate .g-txt,html:not(#y) #gate .g-mail{font-size:20px!important;line-height:25px!important}
+html:not(#y) #gate input,html:not(#y) #gate button{font-size:20px!important;line-height:25px!important;letter-spacing:-.3px!important}
+html:not(#y) #gate .g-err{font-size:15px!important;line-height:20px!important;letter-spacing:0!important}
 @media(min-width:768px){
- #gate .g-grid{top:277.5px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:25px}
- #gate .g-txt{grid-column:1 / 3;margin:0}
- #gate .g-form{grid-column:3 / 4}
+ #gate{background:#fff}
+ #gate .g-name{top:25.5px}
+ html:not(#y) #gate .g-name,html:not(#y) #gate .g-txt,html:not(#y) #gate .g-mail{font-size:24px!important;line-height:30px!important}
+ #gate .g-name{letter-spacing:0!important}
 }
-@media(min-width:1195px){ #gate .g-name{top:24.4px} }
 html,body,#gate *{font-family:"Circular Std",Helvetica,Arial,sans-serif!important}
 
 /* ===== CCC project page v2 (desktop >=1195): 6 columns, 140px margins, 25px gutters ===== */
@@ -570,3 +575,81 @@ html,body,#gate *{font-family:"Circular Std",Helvetica,Arial,sans-serif!importan
 @media(min-width:1195px){
  html body:not(#x) .cs-meta,html body:not(#x) .cs-meta *{font-size:18px!important;line-height:24px!important}
 }
+
+/* ===== Homepage v30: two tiles, centred name, dot to About, contact line ===== */
+body.home-page{--bg:#EDEDED;background:#EDEDED}
+body.home-page .site-head{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center;padding:26px 20px 0!important;gap:0}
+body.home-page .hh-name{text-align:center;white-space:nowrap}
+body.home-page .hh-dot{justify-self:end;width:13.75px;height:13.75px;border-radius:50%;background:#fff;display:block}
+.hp{padding-bottom:80px}
+.hp-tiles{display:grid;grid-template-columns:1fr;gap:26.5px;margin:90px 20px 0}
+.hp-tile{display:block;position:relative;color:#000}
+.hp-img{display:block;aspect-ratio:567/400.5;background:#000}
+.hp-name{display:block;margin-top:8.5px;text-align:left}
+.hp-contact{margin:116px 0 0;text-align:center}
+.hp-contact a{color:inherit;text-decoration:none}
+html body:not(#x).home-page .hp-contact,html body:not(#x).home-page .hp-contact *{font-size:18px!important;line-height:24px!important;color:#808080}
+@media(min-width:768px){
+ body.home-page{--bg:#fff;background:#fff}
+ body.home-page .site-head{padding:26px 25px 0!important}
+ body.home-page .hh-dot{width:17.5px;height:17.5px}
+ .hp-tiles{grid-template-columns:1fr 1fr;gap:25px;margin:165px 25px 0}
+ .hp-name{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;opacity:0;transition:opacity .2s ease}
+ .hp-img{transition:background-color .2s ease}
+ .hp-tile:hover .hp-img,.hp-tile:focus-visible .hp-img{background:#EDEDED}
+ .hp-tile:hover .hp-name,.hp-tile:focus-visible .hp-name{opacity:1}
+ .hp-contact{margin-top:150px}
+}
+@media(min-width:1195px){
+ .hp-tiles{margin-left:140px;margin-right:140px}
+}
+html body:not(#x).home-page .hh-name,html body:not(#x).home-page .hp-name{letter-spacing:0!important}
+body.home-page .site-head{padding-top:20.5px!important}
+body.home-page .hh-dot{margin-top:0}
+@media(min-width:768px){
+ html body:not(#x).home-page .hh-name,html body:not(#x).home-page .hp-name{font-size:24px!important;line-height:30px!important}
+ body.home-page .site-head{padding-top:25.5px!important}
+ body.home-page .hh-dot{margin-top:-1.5px}
+ .hp-contact{margin-top:147px}
+}
+@media(min-width:1024px){ .hp-contact{margin-top:151.5px} }
+@media(min-width:1195px){ .hp-contact{margin-top:145px} }
+@media(max-width:767px){ .hp-contact{margin-top:115.3px} }
+
+/* ===== About page v30: black, centred, back arrow + close cross ===== */
+body.about-page{--bg:#000;background:#000;color:#fff}
+.ab-head{position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:22.7px 20px 0;color:#fff}
+.ab-head a{color:#fff;text-decoration:none;display:block}
+.ab-back{justify-self:start}
+.ab-x{justify-self:end}
+.ab-back svg{display:block;width:17px;height:14px}
+.ab-x svg{display:block;width:14px;height:14px}
+.ab-name{text-align:center;white-space:nowrap}
+.ab{padding:144px 20px 80px;color:#fff;text-align:center}
+.ab-wrap{max-width:350px;margin:0 auto}
+.ab p{margin:0 0 31px}
+.ab-sec{margin-top:62px}
+.ab-sec p:first-child:not(:last-child){margin-bottom:31px}
+.ab-sec p:last-child{margin-bottom:0}
+.ab a{color:#fff;text-decoration:none}
+html body:not(#x).about-page .ab,html body:not(#x).about-page .ab *{font-size:26px!important;line-height:31px!important;letter-spacing:-.4px!important;color:#fff}
+html body:not(#x).about-page .ab-name{font-size:20px!important;line-height:25px!important;letter-spacing:0!important}
+@media(min-width:768px){
+ .ab-head{padding:26.5px 25px 0}
+ .ab-back svg{width:22px;height:18px}
+ .ab-x svg{width:19px;height:19px}
+ .ab{padding:188px 25px 120px}
+ .ab-wrap{max-width:none}
+ .ab p{margin-bottom:41px}
+ .ab-sec{margin-top:82px}
+ .ab-sec p:first-child:not(:last-child){margin-bottom:41px}
+ html body:not(#x).about-page .ab,html body:not(#x).about-page .ab *{font-size:36px!important;line-height:41px!important}
+ html body:not(#x).about-page .ab-name{font-size:24px!important;line-height:30px!important}
+}
+@media(min-width:1195px){
+ .ab-head{padding-left:140px;padding-right:140px}
+ .ab{padding-left:140px;padding-right:140px}
+}
+.ab-wrap{max-width:345px}
+@media(min-width:768px){ .ab{padding-top:189.5px} .ab-wrap{max-width:775px} }
+@media(min-width:1024px){ .ab-wrap{max-width:1140px} }

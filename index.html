@@ -9,34 +9,15 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta name="robots" content="noindex,nofollow">
-<script src="/gate.js?v=1"></script>
-<link rel="stylesheet" href="style.css?v=198">
+<script src="/gate.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=206">
 </head><body class="home-page">
-<header class="site-head"><a class="hn" href="/"><span class="hn-name">Filippos Saltsidis</span></a><span class="hmid"></span><a href="/about">Info</a></header>
-<main>
-<div class="cards p3">
-<a class="card" href="/work/dashboard"><div class="im"></div><p class="cap">Capital City College,<br>UX Research, UX/UI Design, 2026</p></a>
-<a class="card" href="/work/lifescience-dynamics"><div class="im"></div><p class="cap">Lifescience Dynamics,<br>Identity, Website, 2026</p></a>
-<div class="card"><div class="im"></div><p class="cap">Singer Street,<br>Identity, Publication, 2022</p></div>
+<header class="site-head home-head"><span></span><a class="hh-name" href="/">Filippos Saltsidis</a><a class="hh-dot" href="/about" aria-label="About"></a></header>
+<main class="hp">
+<div class="hp-tiles">
+<a class="hp-tile" href="/work/dashboard"><span class="hp-img"></span><span class="hp-name">Capital City College</span></a>
+<a class="hp-tile" href="/work/lifescience-dynamics"><span class="hp-img"></span><span class="hp-name">Lifescience Dynamics</span></a>
 </div>
-<div class="home-end"></div>
+<p class="hp-contact"><a href="tel:+447707354630">(+44) 77 07 35 46 30</a><br><a href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></p>
 </main>
-<script>
-(function(){
-  var h=document.querySelector(".site-head"); if(!h) return;
-  var hero=document.querySelector(".cs-hero"), last=window.scrollY, busy=false;
-  function update(){
-    var y=window.scrollY;
-    if(y<=8){ h.classList.remove("hide"); last=y; }
-    else if(Math.abs(y-last)>=6){
-      h.classList.toggle("hide", y>last);
-      last=y;
-    }
-    if(hero){ var bd=document.querySelector(".cs-body"); h.classList.toggle("over", bd.getBoundingClientRect().top > h.offsetHeight); }
-    busy=false;
-  }
-  window.addEventListener("scroll",function(){ if(!busy){ busy=true; requestAnimationFrame(update); } },{passive:true});
-  window.addEventListener("resize",update); update();
-})();
-</script>
 </body></html>
