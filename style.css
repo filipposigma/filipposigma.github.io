@@ -187,11 +187,7 @@ main{flex:1}
  .cs-story p{font-size:18px;line-height:21px;letter-spacing:-.18px}
  .cs-story .row{margin:0 0 42px}
 }
-@media(max-width:767px){
- .cs-lead p.clamp{display:block;overflow:visible;-webkit-line-clamp:unset}
- .cs-lead p.clamp br{display:inline}
- .cs-lead .more{display:none}
-}
+
 
 /* About page on iPad 11" portrait: one column */
 @media(min-width:768px) and (max-width:834px){
@@ -309,7 +305,7 @@ html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
  .cs-meta{margin-top:74px}
  body .cs-meta,body .cs-meta *{font-size:16px!important;line-height:21px!important}
 }
-@media(min-width:768px){.cs-lead p.clamp .rest{display:none}}
+.cs-lead p.clamp .rest{display:none}
 /* About page right column: 18/23 (desktop and iPad landscape) */
 @media(min-width:835px){
  body .about-card .ac-right,body .about-card .ac-right *{font-size:18px!important;line-height:23px!important}
@@ -396,3 +392,156 @@ html.locked body>*:not(#gate){display:none!important}
 }
 @media(min-width:1195px){ #gate .g-name{top:24.4px} }
 html,body,#gate *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
+
+/* ===== CCC project page v2 (desktop >=1195): 6 columns, 140px margins, 25px gutters ===== */
+.cs-hero.ccc img{display:none}
+@media(min-width:1195px){
+ body.cspage{--m:9.7222vw;--col:calc((100vw - 2*var(--m) - 125px)/6)}
+ .cs-hero{margin:184px var(--m) 0!important;height:auto;aspect-ratio:1160/751}
+ .cs-hero.ccc{display:flex;align-items:center;justify-content:center}
+ .cs-hero.ccc img{display:block;width:97.5%;height:auto;object-fit:contain}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:var(--m);padding-right:var(--m)}
+ .cs-lead{margin-top:23px}
+ .cs-lead p{max-width:calc(5*var(--col) + 97.8px)}
+ .cs-meta{margin-top:101px}
+ .cs-blocks{margin-top:22.5px}
+ .cs-blocks .b2{height:auto;aspect-ratio:1160/751.5}
+ .cs-story{column-gap:25px;margin-top:-1.5px}
+}
+
+/* ===== CCC project page, iPad landscape (1024-1194): 8 columns, 25px margins, 25px gutters, 24/30 ===== */
+@media(min-width:768px){
+ body.cspage,body.cspage *{line-height:30px!important}
+ body.cspage .cs-meta,body.cspage .cs-meta *{line-height:23px!important}
+}
+@media(min-width:1024px) and (max-width:1194px){
+ body.cspage{--col:calc((100vw - 225px)/8)}
+ .cs-hero{margin:184px 25px 0!important;width:auto;height:auto;aspect-ratio:1144/741}
+ .cs-hero.ccc{display:flex;align-items:center;justify-content:center}
+ .cs-hero.ccc img{display:block;width:97.5%;height:auto;object-fit:contain}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:25px;padding-right:25px}
+ .cs-lead{margin-top:23.5px}
+ .cs-lead p{max-width:988px}
+ .cs-meta{margin-top:101px}
+ .cs-blocks{margin-top:22.5px}
+ .cs-blocks .b2{height:auto;aspect-ratio:1144/741.5}
+ .cs-blocks>.blk:last-child{margin-bottom:0}
+ .cs-story{column-gap:25px;margin-top:23.5px}
+ .cs-story h2{margin:0 0 30px}
+ .cs-story .row{margin:0 0 62px}
+}
+
+/* ===== CCC project page, iPad portrait (768-1023): 25px margins, 20/25 ===== */
+@media(min-width:768px) and (max-width:1023px){
+ body.cspage,body.cspage *{font-size:20px!important;line-height:25px!important}
+ body.cspage .cs-meta,body.cspage .cs-meta *{font-size:18px!important;line-height:23px!important}
+ body.cspage .site-head{padding-top:24px}
+ .cs-hero{margin:158px 25px 0!important;width:auto;height:auto;aspect-ratio:784/509}
+ .cs-hero.ccc{display:flex;align-items:center;justify-content:center}
+ .cs-hero.ccc img{display:block;width:97.5%;height:auto;object-fit:contain}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:25px;padding-right:25px}
+ .cs-lead{margin-top:23px}
+ .cs-lead p{max-width:none}
+ .cs-meta{margin-top:101px}
+ .cs-blocks{margin-top:22px}
+ .cs-blocks .b2{height:auto;aspect-ratio:784/508.7}
+ .cs-blocks>.blk:last-child{margin-bottom:0}
+ .cs-story{display:block;margin-top:24.5px}
+ .cs-story h2{margin:0 0 25px}
+ .cs-story .row{margin:0 0 50px}
+}
+
+/* ===== CCC project page, mobile (<768): 4 columns, 20px margins, 10px gutters, 18/23 ===== */
+@media(max-width:767px){
+ body.cspage,body.cspage *{font-size:18px!important;line-height:23px!important;letter-spacing:0!important}
+ body.cspage .cs-meta,body.cspage .cs-meta *{font-size:14px!important;line-height:19px!important}
+ body.cspage .site-head{padding:16.5px 20px 12px}
+ .cs-cats{display:none}
+ .cs-hero{margin:93px 20px 0!important;width:auto;height:auto;aspect-ratio:350/224.5}
+ .cs-hero.ccc{display:flex;align-items:center;justify-content:center}
+ .cs-hero.ccc img{display:block;width:97.5%;height:auto;object-fit:contain}
+ .cs-lead,.cs-meta,.cs-blocks,.cs-story{padding-left:20px;padding-right:20px}
+ .cs-lead{margin-top:24px}
+ .cs-lead p{max-width:none}
+ .cs-meta{margin-top:60px}
+ .cs-blocks{margin-top:23.5px}
+ .cs-blocks .b2{height:auto;aspect-ratio:350/232.7}
+ .cs-blocks>.blk:last-child{margin-bottom:0}
+ .cs-story{display:block;margin-top:24.5px}
+ .cs-story h2{margin:0 0 23px}
+ .cs-story .row{margin:0 0 46px}
+}
+
+/* ===== About page desktop v3 (>=1195): 6 columns, 140px margins, 25px gutters, 24/30 ===== */
+@media(min-width:1195px){
+ .about-card{padding-left:140px;padding-right:140px}
+ .ac-left{max-width:none}
+ body .about-card .ac-left,body .about-card .ac-left *,body .about-card .ac-right,body .about-card .ac-right *{line-height:30px!important}
+ body .ac-head .ac-close{line-height:30px!important}
+ .about-card .ac-left p{margin-bottom:30px}
+ .about-card .ac-left p:last-child{margin-bottom:0}
+ .ac-left .contact{margin-top:60px}
+ .ac-left .contact p:first-child{margin-bottom:30px}
+ .ac-right section{margin:0 0 60px}
+ .ac-right section:last-child{margin-bottom:0}
+ .ac-right section p:first-child{margin-bottom:30px}
+}
+@media(min-width:1195px){
+ .about-card{padding-top:24.5px}
+ .ac-head{padding-top:24.5px}
+ .ac-left{max-width:564.9px}
+ body .about-card .ac-left .contact,body .about-card .ac-left .contact *{letter-spacing:-.3px!important}
+}
+
+/* ===== About page iPad landscape (1024-1194): 8 columns, 25px margins, 25px gutters, 24/30 ===== */
+@media(min-width:1024px) and (max-width:1194px){
+ .about-card{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));column-gap:25px;align-content:start;padding:24.5px 25px 40px}
+ .ac-head{padding-top:24.5px}
+ .ac-left{grid-column:1 / 5;max-width:none;margin:0}
+ .ac-right{grid-column:6 / 9}
+ body .about-card .ac-left,body .about-card .ac-left *,body .about-card .ac-right,body .about-card .ac-right *{font-size:24px!important;line-height:30px!important}
+ body .about-card .ac-left,body .about-card .ac-left *,body .about-card .ac-right,body .about-card .ac-right *{letter-spacing:-.3px!important}
+ body .ac-head .ac-close{line-height:30px!important}
+ .about-card .ac-left p{margin-bottom:30px}
+ .about-card .ac-left p:last-child{margin-bottom:0}
+ .ac-left .contact{margin-top:60px}
+ .ac-left .contact p:first-child{margin-bottom:30px}
+ .ac-left .contact p:last-child{margin-bottom:0}
+ .ac-right section{margin:0 0 60px}
+ .ac-right section:last-child{margin-bottom:0}
+ .ac-right section p:first-child{margin-bottom:30px}
+}
+
+/* ===== About page iPad portrait (768-1023): single column, 25px margins, 24/30 ===== */
+@media(min-width:768px) and (max-width:1023px){
+ .about-card{display:block;padding:24.5px 25px 40px}
+ .ac-head{padding-top:24.5px}
+ .ac-left{max-width:none;margin:0 0 60px}
+ body .about-card .ac-left,body .about-card .ac-left *,body .about-card .ac-right,body .about-card .ac-right *{font-size:24px!important;line-height:30px!important;letter-spacing:-.3px!important}
+ body .ac-head .ac-close{line-height:30px!important}
+ .about-card .ac-left p{margin-bottom:30px}
+ .about-card .ac-left p:last-child{margin-bottom:0}
+ .ac-left .contact{margin-top:60px}
+ .ac-left .contact p:first-child{margin-bottom:30px}
+ .ac-left .contact p:last-child{margin-bottom:0}
+ .ac-right section{margin:0 0 60px}
+ .ac-right section:last-child{margin-bottom:0}
+ .ac-right section p:first-child{margin-bottom:30px}
+}
+
+/* ===== About page mobile (<768): single column, 20px margins, 18/23 ===== */
+@media(max-width:767px){
+ .about-card{display:block;padding:25.8px 20px 40px}
+ .ac-head{padding:25.8px 20px 0}
+ .ac-left{max-width:345px;margin:0 0 46px}
+ body .about-card .ac-left,body .about-card .ac-left *,body .about-card .ac-right,body .about-card .ac-right *{font-size:18px!important;line-height:23px!important;letter-spacing:-.3px!important}
+ body .ac-head .ac-close{font-size:18px!important;line-height:23px!important}
+ .about-card .ac-left p{margin-bottom:23px}
+ .about-card .ac-left p:last-child{margin-bottom:0}
+ .ac-left .contact{margin-top:46px}
+ .ac-left .contact p:first-child{margin-bottom:23px}
+ .ac-left .contact p:last-child{margin-bottom:0}
+ .ac-right section{margin:0 0 46px}
+ .ac-right section:last-child{margin-bottom:0}
+ .ac-right section p:first-child{margin-bottom:23px}
+}
