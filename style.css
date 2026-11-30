@@ -265,9 +265,9 @@ body.about-page .site-head{mix-blend-mode:normal}
  .site-head,.ac-head{font-size:36px;line-height:40px;letter-spacing:-.36px}
 }
 
-/* Suisse Int'l everywhere; desktop and iPad text 20/25 */
-@font-face{font-family:"Suisse Intl";src:url("fonts/SuisseIntl-Regular-WebM.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-html,body,body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
+/* Circular Std everywhere; desktop and iPad text 20/25 */
+@font-face{font-family:"Circular Std";src:url("fonts/CircularStd-Medium.woff") format("woff");font-weight:100 900;font-style:normal;font-display:swap}
+html,body,body *{font-family:"Circular Std",Helvetica,Arial,sans-serif!important}
 @media(min-width:768px){
  body,body *{font-size:24px!important;line-height:31px!important;letter-spacing:0!important}
 }
@@ -391,7 +391,7 @@ html.locked body>*:not(#gate){display:none!important}
  #gate .g-form{grid-column:3 / 4}
 }
 @media(min-width:1195px){ #gate .g-name{top:24.4px} }
-html,body,#gate *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important}
+html,body,#gate *{font-family:"Circular Std",Helvetica,Arial,sans-serif!important}
 
 /* ===== CCC project page v2 (desktop >=1195): 6 columns, 140px margins, 25px gutters ===== */
 .cs-hero.ccc img{display:none}
