@@ -680,3 +680,8 @@ html body:not(#x).home-page .hp-contact,html body:not(#x).home-page .hp-contact 
 body.home-page .hp-links{margin-top:25px!important}
 @media(min-width:768px){ body.home-page .hp-contact:not(.hp-links){margin-top:174.5px} }
 body.home-page .hp-contact{padding:0 20px;text-wrap:balance} @media(min-width:768px){body.home-page .hp-contact{padding:0 25px}}
+/* site name: 22/27 mobile, 28/34 from 768px up (all pages) */
+html body:not(#x):not(#w) .hh-name,html body:not(#x):not(#w) .ph-name,html:not(#y):not(#w) #gate .g-name{font-size:22px!important;line-height:27px!important}
+@media(min-width:768px){
+ html body:not(#x):not(#w) .hh-name,html body:not(#x):not(#w) .ph-name,html:not(#y):not(#w) #gate .g-name{font-size:28px!important;line-height:34px!important}
+}
