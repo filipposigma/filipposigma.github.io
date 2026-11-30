@@ -545,8 +545,8 @@ html,body,#gate *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important
  .ac-right section p:first-child{margin-bottom:25px}
 }
 
-/* ===== All pages, iPad (both orientations) and mobile (<=1194): 20px text on 25px line height; services list keeps its own size ===== */
-@media(max-width:1194px){
+/* ===== All pages, every size (desktop, iPad both orientations, mobile): 20px text on 25px line height; services list keeps its own size ===== */
+@media(min-width:0px){
  html body:not(#x),html body:not(#x) *{font-size:20px!important;line-height:25px!important}
  html body:not(#x) .cs-meta,html body:not(#x) .cs-meta *{font-size:18px!important;line-height:23px!important}
  .cs-lead .more{margin-top:25px}
@@ -563,7 +563,10 @@ html,body,#gate *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important
 @media(max-width:767px){
  html body:not(#x) .cs-meta,html body:not(#x) .cs-meta *{font-size:14px!important;line-height:19px!important}
 }
-@media(min-width:1024px) and (max-width:1194px){
+@media(min-width:1024px){
  .cs-story h2{margin:0 0 25px}
  .cs-story .row{margin:0 0 50px}
+}
+@media(min-width:1195px){
+ html body:not(#x) .cs-meta,html body:not(#x) .cs-meta *{font-size:18px!important;line-height:24px!important}
 }
