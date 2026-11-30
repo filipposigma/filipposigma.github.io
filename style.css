@@ -672,3 +672,4 @@ body.cspage .ph-dot{justify-self:end;width:13.75px;height:13.75px;border-radius:
 }
 @media(min-width:1195px){ body.cspage .site-head.ph{padding-left:140px!important;padding-right:140px!important} }
 body.cspage .ph-back svg{stroke-width:2.3}
+@media(min-width:1195px){ body.home-page .site-head{padding-left:140px!important;padding-right:140px!important} }
