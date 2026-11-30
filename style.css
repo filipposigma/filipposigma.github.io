@@ -352,7 +352,7 @@ html,body,body *{font-family:"Circular Std",Helvetica,Arial,sans-serif!important
  .cs-hero{margin:215px 25px 0!important;width:auto;height:900px}
  .cs-lead{margin-top:27px}
  .cs-lead p{max-width:1213px}
- .cs-meta{margin-top:123px}
+ .cs-meta{margin-top:125.1px}
  .cs-blocks{margin-top:23.5px}
  .cs-blocks .b2{aspect-ratio:auto;height:900px}
  .cs-story{margin-top:4px}
@@ -707,3 +707,33 @@ html,body,html body,body.home-page,body.cspage,body.about-page{--bg:#fff!importa
  .cs-meta{margin-top:86px}
  .cs-blocks{margin-top:100px}
 }
+
+/* ===== Project pages v30: intro, text sizes/colours, layout from 768px ===== */
+.cs-intro{display:none}
+html body:not(#x):not(#w).cspage .cs-lead,html body:not(#x):not(#w).cspage .cs-lead *,html body:not(#x):not(#w).cspage .cs-story,html body:not(#x):not(#w).cspage .cs-story *{font-size:22px!important;line-height:25px!important;color:#404040!important;letter-spacing:0!important}
+html body:not(#x):not(#w).cspage .cs-meta,html body:not(#x):not(#w).cspage .cs-meta *{font-size:15px!important;line-height:18px!important;color:#808080!important;letter-spacing:0!important}
+html body:not(#x):not(#w).cspage .cs-intro{font-size:36px!important;line-height:39px!important;letter-spacing:0!important;color:#621DFF!important}
+html body:not(#x):not(#w).cspage.lsd .cs-intro{color:#FF0000!important}
+@media(min-width:768px){
+ body.cspage{--L:85px}
+ body.cspage .cs-intro{display:block;box-sizing:border-box;height:545.5px;margin:0;padding:224.7px var(--L) 0;text-align:center}
+ body.cspage .cs-hero{margin-top:0!important}
+ body.cspage .cs-lead,body.cspage .cs-meta,body.cspage .cs-story{padding-left:var(--L)!important;padding-right:var(--L)!important}
+ body.cspage .cs-lead{margin-top:99.5px}
+ body.cspage .cs-lead p.clamp{display:block!important;overflow:visible!important;-webkit-line-clamp:unset!important;max-width:calc((100vw - 2*var(--L))*.8)!important}
+ body.cspage .cs-lead p.clamp br{display:inline!important}
+ body.cspage .cs-lead p.clamp .rest{display:inline!important}
+ body.cspage .cs-lead .more{display:none!important}
+ body.cspage .cs-meta{margin-top:55.9px}
+ body.cspage .cs-blocks{margin-top:113.8px}
+ body.cspage .cs-story{display:block!important;margin-top:125.1px}
+ body.cspage .cs-story .col{display:block;max-width:calc((100vw - 2*var(--L))*.8);padding:0!important}
+ body.cspage .cs-story .row{margin:0 0 50px}
+ body.cspage .cs-story h2{margin:0 0 25px}
+ body.cspage .cs-end{height:237.7px}
+ body.cspage.lsd .cs-end{height:385px}
+}
+@media(min-width:1024px){ body.cspage{--L:125px} }
+@media(min-width:1195px){ body.cspage{--L:240px} }
+
+@media(min-width:1195px){ body.cspage .cs-hero{aspect-ratio:1160/750!important} body.cspage .cs-blocks .b2{aspect-ratio:1160/750!important} }
