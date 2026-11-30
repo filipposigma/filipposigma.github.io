@@ -673,3 +673,10 @@ body.cspage .ph-dot{justify-self:end;width:13.75px;height:13.75px;border-radius:
 @media(min-width:1195px){ body.cspage .site-head.ph{padding-left:140px!important;padding-right:140px!important} }
 body.cspage .ph-back svg{stroke-width:2.3}
 @media(min-width:1195px){ body.home-page .site-head{padding-left:140px!important;padding-right:140px!important} }
+
+/* homepage v30b: bio + contact text, black, 20/25 */
+.ph-dot{display:none!important}
+html body:not(#x).home-page .hp-contact,html body:not(#x).home-page .hp-contact *{font-size:20px!important;line-height:25px!important;color:#000!important;letter-spacing:-.2px!important}
+body.home-page .hp-links{margin-top:25px!important}
+@media(min-width:768px){ body.home-page .hp-contact:not(.hp-links){margin-top:174.5px} }
+body.home-page .hp-contact{padding:0 20px;text-wrap:balance} @media(min-width:768px){body.home-page .hp-contact{padding:0 25px}}
