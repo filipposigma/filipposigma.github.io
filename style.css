@@ -683,5 +683,10 @@ body.home-page .hp-contact{padding:0 20px;text-wrap:balance} @media(min-width:76
 /* site name: 22/27 mobile, 28/34 from 768px up (all pages) */
 html body:not(#x):not(#w) .hh-name,html body:not(#x):not(#w) .ph-name,html:not(#y):not(#w) #gate .g-name{font-size:22px!important;line-height:27px!important}
 @media(min-width:768px){
- html body:not(#x):not(#w) .hh-name,html body:not(#x):not(#w) .ph-name,html:not(#y):not(#w) #gate .g-name{font-size:28px!important;line-height:34px!important}
+ html body:not(#x):not(#w) .hh-name,html body:not(#x):not(#w) .ph-name,html:not(#y):not(#w) #gate .g-name{font-size:26px!important;line-height:32px!important}
 }
+
+/* all pages, all devices: white background */
+html,body,html body,body.home-page,body.cspage,body.about-page{--bg:#fff!important;background:#fff!important}
+#gate{background:#fff!important}
+.site-head,.site-head.over{background:transparent!important}
