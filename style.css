@@ -786,8 +786,8 @@ body.home-page .hp{padding-bottom:80.8px}
 }
 
 /* ===== Info page v31: full-screen green, bio + contact ===== */
-html:has(body.info-page){background:#004D30!important}
-html body.info-page{--bg:#004D30!important;background:#004D30!important;color:#fff;margin:0}
+html:has(body.info-page){background:#000000!important}
+html body.info-page{--bg:#000000!important;background:#000000!important;color:#fff;margin:0}
 body.info-page .in-head{position:absolute;top:0;left:0;right:0;z-index:5;display:grid;grid-template-columns:1fr auto;align-items:center;padding:19.8px 20px 0}
 body.info-page .in-head a{color:#fff!important;text-decoration:none;display:block}
 body.info-page .in-name{justify-self:start;text-align:left;white-space:nowrap}
@@ -888,7 +888,7 @@ html body:not(#x):not(#w).pj-page .pj-colo,html body:not(#x):not(#w).pj-page .pj
 }
 
 /* ===== Password gate v32: green, white text, rounded white button ===== */
-html:not(#y):not(#w):not(#v) #gate{background:#004D30!important;color:#fff!important}
+html:not(#y):not(#w):not(#v) #gate{background:#000000!important;color:#fff!important}
 html:not(#y):not(#w):not(#v) #gate .g-name{color:#fff!important;top:calc(21px - 0px)!important;font-size:22px!important;line-height:27px!important;letter-spacing:0!important}
 html:not(#y):not(#w):not(#v) #gate .g-grid{left:0!important;right:0!important;transform:none!important;width:auto!important;top:20vh!important;padding:0 20px;box-sizing:border-box}
 html:not(#y):not(#w):not(#v) #gate .g-txt,html:not(#y):not(#w):not(#v) #gate .g-mail{font-size:26px!important;line-height:27px!important;letter-spacing:0!important;color:#fff!important;margin:0!important}
@@ -937,3 +937,12 @@ body.pj-page .pj-head.diff{mix-blend-mode:difference}
 @media (min-width:768px){body.pj-page .pj-text p+p{margin-top:27px}}
 html body:not(#x):not(#w):not(#v).pj-page .pj-text,html body:not(#x):not(#w):not(#v).pj-page .pj-text *,html body:not(#x):not(#w):not(#v).pj-page .pj-story,html body:not(#x):not(#w):not(#v).pj-page .pj-story *{font-size:24px!important;line-height:27px!important;letter-spacing:-.22px!important}
 body.pj-page .pj-text p+p{margin-top:27px}
+/* ===== All headers 24px (desktop + iPad) ===== */
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).home-page .hh-name,html body:not(#x):not(#w):not(#v).home-page .hh-info,html body:not(#x):not(#w):not(#v).info-page .in-head *,html body:not(#x):not(#w):not(#v).pj-page .pj-head *,html:not(#y):not(#w):not(#v) #gate .g-name{font-size:24px!important;line-height:29px!important}
+ body.home-page .site-head{padding-top:26px!important}
+ body.info-page .in-head,body.pj-page .pj-head{padding-top:26px}
+ html:not(#y):not(#w):not(#v) #gate .g-name{top:26.5px!important}
+}
+/* ===== Letter spacing 0.4% everywhere ===== */
+html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body *,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body *::before,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body *::after,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body input::placeholder{letter-spacing:.004em!important}
