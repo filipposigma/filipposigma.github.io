@@ -987,3 +987,85 @@ body.pj-page .pj-site{display:none}
  body.info-page .in-head,body.pj-page .pj-head{padding-left:25px!important;padding-right:25px!important}
  html:not(#y):not(#w):not(#v) #gate .g-name{padding-left:25px!important}
 }
+@media (min-width:768px) and (max-width:1023px){body.pj-page .pj-desc{width:calc(100% - 50px)}}
+@media (min-width:1024px) and (max-width:1194px){body.pj-page .pj-desc{width:80%}}
+
+/* ===== v34: white sticky bar on every page + project pages rebuilt to the LSD PDF ===== */
+.bar{position:fixed;top:0;left:0;right:0;height:60px;background:#fff;z-index:60;display:flex;align-items:center;justify-content:flex-start;padding:0 20px;box-sizing:border-box;mix-blend-mode:normal}
+html body:not(#x):not(#w):not(#v) .bar a{font-size:22px!important;line-height:27px!important;color:#404040!important;text-decoration:none!important;mix-blend-mode:normal!important}
+@media (min-width:768px){
+ .bar{height:64px;justify-content:center;padding:0 25px}
+ html body:not(#x):not(#w):not(#v) .bar a{font-size:25px!important;line-height:30px!important}
+}
+/* gate name back to centre */
+@media (min-width:768px){html:not(#y):not(#w):not(#v) #gate .g-name{text-align:center!important;padding-left:0!important}}
+
+/* project pages: white intro, accent-coloured */
+body.pj-page.ccc{--ac:#6F2DFF}
+body.pj-page.lsd{--ac:#BC5ED6}
+html body:not(#x):not(#w):not(#v).pj-page .pj-hero{height:auto!important;min-height:0!important;background:#fff!important;position:static!important;padding:112px 0 0}
+html body:not(#x):not(#w):not(#v).pj-page .pj-desc{position:static!important;transform:none!important;width:calc(100% - 50px)!important;max-width:1040px;margin:0 auto!important;text-align:center;color:var(--ac)!important}
+html body:not(#x):not(#w):not(#v).pj-page .pj-role{position:static!important;margin:30px 0 0!important;text-align:center;color:var(--ac)!important}
+html body:not(#x):not(#w):not(#v).pj-page .pj-desc *{color:inherit!important}
+html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1{margin-top:40px}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-hero{padding-top:134px}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-desc{font-size:40px!important;line-height:44px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-role{font-size:24px!important;line-height:29px!important;margin-top:48px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1{margin-top:58px}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-text,html body:not(#x):not(#w):not(#v).pj-page .pj-text *,html body:not(#x):not(#w):not(#v).pj-page .pj-story,html body:not(#x):not(#v):not(#w).pj-page .pj-story *{font-size:25px!important;line-height:30px!important}
+ body.pj-page .pj-text p+p{margin-top:30px}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-colo,html body:not(#x):not(#w):not(#v).pj-page .pj-colo *{font-size:20px!important;line-height:24px!important}
+ body.pj-page .pj-colo li.gap{height:24px}
+ body.pj-page .pj-text{margin-top:130px}
+}
+@media (min-width:1195px){ body.pj-page .pj-text,body.pj-page .pj-story{max-width:1040px} }
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-hero{padding-top:142.5px}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-role{margin-top:41.5px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1{margin-top:56px}
+ body.pj-page .pj-text{margin-top:131.5px}
+ html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8) body .pj-desc{letter-spacing:.004em!important}
+ .bar{padding-top:1px;box-sizing:border-box}
+}
+@media (min-width:768px){
+ body.pj-page .pj-text{margin-bottom:10px}
+ body.pj-page .pj-colo{margin-top:30px;padding-bottom:264px}
+}
+/* CCC page per PDF */
+@media (min-width:768px){
+ body.pj-page.ccc .pj-img.i1{margin-top:62px}
+ body.pj-page.ccc .pj-text{margin-bottom:4px}
+ body.pj-page.ccc .pj-story .row{margin-bottom:60px}
+ body.pj-page.ccc .pj-story .row:last-child{margin-bottom:0}
+ body.pj-page.ccc .pj-story h2{margin-bottom:30px}
+ body.pj-page.ccc .pj-colo{margin-top:25px;padding-bottom:339px}
+}
+@media (min-width:1195px){ body.pj-page.ccc .pj-text,body.pj-page.ccc .pj-story{max-width:918px} }
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page.ccc .pj-img.i1{margin-top:62px}
+ body.pj-page.ccc .pj-text{margin-bottom:8px}
+ body.pj-page.ccc .pj-story{margin-top:131.5px;margin-bottom:4px}
+}
+@media (min-width:768px){ body.pj-page.ccc .pj-text{margin-bottom:12px} }
+@media (min-width:768px){
+ body.pj-page.ccc .pj-text,body.pj-page.ccc .pj-story{margin-bottom:0}
+ html body:not(#x):not(#w):not(#v).pj-page.ccc .pj-img.i2,html body:not(#x):not(#w):not(#v).pj-page.ccc .pj-img.i3{margin-top:122px!important}
+}
+
+/* ===== Homepage per v1 PDF (desktop): 40px margins, 667x500 tiles, 25px text ===== */
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-name,html body:not(#x):not(#w):not(#v).home-page .hp-contact,html body:not(#x):not(#w):not(#v).home-page .hp-contact *{font-size:25px!important;line-height:30px!important}
+}
+@media (min-width:1195px){
+ body.home-page .hp-tiles{margin-left:40px!important;margin-right:40px!important;column-gap:26px}
+ body.home-page .hp-img{height:auto;aspect-ratio:4/3}
+}
+@media (min-width:768px){
+ html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8) body.home-page .hp-contact,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8) body.home-page .hp-contact *{letter-spacing:-.012em!important}
+}
+@media (min-width:1195px){
+ body.home-page .hp-name{margin-top:17.25px}
+ body.home-page .hp-contact{margin-top:467px!important}
+ body.home-page .hp{padding-bottom:74px}
+}
