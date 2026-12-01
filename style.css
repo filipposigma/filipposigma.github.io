@@ -1388,3 +1388,37 @@ html body:not(#x):not(#w):not(#v) .bar a{color:#BFBFBF!important;pointer-events:
 }
 /* name is always visible (no hide on scroll) */
 .bar,.bar.away{transform:none!important;transition:none!important}
+
+/* ===== Homepage v6: no header, bio at top ===== */
+@media (min-width:1195px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin-top:27px!important}
+ body.home-page .hp-tiles{margin-top:52px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:340px!important;margin-bottom:40px!important}
+}
+@media (min-width:1024px) and (max-width:1194px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin-top:27px!important}
+ body.home-page .hp-tiles{margin-top:52px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:640px!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin-top:27px!important}
+ body.home-page .hp-tiles{margin-top:52px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:97px!important}
+}
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin:17.8px 20px 0!important;font-size:18px!important;line-height:21px!important;width:352px!important}
+ body.home-page .hp-tiles{margin-top:39.2px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-name{font-size:18px!important;line-height:21px!important;margin-top:9px!important}
+ body.home-page .hp-tile+.hp-tile{margin-top:-4.6px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:150.8px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact,html body:not(#x):not(#w):not(#v).home-page .hp-contact *{font-size:18px!important;line-height:21px!important}
+}
+@media (min-width:1195px){ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:495.8px!important;margin-bottom:35.2px!important} }
+@media (min-width:1024px) and (max-width:1194px){ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:642px!important} }
+@media (min-width:768px) and (max-width:1023px){ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:422px!important} }
+@media (max-width:767px){ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:223px!important;margin-bottom:44px!important} }
+/* mobile project: intro width 316, 3.7px tighter under the image */
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-hero{padding-top:28.9px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-desc{width:316px!important;max-width:316px!important}
+}
