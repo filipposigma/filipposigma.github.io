@@ -946,3 +946,9 @@ body.pj-page .pj-text p+p{margin-top:27px}
 }
 /* ===== Letter spacing 0.4% everywhere ===== */
 html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body *,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body *::before,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body *::after,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) body input::placeholder{letter-spacing:.004em!important}
+/* ===== Type refinement: optical tracking by size, kerning + ligatures ===== */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;font-kerning:normal;font-feature-settings:"kern" 1,"liga" 1;font-variant-ligatures:common-ligatures}
+@media (min-width:768px){
+ html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .pj-desc,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .in-bio,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body #gate .g-txt,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body #gate .g-mail,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body #gate .g-mail a,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .in-contact,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .in-contact *{letter-spacing:-.012em!important}
+}
+html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .pj-colo,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .pj-colo *,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body #gate .g-err{letter-spacing:.012em!important}
