@@ -1363,3 +1363,15 @@ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin:116px 20px 0!importan
  html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i2{margin-top:115.8px!important}
  html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i3{margin-top:73.4px!important}
 }
+/* mobile colophon 16/19 */
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-colo,html body:not(#x):not(#w):not(#v).pj-page .pj-colo *{font-size:16px!important;line-height:19px!important}
+}
+/* colophon 16/19 on desktop + iPad too */
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-colo,html body:not(#x):not(#w):not(#v).pj-page .pj-colo *{font-size:16px!important;line-height:19px!important}
+}
+
+/* homepage tile covers (all sizes) */
+html body:not(#x):not(#w):not(#v).home-page .hp-tile:nth-child(1) .hp-img{background:#C0BFBD url(/img/home/ccc-cover.jpg) center/cover no-repeat!important}
+html body:not(#x):not(#w):not(#v).home-page .hp-tile:nth-child(2) .hp-img{background:#7819FF url(/img/home/lsd-cover.jpg) center/cover no-repeat!important}
