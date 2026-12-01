@@ -955,3 +955,6 @@ html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .pj-col
 /* ===== Scroll fade + blur near header (project pages) ===== */
 .fx-band{position:fixed;left:0;right:0;top:0;height:150px;z-index:4;pointer-events:none;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 52px,transparent 150px);mask-image:linear-gradient(to bottom,#000 0,#000 52px,transparent 150px)}
 body.pj-page .pj-head{z-index:6}
+/* project header: same blend effect as homepage, always on */
+html body:not(#x):not(#w):not(#v).pj-page .pj-head,html body:not(#x):not(#w):not(#v).pj-page .pj-head *{color:#BFBFBF!important}
+body.pj-page .pj-head{mix-blend-mode:difference}
