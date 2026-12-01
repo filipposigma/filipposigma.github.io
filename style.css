@@ -922,3 +922,18 @@ html:not(#y):not(#w):not(#v) #gate .g-err{margin-top:31px!important}
  html:not(#y):not(#w):not(#v) #gate .g-err{margin-top:26px!important}
 }
 @media (min-width:768px){html:not(#y):not(#w):not(#v) #gate .g-name{top:25px!important}}
+
+/* ===== Project header v32: fixed; white over colour block, blend effect afterwards ===== */
+body.pj-page .pj-head{position:fixed!important}
+html body:not(#x):not(#w).pj-page .pj-head.diff,html body:not(#x):not(#w).pj-page .pj-head.diff *{color:#BFBFBF!important}
+body.pj-page .pj-head.diff{mix-blend-mode:difference}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-head *{font-size:24px!important;line-height:29px!important}
+ body.pj-page .pj-head{padding-top:24px}
+}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-text,html body:not(#x):not(#w):not(#v).pj-page .pj-text *,html body:not(#x):not(#w):not(#v).pj-page .pj-story,html body:not(#x):not(#w):not(#v).pj-page .pj-story *{font-size:24px!important;line-height:27px!important;letter-spacing:-.22px!important}
+}
+@media (min-width:768px){body.pj-page .pj-text p+p{margin-top:27px}}
+html body:not(#x):not(#w):not(#v).pj-page .pj-text,html body:not(#x):not(#w):not(#v).pj-page .pj-text *,html body:not(#x):not(#w):not(#v).pj-page .pj-story,html body:not(#x):not(#w):not(#v).pj-page .pj-story *{font-size:24px!important;line-height:27px!important;letter-spacing:-.22px!important}
+body.pj-page .pj-text p+p{margin-top:27px}
