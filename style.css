@@ -1375,3 +1375,14 @@ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin:116px 20px 0!importan
 /* homepage tile covers (all sizes) */
 html body:not(#x):not(#w):not(#v).home-page .hp-tile:nth-child(1) .hp-img{background:#C0BFBD url(/img/home/ccc-cover.jpg) center/cover no-repeat!important}
 html body:not(#x):not(#w):not(#v).home-page .hp-tile:nth-child(2) .hp-img{background:#7819FF url(/img/home/lsd-cover.jpg) center/cover no-repeat!important}
+
+/* ===== No white bar: name overlays content with difference-blend effect ===== */
+html body:not(#x):not(#w):not(#v) .bar{background:transparent!important;mix-blend-mode:difference!important;pointer-events:none;height:90px!important;align-items:flex-start!important;justify-content:center!important;padding:43.5px 25px 0!important}
+html body:not(#x):not(#w):not(#v) .bar a{color:#BFBFBF!important;pointer-events:auto;mix-blend-mode:normal!important}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i1{margin-top:25px!important}
+}
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v) .bar{height:44px!important;align-items:center!important;padding:0 20px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i1{margin-top:15px!important}
+}
