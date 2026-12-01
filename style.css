@@ -1104,3 +1104,7 @@ html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1{margin-top:40px}
 }
 @media (max-width:767px){ body.pj-page .pj-story{margin-top:70.5px} }
 @media (max-width:767px){ body.pj-page .pj-colo{padding-bottom:284.5px} }
+/* text column width = reference (880px) */
+@media (min-width:768px){
+ body.pj-page.ccc .pj-text,body.pj-page.ccc .pj-story,body.pj-page .pj-text,body.pj-page .pj-story{width:100%!important;max-width:880px!important}
+}
