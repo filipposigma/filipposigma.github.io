@@ -1386,3 +1386,5 @@ html body:not(#x):not(#w):not(#v) .bar a{color:#BFBFBF!important;pointer-events:
  html body:not(#x):not(#w):not(#v) .bar{height:44px!important;align-items:center!important;padding:0 20px!important}
  html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i1{margin-top:15px!important}
 }
+/* name is always visible (no hide on scroll) */
+.bar,.bar.away{transform:none!important;transition:none!important}
