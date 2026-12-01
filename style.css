@@ -956,3 +956,34 @@ html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) body .pj-col
 /* project header: same blend effect as homepage, always on */
 html body:not(#x):not(#w):not(#v).pj-page .pj-head,html body:not(#x):not(#w):not(#v).pj-page .pj-head *{color:#BFBFBF!important}
 body.pj-page .pj-head{mix-blend-mode:difference}
+/* ===== Header v33 (desktop + iPad): site name left, page title centre (projects), info right ===== */
+body.pj-page .pj-site{display:none}
+@media (min-width:768px){
+ /* homepage */
+ body.home-page .site-head{grid-template-columns:1fr auto!important}
+ body.home-page .site-head>span{display:none!important}
+ body.home-page .hh-name{justify-self:start!important;text-align:left!important}
+ /* project pages */
+ body.pj-page .pj-site{display:block;justify-self:start;text-align:left;white-space:nowrap}
+ body.pj-page .pj-head{grid-template-columns:1fr auto 1fr}
+ body.pj-page .pj-name{justify-self:center;text-align:center;pointer-events:none}
+ body.pj-page .pj-info{justify-self:end}
+ /* info page */
+ body.info-page .in-head{grid-template-columns:1fr}
+ body.info-page .in-head>span{display:none}
+ body.info-page .in-name{justify-self:start;text-align:left}
+ /* password page */
+ html:not(#y):not(#w):not(#v) #gate .g-name{text-align:left!important;padding-left:25px}
+}
+@media (min-width:1195px){
+ html:not(#y):not(#w):not(#v) #gate .g-name{padding-left:40px}
+}
+@media (max-width:767px){body.pj-page .pj-head .pj-site{display:none!important}}
+/* ===== Margins 25px on desktop + iPad ===== */
+@media (min-width:768px){
+ html body.pj-page{--m:25px!important}
+ body.home-page .site-head{padding-left:25px!important;padding-right:25px!important}
+ body.home-page .hp-tiles{margin-left:25px!important;margin-right:25px!important}
+ body.info-page .in-head,body.pj-page .pj-head{padding-left:25px!important;padding-right:25px!important}
+ html:not(#y):not(#w):not(#v) #gate .g-name{padding-left:25px!important}
+}
