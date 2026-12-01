@@ -1332,3 +1332,34 @@ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin:116px 20px 0!importan
 /* header hides on scroll down, returns on scroll up */
 .bar{transition:transform .3s ease!important}
 .bar.away{transform:translateY(-100%)!important}
+
+/* ===== Mobile v4 (CCC iPhone SVG): images margin 15, text margin 30, body 18/22 ===== */
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj{padding-left:15px!important;padding-right:15px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1,html body:not(#x):not(#w):not(#v).pj-page .pj-img.i2,html body:not(#x):not(#w):not(#v).pj-page .pj-img.i3{height:250px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-hero{margin-left:0!important;margin-right:0!important;padding-left:0!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-desc{margin-left:15px!important;width:330px!important;max-width:330px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-role{margin-left:15px!important}
+ body.pj-page.first .pj-text,body.pj-page.first .pj-story{width:330px!important;margin-left:15px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-text,html body:not(#x):not(#w):not(#v).pj-page.first .pj-text *,html body:not(#x):not(#w):not(#v).pj-page.first .pj-story,html body:not(#x):not(#w):not(#v).pj-page.first .pj-story *{font-size:18px!important;line-height:22px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-colo{margin-left:15px!important}
+}
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-hero{padding-top:32.6px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-role{margin-top:29.2px!important}
+ body.pj-page.first .pj-text{margin-top:62.4px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i2{margin-top:116.8px!important}
+ body.pj-page.first .pj-story{margin-top:73.6px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i3{margin-top:86.4px!important}
+ body.pj-page.first .pj-colo{margin-top:20.2px!important;padding-bottom:623.8px!important}
+}
+@media (max-width:767px){
+ body.pj-page.first .pj-story h2{margin-bottom:22px!important}
+ body.pj-page.first .pj-story .row{margin-bottom:44px!important}
+ body.pj-page.first .pj-story .row:last-child{margin-bottom:0!important}
+ body.pj-page.first .pj-text p+p{margin-top:22px!important}
+}
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i2{margin-top:115.8px!important}
+ html body:not(#x):not(#w):not(#v).pj-page.first .pj-img.i3{margin-top:73.4px!important}
+}
