@@ -10,7 +10,12 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="../style.css?v=297">
+<script>
+document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var l=window.scrollY,t=false;
+function u(){var y=window.scrollY;if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
+window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true})});
+</script>
+<link rel="stylesheet" href="../style.css?v=298">
 </head><body class="pj-page lsd first">
 <header class="bar"><a href="/">Filippos Saltsidis</a></header>
 

@@ -1328,3 +1328,7 @@ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin:116px 20px 0!importan
  body.home-page .hp-tile+.hp-tile{margin-top:-30.5px!important}
  html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:239.7px!important}
 }
+
+/* header hides on scroll down, returns on scroll up */
+.bar{transition:transform .3s ease!important}
+.bar.away{transform:translateY(-100%)!important}
