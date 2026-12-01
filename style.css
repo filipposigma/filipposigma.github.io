@@ -1529,3 +1529,5 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b).pj-page.first .pj-hero,html bo
  html body:not(#x):not(#w):not(#v):not(#a):not(#b).home-page .hp-bio{margin-top:69px!important}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b).home-page .hp-contact{margin-top:128.2px!important;margin-bottom:42.3px!important}
 }
+/* every page white, header same white */
+html body.home-page,html body{background:#fff!important}
