@@ -1111,3 +1111,57 @@ html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1{margin-top:40px}
 @media (min-width:768px){
  body.pj-page.ccc .pj-text,body.pj-page.ccc .pj-story,body.pj-page .pj-text,body.pj-page .pj-story{max-width:960px!important}
 }
+
+/* ===== Project intro 32/37, role 18px grey ===== */
+html body:not(#x):not(#w):not(#v).pj-page .pj-role,html body:not(#x):not(#w):not(#v).pj-page .pj-role *{color:#808080!important}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-desc{font-size:32px!important;line-height:37px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-role{font-size:18px!important;line-height:22px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1{margin-top:77px}
+ html body:not(#x):not(#w):not(#v).pj-page.ccc .pj-img.i1{margin-top:83px}
+}
+
+/* ===== Mobile v2 (PDF): text column x=40..~356, role 14px, colophon 14/17 at x=40 ===== */
+@media (max-width:767px){
+ body.pj-page .pj-text,body.pj-page .pj-story{width:316px!important;max-width:none!important;margin-left:20px!important;margin-right:0!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-desc{width:316px!important;max-width:none!important;margin-left:40px!important;margin-right:0!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-role{font-size:14px!important;line-height:17px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-colo,html body:not(#x):not(#w):not(#v).pj-page .pj-colo *{font-size:14px!important;line-height:17px!important}
+ body.pj-page .pj-colo{margin-left:20px!important}
+ body.pj-page .pj-colo li.gap{display:none!important}
+}
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v).pj-page .pj-desc{width:308px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-role{margin-top:41px!important}
+ html body:not(#x):not(#w):not(#v).pj-page .pj-img.i1{margin-top:49px}
+}
+@media (max-width:767px){
+ html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) body.pj-page .pj-desc,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) body.pj-page .pj-role,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) body.pj-page .pj-colo,html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) body.pj-page .pj-colo *{letter-spacing:0!important}
+}
+@media (max-width:767px){ body.pj-page .pj-colo{padding-bottom:187.5px;margin-top:16px} }
+
+/* ===== Homepage v2 (PDF): bio, 683x767 tiles, contact 32px black left/right ===== */
+html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin:116px 20px 0!important;font-size:20px!important;line-height:24px!important;color:#404040!important;text-align:left!important}
+.hp-br{display:none}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin:152px 25px 0!important;font-size:25px!important;line-height:28px!important}
+ .hp-br{display:inline}
+ body.home-page .hp-tiles{margin-top:69.5px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact{display:flex!important;flex-wrap:wrap;justify-content:space-between!important;gap:8px 25px;padding:0 25px!important;text-align:left!important;margin-top:340px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact,html body:not(#x):not(#w):not(#v).home-page .hp-contact *{font-size:32px!important;line-height:38px!important;color:#000!important}
+}
+@media (min-width:1024px){
+ body.home-page .hp-tiles{margin-left:25px!important;margin-right:25px!important;column-gap:24px!important}
+ body.home-page .hp-img{height:auto!important;aspect-ratio:683/767!important}
+}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-bio{margin-top:159.5px!important}
+ body.home-page .hp-tiles{margin-top:61.5px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:337.5px!important}
+}
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v).home-page .hp-contact{margin-top:336.5px!important}
+ body.home-page .hp-tiles{margin-top:62px!important}
+ html body:not(#x):not(#w):not(#v).home-page .hp{padding-bottom:39px!important}
+}
+@media (min-width:1195px){ html body:not(#x):not(#w):not(#v).home-page .hp-name{margin-top:18.5px!important} }
