@@ -1728,3 +1728,4 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-lead{fon
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-head{padding-top:96px;padding-bottom:64px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{padding-bottom:90px}
 }
+html body.home-page .pv-fade.is-hidden{opacity:0!important;transition:opacity .4s ease-in-out!important}
