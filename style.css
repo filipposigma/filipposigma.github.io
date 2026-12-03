@@ -1657,3 +1657,17 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{margi
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li{font-size:14px!important;line-height:17px!important}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li.gap{height:17px}
 }
+
+body.pv-page.nsi{--ac:#FF5153}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-hero{height:782px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-text{padding-bottom:153.5px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-colo{margin-top:27px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi.pv-page .pv{padding-bottom:119px}
+@media (max-width:1194px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-hero{height:auto;aspect-ratio:1390/782}
+}
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-hero{height:auto;aspect-ratio:3/2}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-text{padding-bottom:58px}
+}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-hero img{object-position:50% 50%}
