@@ -1534,3 +1534,126 @@ html body.home-page,html body{background:#fff!important}
 /* project pages: no grey panel, everything #FFFFFF */
 html body:not(#x):not(#w):not(#v):not(#a):not(#b).pj-page.first .pj::before{background:#fff!important}
 html body.pj-page,html body.home-page{background:#FFFFFF!important}
+
+/* ===== homepage v9 (desktop 1440 PDF): centred blue lead, email, two tiles ===== */
+html body.home-page{background:#FFFFFF!important}
+.hm{display:block;margin:0;padding:134.1px 25px 186px;text-align:center;background:#fff}
+html body:not(#x).home-page .hm-lead{margin:0;padding:0;font-size:38.8px!important;line-height:44px!important;font-weight:500;color:#1E73BE!important;letter-spacing:0!important;text-align:center}
+html body:not(#x).home-page .hm-mail{margin:27.4px 0 0;padding:0;font-size:24.2px!important;line-height:24.2px!important;color:#1E73BE!important;letter-spacing:0!important;text-align:center}
+html body:not(#x).home-page .hm-mail a{color:#1E73BE!important;text-decoration:none}
+html body:not(#x).home-page .hm-mail a:hover{text-decoration:underline;text-underline-offset:4px}
+html body:not(#x).home-page .hm-tiles{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;row-gap:24px;margin:78.3px 0 0;text-align:left}
+html body:not(#x).home-page .hm-tile{display:block;color:#404040;text-decoration:none;margin:0}
+html body:not(#x).home-page .hm-img{display:block;width:100%;aspect-ratio:683/512;overflow:hidden;background:#c4c4c4}
+html body:not(#x).home-page .hm-img img{display:block;width:100%;height:100%;object-fit:cover}
+html body:not(#x).home-page .hm-cap{display:block;margin:12px 0 0;font-size:18px!important;line-height:18px!important;color:#404040!important;letter-spacing:0!important}
+html body:not(#x).home-page .hm-tile.is-soon{cursor:default}
+/* iPad (no designs yet: same layout, scaled type) */
+@media (min-width:1024px) and (max-width:1194px){
+ .hm{padding-top:108px}
+ html body:not(#x).home-page .hm-lead{font-size:32px!important;line-height:36px!important}
+ html body:not(#x).home-page .hm-mail{margin-top:22px;font-size:20px!important;line-height:20px!important}
+ html body:not(#x).home-page .hm-tiles{margin-top:64px}
+}
+@media (min-width:768px) and (max-width:1023px){
+ .hm{padding-top:96px}
+ html body:not(#x).home-page .hm-lead{font-size:28px!important;line-height:32px!important}
+ html body:not(#x).home-page .hm-mail{margin-top:20px;font-size:18px!important;line-height:18px!important}
+ html body:not(#x).home-page .hm-tiles{margin-top:56px}
+}
+/* iPhone (no design yet): single column */
+@media (max-width:767px){
+ .hm{padding:96px 20px 60px}
+ html body:not(#x).home-page .hm-lead{font-size:24px!important;line-height:28px!important}
+ html body:not(#x).home-page .hm-br{display:none}
+ html body:not(#x).home-page .hm-mail{margin-top:18px;font-size:18px!important;line-height:18px!important}
+ html body:not(#x).home-page .hm-tiles{grid-template-columns:1fr;margin-top:44px;row-gap:28px}
+ html body:not(#x).home-page .hm-cap{font-size:16px!important;line-height:16px!important}
+}
+/* header: white bar hides when scrolling down, returns when scrolling up (all pages) */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h) .bar{transition:transform .3s ease!important;transform:translateY(0)!important;will-change:transform}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h) .bar.away{transform:translateY(-100%)!important}
+@media (prefers-reduced-motion:reduce){html body:not(#x) .bar{transition:none!important}}
+
+/* homepage v9 fixes: link inherits size, explicit letter-spacing */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-lead{letter-spacing:.31px!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail a{font-size:24.2px!important;line-height:24.2px!important;letter-spacing:0!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{letter-spacing:0!important}
+@media (min-width:1024px) and (max-width:1194px){html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail a{font-size:20px!important;line-height:20px!important}}
+@media (min-width:768px) and (max-width:1023px){html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail a{font-size:18px!important;line-height:18px!important}}
+@media (max-width:767px){html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail a{font-size:18px!important;line-height:18px!important}}
+
+/* homepage v9: ink alignment to the PDF (desktop) */
+@media (min-width:1195px){
+ .hm{padding-top:139.1px;padding-bottom:183px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-mail{margin-top:28.4px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{margin-top:72.3px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{margin-top:15px}
+}
+
+/* ===== project pages v9 (desktop 1441/1442 PDFs): title, hero, text and image blocks interleaved ===== */
+html body.pv-page{background:#FFFFFF!important}
+body.pv-page.ccc{--ac:#FF6E00}
+body.pv-page.lsd{--ac:#702DFF}
+.pv{display:block;margin:0;padding:139.1px 25px 140px;background:#fff;text-align:left}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{margin:0;padding:0;text-align:center;font-size:38.8px!important;line-height:44px!important;letter-spacing:.31px!important;color:var(--ac)!important;font-weight:500}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin:30.6px 0 0;padding:0;text-align:center;font-size:18px!important;line-height:18px!important;letter-spacing:0!important;color:var(--ac)!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin:9.6px 0 0;height:854px;overflow:hidden;background:#ADADAD}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:129px 0 131px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:998.4px;margin:0 auto 30px;font-size:25px!important;line-height:30px!important;font-weight:500;letter-spacing:0!important;color:#404040!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img{display:block;width:100%;aspect-ratio:16/9;background:#ADADAD;margin:0}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img.first{margin-top:73.3px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{list-style:none;margin:20px 0 0;padding:0}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li{font-size:16px!important;line-height:19px!important;letter-spacing:0!important;color:#808080!important;margin:0;padding:0}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li.gap{height:19px}
+
+/* pv: hero top at 280 */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:4.3px}
+
+/* pv: role ink + exact image ratio */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:27.6px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:7.3px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img{aspect-ratio:1390/782}
+
+/* pv: text ink alignment */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:131.5px 0 128.5px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{margin-top:25px}
+.pv{padding-bottom:135px}
+
+/* pv: iPad and iPhone (no designs yet, scaled from desktop) */
+@media (min-width:1024px) and (max-width:1194px){
+ .pv{padding-top:108px;padding-bottom:100px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:32px!important;line-height:36px!important;letter-spacing:.25px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:22px;font-size:16px!important;line-height:16px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:26px;height:auto;aspect-ratio:1390/854}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:92px 0 94px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:72%;font-size:22px!important;line-height:27px!important;margin-bottom:27px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img.first{margin-top:60px}
+}
+@media (min-width:768px) and (max-width:1023px){
+ .pv{padding-top:96px;padding-bottom:90px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:28px!important;line-height:32px!important;letter-spacing:.2px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:20px;font-size:16px!important;line-height:16px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:24px;height:auto;aspect-ratio:1390/854}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:76px 0 78px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:78%;font-size:20px!important;line-height:25px!important;margin-bottom:25px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img.first{margin-top:48px}
+}
+@media (max-width:767px){
+ .pv{padding:96px 20px 70px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:24px!important;line-height:28px!important;letter-spacing:.1px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-br{display:none}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:16px;font-size:16px!important;line-height:16px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:28px;height:auto;aspect-ratio:3/2}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:56px 0 58px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:none;margin-left:7.5px;margin-right:7.5px;font-size:18px!important;line-height:23px!important;margin-bottom:23px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img.first{margin-top:36px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{margin-top:20px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li{font-size:14px!important;line-height:17px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li.gap{height:17px}
+}
