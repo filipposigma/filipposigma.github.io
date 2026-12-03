@@ -1594,7 +1594,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{lett
 
 /* ===== project pages v9 (desktop 1441/1442 PDFs): title, hero, text and image blocks interleaved ===== */
 html body.pv-page{background:#FFFFFF!important}
-body.pv-page.ccc{--ac:#FF6E00}
+body.pv-page.ccc{--ac:#702DFF;--hc:#FF6E00}
 body.pv-page.lsd{--ac:#702DFF}
 .pv{display:block;margin:0;padding:139.1px 25px 140px;background:#fff;text-align:left}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{margin:0;padding:0;text-align:center;font-size:38.8px!important;line-height:44px!important;letter-spacing:.31px!important;color:var(--ac)!important;font-weight:500}
@@ -1602,7 +1602,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margi
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin:9.6px 0 0;height:854px;overflow:hidden;background:#ADADAD}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:129px 0 131px}
-html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:998.4px;margin:0 auto 30px;font-size:25px!important;line-height:30px!important;font-weight:500;letter-spacing:0!important;color:#404040!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:998.4px;margin:0 auto 30px;font-size:25px!important;line-height:30px!important;font-weight:500;letter-spacing:0!important;color:#333333!important}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img{display:block;width:100%;aspect-ratio:16/9;background:#ADADAD;margin:0}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img.first{margin-top:73.3px}
@@ -1675,7 +1675,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-hero i
 
 /* ===== pv v10: Bold 39px intro and headings, 18/20 colophon, 782 hero on CCC ===== */
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:39px!important;font-weight:700!important;letter-spacing:0!important}
-html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{font-size:39px!important;line-height:39px!important;font-weight:500!important;color:var(--ac)!important;margin-bottom:32.5px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{font-size:39px!important;line-height:39px!important;font-weight:500!important;color:var(--hc,var(--ac))!important;margin-bottom:32.5px}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{padding-left:8px}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li{font-size:18px!important;line-height:20px!important}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li.gap{height:20px}
