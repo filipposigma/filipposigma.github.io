@@ -10,13 +10,13 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="../style.css?v=334">
+<link rel="stylesheet" href="../style.css?v=335">
 </head><body class="pv-page ccc">
 <header class="bar"><a href="/" aria-label="Capital City College, back to homepage">Capital City College</a></header>
 <main class="pv">
 <h1 class="sr">Capital City College</h1>
-<p class="pv-title">Redesigning a college portal so students find<br class="pv-br"> what matters in seconds.</p>
-<p class="pv-role">UX Research, UX/UI Design</p>
+<p class="pv-title pv-fade">Redesigning a college portal so students find<br class="pv-br"> what matters in seconds.</p>
+<p class="pv-role pv-fade">UX Research, UX/UI Design</p>
 <div class="pv-hero"><img src="../img/pv-ccc-hero.jpg" alt="A student holding a tablet showing the Capital City College portal"></div>
 <section class="pv-text"><p>Capital City College gives its students a portal for lessons, messages and attendance. But the old dashboard buried what students check most in a wall of tiles, so a quick look turned into a search. This redesign rethinks the portal so students can see what matters today within seconds: the next lesson comes first, messages and attendance sit close behind, and a report-an-absence button is easy to find when it matters.</p><p>The design pairs a calm navy shell with rounded cards and a single purple accent, a clear hierarchy where the key information leads and the detail follows, and one system that holds the desktop and mobile layouts together. Even a task like reporting an absence becomes one button, one short form and a clear confirmation.</p></section>
 <div class="pv-img first" role="presentation"></div>
@@ -41,7 +41,7 @@
 </ul>
 </main>
 <script>
-document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var l=window.scrollY,t=false;
-function u(){var y=window.scrollY;if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
-window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true})});
+document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var f=document.querySelectorAll(".pv-fade"),l=window.scrollY,t=false;
+function u(){var y=window.scrollY;for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
+window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u()});
 </script></body></html>

@@ -1700,3 +1700,11 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-img.fi
 }
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-text{padding-bottom:127.5px}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-colo{margin-top:26px}
+
+/* project intro fades out on scroll (like kummer-herrman) */
+.pv-fade{opacity:1;transition:opacity .4s ease-in-out}
+html body.pv-page .pv-fade.is-hidden{opacity:0!important;transition:opacity .4s ease-in-out!important}
+@media (prefers-reduced-motion:reduce){.pv-fade{transition:none!important}}
+/* homepage intro in CircularStd-Bold */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-lead{font-weight:700!important;letter-spacing:0!important}
+@media (min-width:1195px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-lead{font-size:39px!important} }

@@ -10,13 +10,13 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="../style.css?v=334">
+<link rel="stylesheet" href="../style.css?v=335">
 </head><body class="pv-page nsi">
 <header class="bar"><a href="/" aria-label="NS&amp;I app, back to homepage">NS&amp;I app</a></header>
 <main class="pv">
 <h1 class="sr">NS&amp;I app</h1>
-<p class="pv-title">When something breaks in a financial app,<br class="pv-br"> how do you keep users' trust?</p>
-<p class="pv-role">UX Research, UX/UI Design</p>
+<p class="pv-title pv-fade">When something breaks in a financial app,<br class="pv-br"> how do you keep users' trust?</p>
+<p class="pv-role pv-fade">UX Research, UX/UI Design</p>
 <div class="pv-hero"><img src="../img/pv-nsi-hero.jpg" alt="Placeholder hero image for the NS&amp;I app project"></div>
 <section class="pv-text"><p>NS&amp;I app is the home of Premium Bonds, and of a 1.6-star iOS app. People open it with one simple question, &quot;did I win?&quot;, and too often the login screen is as far as they get. This concept redesign rebuilds the app around three ideas: recover when something breaks, understand your money at a glance, and act without leaving the app.</p></section>
 <div class="pv-img" role="presentation"></div>
@@ -30,7 +30,7 @@
 </ul>
 </main>
 <script>
-document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var l=window.scrollY,t=false;
-function u(){var y=window.scrollY;if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
-window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true})});
+document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var f=document.querySelectorAll(".pv-fade"),l=window.scrollY,t=false;
+function u(){var y=window.scrollY;for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
+window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u()});
 </script></body></html>
