@@ -1675,7 +1675,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-hero i
 
 /* ===== pv v10: Bold 39px intro and headings, 18/20 colophon, 782 hero on CCC ===== */
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:39px!important;font-weight:700!important;letter-spacing:0!important}
-html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{font-size:39px!important;line-height:39px!important;font-weight:700!important;color:var(--ac)!important;margin-bottom:32.5px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{font-size:39px!important;line-height:39px!important;font-weight:500!important;color:var(--ac)!important;margin-bottom:32.5px}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{padding-left:8px}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li{font-size:18px!important;line-height:20px!important}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li.gap{height:20px}
