@@ -266,7 +266,8 @@ body.about-page .site-head{mix-blend-mode:normal}
 }
 
 /* Circular Std everywhere; desktop and iPad text 20/25 */
-@font-face{font-family:"Circular Std";src:url("fonts/CircularStd-Medium.woff") format("woff");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Circular Std";src:url("fonts/CircularStd-Medium.woff") format("woff");font-weight:100 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Circular Std";src:url("fonts/CircularStd-Bold.woff") format("woff");font-weight:700 900;font-style:normal;font-display:swap}
 html,body,body *{font-family:"Circular Std",Helvetica,Arial,sans-serif!important}
 @media(min-width:768px){
  body,body *{font-size:24px!important;line-height:31px!important;letter-spacing:0!important}
@@ -1671,3 +1672,31 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi.pv-page .p
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-text{padding-bottom:58px}
 }
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-hero img{object-position:50% 50%}
+
+/* ===== pv v10: Bold 39px intro and headings, 18/20 colophon, 782 hero on CCC ===== */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:39px!important;font-weight:700!important;letter-spacing:0!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{font-size:39px!important;line-height:39px!important;font-weight:700!important;color:var(--ac)!important;margin-bottom:32.5px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{padding-left:8px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li{font-size:18px!important;line-height:20px!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li.gap{height:20px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-hero{height:782px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-hero img{object-position:50% 50%}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-img.first{margin-top:0}
+@media (max-width:1194px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:33px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{font-size:32px!important;line-height:36px!important;margin-bottom:22px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-hero{height:auto;aspect-ratio:1390/782}
+}
+@media (max-width:767px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:26px!important;line-height:30px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{font-size:26px!important;line-height:30px!important;margin-bottom:16px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li{font-size:16px!important;line-height:18px!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo li.gap{height:18px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-hero{height:auto;aspect-ratio:3/2}
+}
+@media (min-width:1195px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text:has(h2){padding-top:126.5px;padding-bottom:129px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{margin-bottom:31px}
+}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-text{padding-bottom:127.5px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-colo{margin-top:26px}
