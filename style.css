@@ -1708,3 +1708,23 @@ html body.pv-page .pv-fade.is-hidden{opacity:0!important;transition:opacity .4s 
 /* homepage intro in CircularStd-Bold */
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-lead{font-weight:700!important;letter-spacing:0!important}
 @media (min-width:1195px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-lead{font-size:39px!important} }
+
+/* ===== pv v11: fixed hero image, text blocks slide over it (as kummer-herrman) ===== */
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv{padding-top:0!important;padding-bottom:0!important;background:transparent!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-head{position:relative;z-index:1;background:#fff;padding:139.1px 0 80px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:0!important;height:calc(100vh - 87px)!important;min-height:420px;aspect-ratio:auto!important;background:transparent!important;overflow:visible!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero img{position:fixed!important;top:62px;left:25px;width:calc(100% - 50px)!important;height:calc(100vh - 87px)!important;min-height:420px;object-fit:cover;z-index:0}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img{position:relative;z-index:1}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{background:#fff}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{position:relative;z-index:1;background:#fff;margin:0!important;padding:25px 0 135px 8px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.nsi .pv-colo{padding-top:26px;padding-bottom:119px}
+}
+@media (min-width:768px) and (max-width:1194px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-head{padding-top:108px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{padding-bottom:100px}
+}
+@media (min-width:768px) and (max-width:1023px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-head{padding-top:96px;padding-bottom:64px}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{padding-bottom:90px}
+}
