@@ -1614,7 +1614,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margi
 
 /* pv: role ink + exact image ratio */
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:27.6px}
-html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:7.3px}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:80px}
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-img{aspect-ratio:1390/782}
 
 /* pv: text ink alignment */
@@ -1627,7 +1627,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{margi
  .pv{padding-top:108px;padding-bottom:100px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:32px!important;line-height:36px!important;letter-spacing:.25px!important}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:22px;font-size:16px!important;line-height:16px!important}
- html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:26px;height:auto;aspect-ratio:1390/854}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:80px;height:auto;aspect-ratio:1390/854}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:92px 0 94px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:72%;font-size:22px!important;line-height:27px!important;margin-bottom:27px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
@@ -1637,7 +1637,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{margi
  .pv{padding-top:96px;padding-bottom:90px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:28px!important;line-height:32px!important;letter-spacing:.2px!important}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:20px;font-size:16px!important;line-height:16px!important}
- html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:24px;height:auto;aspect-ratio:1390/854}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:64px;height:auto;aspect-ratio:1390/854}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:76px 0 78px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:78%;font-size:20px!important;line-height:25px!important;margin-bottom:25px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
@@ -1648,7 +1648,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-colo{margi
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-title{font-size:24px!important;line-height:28px!important;letter-spacing:.1px!important}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-br{display:none}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-role{margin-top:16px;font-size:16px!important;line-height:16px!important}
- html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:28px;height:auto;aspect-ratio:3/2}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero{margin-top:48px;height:auto;aspect-ratio:3/2}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text{padding:56px 0 58px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text p{max-width:none;margin-left:7.5px;margin-right:7.5px;font-size:18px!important;line-height:23px!important;margin-bottom:23px}
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text>:last-child{margin-bottom:0}
