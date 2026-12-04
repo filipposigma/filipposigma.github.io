@@ -10,14 +10,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="style.css?v=346">
+<link rel="stylesheet" href="style.css?v=347">
 </head><body class="home-page">
 <header class="bar"><a href="/">Filippos Saltsidis</a></header>
 <main class="hm">
 <h1 class="hm-lead pv-fade">London-based UX/UI designer,<br class="hm-br"> focused on user research, and digital products.</h1>
 <p class="hm-mail"><a href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></p>
 <div class="hm-tiles">
-<a class="hm-tile" href="/work/dashboard"><span class="hm-img"><video autoplay muted loop playsinline preload="metadata" poster="img/home/home-ccc-poster.jpg?v=2" width="1080" height="1350" aria-label="Capital City College logo animation: ten wedges grow into a C, spin and fold away on changing colours"><source src="img/home/home-ccc.webm?v=2" type="video/webm"><source src="img/home/home-ccc.mp4?v=2" type="video/mp4"></video></span><span class="hm-cap">Capital City College</span></a>
+<a class="hm-tile" href="/work/dashboard"><span class="hm-img"><video autoplay muted loop playsinline preload="auto" poster="img/home/home-ccc-poster.jpg?v=2" width="1080" height="1350" aria-label="Capital City College logo animation: ten wedges grow into a C, spin and fold away on changing colours"><source src="img/home/home-ccc.webm?v=2" type="video/webm"><source src="img/home/home-ccc.mp4?v=2" type="video/mp4"></video></span><span class="hm-cap">Capital City College</span></a>
 <div class="hm-tile is-soon"><span class="hm-img" role="presentation"></span><span class="hm-cap">Next Project</span></div>
 <div class="hm-tile is-soon"><span class="hm-img" role="presentation"></span><span class="hm-cap">Next Project</span></div>
 </div>
@@ -25,5 +25,9 @@
 <script>
 document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var f=document.querySelectorAll(".pv-fade"),l=window.scrollY,t=false;
 function u(){var y=window.scrollY;for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
-window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;v.forEach(function(e){if(rm){e.removeAttribute("autoplay");e.pause();if(!e.closest(".hm-img"))e.setAttribute("controls","");return}if("IntersectionObserver"in window){new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var p=e.play();if(p&&p.catch)p.catch(function(){})}else e.pause()})},{threshold:.15}).observe(e)}})}});
+window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;function go(e){e.muted=true;e.loop=true;var p=e.play();if(p&&p.catch)p.catch(function(){})}
+v.forEach(function(e){e.setAttribute("preload","auto");if(rm){e.removeAttribute("autoplay");e.pause();if(!e.closest(".hm-img"))e.setAttribute("controls","");return}
+["pause","ended","stalled","suspend","waiting","emptied","abort"].forEach(function(n){e.addEventListener(n,function(){if(e.ended)e.currentTime=0;if(document.visibilityState!=="hidden")setTimeout(function(){go(e)},60)})});
+e.addEventListener("canplay",function(){go(e)});go(e)});
+if(!rm){document.addEventListener("visibilitychange",function(){if(!document.hidden)v.forEach(go)});window.addEventListener("pageshow",function(){v.forEach(go)});["touchstart","click","scroll","keydown"].forEach(function(n){window.addEventListener(n,function(){v.forEach(function(e){if(e.paused)go(e)})},{passive:true,once:true})});setInterval(function(){if(!document.hidden)v.forEach(function(e){if(e.paused)go(e)})},1500)}}});
 </script></body></html>

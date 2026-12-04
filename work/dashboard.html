@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="../style.css?v=345">
+<link rel="stylesheet" href="../style.css?v=347">
 </head><body class="pv-page ccc">
 <header class="bar"><a href="/" aria-label="Capital City College, back to homepage">Capital City College</a></header>
 <main class="pv">
@@ -30,10 +30,10 @@
 <div class="pv-img" role="presentation"></div>
 <div class="pv-img" role="presentation"></div>
 <div class="pv-img" role="presentation"></div>
-<div class="pv-img pv-media"><video autoplay muted loop playsinline preload="metadata" poster="../img/pv-ccc-motion-poster.jpg?v=5" width="1390" height="782" aria-label="Animated prototype of the mobile app: the dashboard scrolling, then the report-an-absence flow"><source src="../img/pv-ccc-motion.webm?v=5" type="video/webm"><source src="../img/pv-ccc-motion.mp4?v=5" type="video/mp4"></video></div>
+<div class="pv-img pv-media"><video autoplay muted loop playsinline preload="auto" poster="../img/pv-ccc-motion-poster.jpg?v=5" width="1390" height="782" aria-label="Animated prototype of the mobile app: the dashboard scrolling, then the report-an-absence flow"><source src="../img/pv-ccc-motion.webm?v=5" type="video/webm"><source src="../img/pv-ccc-motion.mp4?v=5" type="video/mp4"></video></div>
 <section class="pv-text"><h2>Two new features</h2><p>Reporting an absence used to mean emailing or telling a teacher in person. Now it’s one button on the dashboard, a short form and a clear confirmation. Students pick the date, the lesson and a reason, then check the details before sending.</p></section>
 <div class="pv-img" role="presentation"></div>
-<div class="pv-img pv-media"><video autoplay muted loop playsinline preload="metadata" poster="../img/pv-ccc-absence-poster.jpg?v=2" width="1390" height="782" aria-label="Animated prototype of the report-an-absence flow: choose the date, lesson and reason, check the report and send it"><source src="../img/pv-ccc-absence.webm?v=2" type="video/webm"><source src="../img/pv-ccc-absence.mp4?v=2" type="video/mp4"></video></div>
+<div class="pv-img pv-media"><video autoplay muted loop playsinline preload="auto" poster="../img/pv-ccc-absence-poster.jpg?v=2" width="1390" height="782" aria-label="Animated prototype of the report-an-absence flow: choose the date, lesson and reason, check the report and send it"><source src="../img/pv-ccc-absence.webm?v=2" type="video/webm"><source src="../img/pv-ccc-absence.mp4?v=2" type="video/mp4"></video></div>
 <section class="pv-text"><h2>Testing and results</h2><p>The prototype was tested with [number] students on [number] tasks, such as finding the next room and reporting an absence. [What slowed them down] led to [the change you made]. [Result or short quote].</p></section>
 <div class="pv-img" role="presentation"></div>
 <ul class="pv-colo">
@@ -50,5 +50,9 @@
 <script>
 document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var f=document.querySelectorAll(".pv-fade"),l=window.scrollY,t=false;
 function u(){var y=window.scrollY;for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
-window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;v.forEach(function(e){if(rm){e.removeAttribute("autoplay");e.pause();if(!e.closest(".hm-img"))e.setAttribute("controls","");return}if("IntersectionObserver"in window){new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var p=e.play();if(p&&p.catch)p.catch(function(){})}else e.pause()})},{threshold:.15}).observe(e)}})}});
+window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;function go(e){e.muted=true;e.loop=true;var p=e.play();if(p&&p.catch)p.catch(function(){})}
+v.forEach(function(e){e.setAttribute("preload","auto");if(rm){e.removeAttribute("autoplay");e.pause();if(!e.closest(".hm-img"))e.setAttribute("controls","");return}
+["pause","ended","stalled","suspend","waiting","emptied","abort"].forEach(function(n){e.addEventListener(n,function(){if(e.ended)e.currentTime=0;if(document.visibilityState!=="hidden")setTimeout(function(){go(e)},60)})});
+e.addEventListener("canplay",function(){go(e)});go(e)});
+if(!rm){document.addEventListener("visibilitychange",function(){if(!document.hidden)v.forEach(go)});window.addEventListener("pageshow",function(){v.forEach(go)});["touchstart","click","scroll","keydown"].forEach(function(n){window.addEventListener(n,function(){v.forEach(function(e){if(e.paused)go(e)})},{passive:true,once:true})});setInterval(function(){if(!document.hidden)v.forEach(function(e){if(e.paused)go(e)})},1500)}}});
 </script></body></html>
