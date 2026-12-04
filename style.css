@@ -1750,3 +1750,12 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text.pv-in
 }
 
 html body:not(#x).home-page .hm-img video{display:block;width:100%;height:100%;object-fit:cover;background:#FB5D30}
+
+/* v346 homepage: three 4:5 tiles in a row (Desktop_1440 frame) */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{grid-template-columns:repeat(3,1fr)!important;column-gap:24.5px!important;row-gap:0!important;margin-top:99px!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-img{aspect-ratio:1080/1350!important;background:#D9D9D9!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-img video{background:#FB5D30!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{margin-top:10px!important;font-size:20px!important;line-height:20px!important;color:#404040!important}
+@media (max-width:1194px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{margin-top:72px!important;column-gap:20px!important} html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{font-size:18px!important;line-height:18px!important} }
+@media (max-width:1023px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{margin-top:56px!important;column-gap:16px!important} html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{font-size:16px!important;line-height:16px!important;margin-top:8px!important} }
+@media (max-width:767px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{grid-template-columns:1fr!important;row-gap:28px!important;margin-top:44px!important} html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{margin-top:8px!important} }
