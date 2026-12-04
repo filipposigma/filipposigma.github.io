@@ -1736,7 +1736,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{ro
 @media (max-width:1023px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{row-gap:48px} }
 @media (max-width:767px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{row-gap:28px} }
 
-.pv-media video{display:block;width:100%;height:100%;object-fit:cover;background:#E8E4F1}
+.pv-media video{display:block;width:100%;height:100%;object-fit:cover;background:#ADADAD}
 
 /* ccc v12: 25px purple headings, purple intro, 25px gaps between blocks */
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text h2{color:var(--ac)!important;font-weight:500!important}
