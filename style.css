@@ -1788,3 +1788,9 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f
 @media (max-width:767px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-text.pv-intro{padding-top:40px} }
 
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-role{position:relative;top:1px}
+
+/* v351: white side margins and gaps over the fixed motion hero */
+@media (min-width:768px){
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-text,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-img,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-colo{box-shadow:0 0 0 25px #fff!important}
+ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-head{box-shadow:0 -40px 0 25px #fff,0 0 0 25px #fff!important}
+}
