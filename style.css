@@ -1797,3 +1797,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f
 
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-head::before{content:"";position:absolute;left:-25px;right:-25px;top:-40px;height:40px;background:#fff}
 @media (max-width:767px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-head::before{display:none} }
+
+/* v355: no header bar on any page. The name is sticky, always visible, and blends with what is behind it */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i):not(#j):not(#k):not(#l):not(#m):not(#n):not(#o) .bar,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i):not(#j):not(#k):not(#l):not(#m):not(#n):not(#o) .bar.away{background:transparent!important;mix-blend-mode:difference!important;pointer-events:none!important;transform:none!important;transition:none!important;will-change:auto!important;box-shadow:none!important}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i):not(#j):not(#k):not(#l):not(#m):not(#n):not(#o) .bar a{color:#BFBFBF!important;pointer-events:auto!important;mix-blend-mode:normal!important;transition:none!important}
