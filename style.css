@@ -1759,3 +1759,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{marg
 @media (max-width:1194px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{margin-top:72px!important;column-gap:20px!important} html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{font-size:18px!important;line-height:18px!important} }
 @media (max-width:1023px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{margin-top:56px!important;column-gap:16px!important} html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{font-size:16px!important;line-height:16px!important;margin-top:8px!important} }
 @media (max-width:767px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-tiles{grid-template-columns:1fr!important;row-gap:28px!important;margin-top:44px!important} html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).home-page .hm-cap{margin-top:8px!important} }
+
+/* v348 CCC hero is a video */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;background:#FB5D30}
+@media (min-width:768px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-hero video{position:fixed!important;top:62px;left:25px;width:calc(100% - 50px)!important;height:calc(100vh - 87px)!important;min-height:420px;object-fit:cover;z-index:0} }
