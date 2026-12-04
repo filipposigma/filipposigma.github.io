@@ -1748,3 +1748,5 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page .pv-text.pv-in
 @media (max-width:767px){
  html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-text,html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c).pv-page.ccc .pv-img{margin-top:12px}
 }
+
+html body:not(#x).home-page .hm-img video{display:block;width:100%;height:100%;object-fit:cover;background:#FB5D30}

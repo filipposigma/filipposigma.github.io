@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="../style.css?v=344">
+<link rel="stylesheet" href="../style.css?v=345">
 </head><body class="pv-page lsd">
 <header class="bar"><a href="/" aria-label="Lifescience Dynamics, back to homepage">Lifescience Dynamics</a></header>
 <main class="pv">
@@ -37,5 +37,5 @@
 <script>
 document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;var f=document.querySelectorAll(".pv-fade"),l=window.scrollY,t=false;
 function u(){var y=window.scrollY;for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
-window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;v.forEach(function(e){if(rm){e.removeAttribute("autoplay");e.pause();e.setAttribute("controls","");return}if("IntersectionObserver"in window){new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var p=e.play();if(p&&p.catch)p.catch(function(){})}else e.pause()})},{threshold:.15}).observe(e)}})}});
+window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;v.forEach(function(e){if(rm){e.removeAttribute("autoplay");e.pause();if(!e.closest(".hm-img"))e.setAttribute("controls","");return}if("IntersectionObserver"in window){new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var p=e.play();if(p&&p.catch)p.catch(function(){})}else e.pause()})},{threshold:.15}).observe(e)}})}});
 </script></body></html>
