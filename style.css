@@ -1838,3 +1838,7 @@ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f
 @media (max-width:767px){ html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i):not(#j):not(#k):not(#l):not(#m):not(#n):not(#o):not(#p):not(#q).about-page .ab2 p{font-size:18px;line-height:24px} html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i):not(#j):not(#k):not(#l):not(#m):not(#n):not(#o):not(#p):not(#q).about-page .ab2{padding-top:84px!important} }
 
 html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i):not(#j):not(#k):not(#l):not(#m):not(#n):not(#o):not(#p):not(#q).home-page .hm{padding-left:0!important;padding-right:0!important;max-width:none!important}
+
+/* v360 motion slide inside .pv-shot */
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-shot video{display:block;width:100%;height:100%;object-fit:cover}
+html body:not(#x):not(#w):not(#v):not(#a):not(#b):not(#c):not(#d):not(#e):not(#f):not(#g):not(#h):not(#i).pv-page.hero-full .pv-img.pv-shot{background:#000!important}

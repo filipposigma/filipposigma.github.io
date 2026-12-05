@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="../style.css?v=359">
+<link rel="stylesheet" href="../style.css?v=360">
 </head><body class="pv-page nsi">
 <header class="bar"><a href="/" aria-label="NS&amp;I app, back to homepage">NS&amp;I app</a></header>
 <main class="pv">
@@ -34,7 +34,7 @@
 <script>
 document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;if(window.innerWidth<768){var hv=document.querySelector(".pv-hero video[data-m]");if(hv){while(hv.firstChild)hv.removeChild(hv.firstChild);hv.setAttribute("poster",hv.getAttribute("data-mp"));hv.src=hv.getAttribute("data-m");hv.load()}}var f=document.querySelectorAll(".pv-fade"),l=window.scrollY,t=false;
 function u(){var y=window.scrollY;document.body.classList.toggle("at-top",y<=8);for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);if(y<=8||y<l-2)b.classList.remove("away");else if(y>l+2&&y>64)b.classList.add("away");l=y;t=false}
-window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video,.pv-hero video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;function go(e){e.muted=true;e.defaultMuted=true;e.loop=true;var p=e.play();if(p&&p.catch)p.catch(function(){})}
+window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video,.pv-hero video,.pv-shot video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;function go(e){e.muted=true;e.defaultMuted=true;e.loop=true;var p=e.play();if(p&&p.catch)p.catch(function(){})}
 v.forEach(function(e){e.setAttribute("preload","auto");e.setAttribute("playsinline","");if(rm){e.removeAttribute("autoplay");e.pause();if(!e.closest(".hm-img,.pv-hero"))e.setAttribute("controls","");return}
 ["pause","ended","stalled","suspend","waiting","emptied","abort"].forEach(function(n){e.addEventListener(n,function(){if(e.ended)e.currentTime=0;if(document.visibilityState!=="hidden")setTimeout(function(){go(e)},60)})});
 e.addEventListener("timeupdate",function(){if(e.duration&&e.currentTime>=e.duration-.04){e.currentTime=0;go(e)}});
