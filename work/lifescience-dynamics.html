@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="../style.css?v=371">
+<link rel="stylesheet" href="../style.css?v=376">
 </head><body class="pv-page lsd">
 <header class="bar"><a href="/" aria-label="Lifescience Dynamics, back to homepage">Lifescience Dynamics</a></header>
 <main class="pv">
@@ -35,8 +35,8 @@
 </ul>
 </main>
 <script>
-document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;if(window.innerWidth<768){var hv=document.querySelector(".pv-hero video[data-m]");if(hv){while(hv.firstChild)hv.removeChild(hv.firstChild);hv.setAttribute("poster",hv.getAttribute("data-mp"));hv.src=hv.getAttribute("data-m");hv.load()}}var f=document.querySelectorAll(".pv-fade"),l=window.scrollY,t=false;
-function u(){var y=window.scrollY;document.body.classList.toggle("at-top",y<=8);for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);var wt=l<=8;if(y<=8||y<l-2){b.classList.remove("away");document.body.classList.remove("from-top")}else if(y>l+2){if(wt&&y>8)document.body.classList.add("from-top");if(y>64||wt)b.classList.add("away")}l=y;t=false}
+document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".bar");if(!b)return;if(window.innerWidth<768){var hv=document.querySelector(".pv-hero video[data-m]");if(hv){while(hv.firstChild)hv.removeChild(hv.firstChild);hv.setAttribute("poster",hv.getAttribute("data-mp"));hv.src=hv.getAttribute("data-m");hv.load()}}var f=document.querySelectorAll(".pv-fade"),fx=[].slice.call(document.querySelectorAll(".pv-fx")),fd=fx.length?fx[0].getBoundingClientRect().top+window.scrollY:0,l=window.scrollY,t=false;
+function u(){var y=window.scrollY;document.body.classList.toggle("at-top",y<=8);for(var i=0;i<f.length;i++)f[i].classList.toggle("is-hidden",y>10);if(fd){var o=Math.max(0,1-y/fd);for(i=0;i<fx.length;i++)fx[i].style.opacity=o}var wt=l<=8;if(y<=8||y<l-2){b.classList.remove("away");document.body.classList.remove("from-top")}else if(y>l+2){if(wt&&y>8)document.body.classList.add("from-top");if(y>64||wt)b.classList.add("away")}l=y;t=false}
 window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();var v=document.querySelectorAll(".pv-media video,.hm-img video,.pv-hero video,.pv-shot video");if(v.length){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;function fb(e){if(e._img||!e.getAttribute("data-anim"))return;var m=window.innerWidth<768&&e.getAttribute("data-anim-m"),i=new Image();i.className="vfb";i.alt=e.getAttribute("aria-label")||"";i.decoding="async";i.src=m||e.getAttribute("data-anim");i.setAttribute("aria-hidden","true");e.parentNode.insertBefore(i,e.nextSibling);e._img=i;e.style.setProperty("display","none","important")}
 function go(e){e.muted=true;e.defaultMuted=true;e.loop=true;var p=e.play();if(p&&p.catch)p.catch(function(){fb(e)})}
 v.forEach(function(e){e.setAttribute("preload","auto");e.setAttribute("playsinline","");e.removeAttribute("controls");e.controls=false;e.setAttribute("disablepictureinpicture","");e.setAttribute("webkit-playsinline","");e.setAttribute("x-webkit-airplay","deny");
