@@ -2155,3 +2155,15 @@ html body.pv-page .pv-next .pv-card{display:block;color:#404040;text-decoration:
 html body.pv-page .pv-next .pv-card img{display:block;width:100%;height:auto;border-radius:0}
 html body.pv-page .pv-next .pv-card span{display:block;margin-top:12px}
 @media (max-width:767px){html body.pv-page .pv-next .pv-cards{grid-template-columns:1fr;gap:28px}}
+
+/* v424 camera board and two-up rows */
+html body.pv-page.ccc .pv-cam{position:relative;overflow:hidden!important}
+html body.pv-page.ccc .pv-cam .cb{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+html body.pv-page.ccc .pv-cam .cb img{position:absolute;display:block;width:1600px!important;height:900px!important;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+html body.pv-page.ccc .pv-cam .cl{position:absolute;left:16px;bottom:14px;z-index:2;font-size:13px;color:#404040;background:rgba(255,255,255,.88);border-radius:14px;padding:6px 12px;pointer-events:none}
+html body.pv-page.ccc .pv-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+html body.pv-page.ccc .pv-pair .pv-half{margin:0!important;width:100%!important;max-width:none!important}
+@media (max-width:767px){html body.pv-page.ccc .pv-pair{grid-template-columns:1fr;gap:0}}
+html body.pv-page.ccc:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13):not(#q14):not(#q15):not(#q16):not(#q17):not(#q18):not(#q19):not(#q20):not(#q21):not(#q22):not(#q23):not(#q24):not(#q25):not(#q26):not(#q27):not(#q28):not(#q29):not(#q30):not(#q31):not(#q32):not(#q33):not(#q34):not(#q35):not(#q36):not(#q37):not(#q38):not(#q39) .pv-pair>.pv-half{margin:0!important;width:100%!important;position:static!important;top:auto!important}
+html body.pv-page.ccc:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13):not(#q14):not(#q15):not(#q16):not(#q17):not(#q18):not(#q19):not(#q20):not(#q21):not(#q22):not(#q23):not(#q24):not(#q25):not(#q26):not(#q27):not(#q28):not(#q29):not(#q30):not(#q31):not(#q32):not(#q33):not(#q34):not(#q35):not(#q36):not(#q37):not(#q38):not(#q39) .pv-pair{align-items:start}
+@media (max-width:767px){html body.pv-page.ccc .pv-cam .cl{font-size:11px;left:10px;bottom:8px;padding:4px 9px}}
