@@ -2148,3 +2148,10 @@ html body.pv-page.ccc:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(
 
 /* sticky header on every page, all sizes */
 html body:not(#s0):not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19):not(#s20):not(#s21):not(#s22):not(#s23):not(#s24):not(#s25):not(#s26):not(#s27):not(#s28):not(#s29):not(#s30):not(#s31):not(#s32):not(#s33):not(#s34):not(#s35):not(#s36):not(#s37):not(#s38):not(#s39):not(#s40):not(#s41):not(#s42):not(#s43):not(#s44):not(#s45):not(#s46):not(#s47):not(#s48):not(#s49):not(#s50):not(#s51):not(#s52):not(#s53):not(#s54):not(#s55):not(#s56):not(#s57):not(#s58):not(#s59) .bar,html body:not(#s0):not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19):not(#s20):not(#s21):not(#s22):not(#s23):not(#s24):not(#s25):not(#s26):not(#s27):not(#s28):not(#s29):not(#s30):not(#s31):not(#s32):not(#s33):not(#s34):not(#s35):not(#s36):not(#s37):not(#s38):not(#s39):not(#s40):not(#s41):not(#s42):not(#s43):not(#s44):not(#s45):not(#s46):not(#s47):not(#s48):not(#s49):not(#s50):not(#s51):not(#s52):not(#s53):not(#s54):not(#s55):not(#s56):not(#s57):not(#s58):not(#s59) .bar.away{position:fixed!important;top:0!important;left:0!important;right:0!important;transform:none!important;transition:none!important;background:#fff!important;z-index:1030!important;opacity:1!important;mix-blend-mode:normal!important;pointer-events:auto!important}
+
+/* next projects (case-study footer) */
+html body.pv-page .pv-next .pv-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+html body.pv-page .pv-next .pv-card{display:block;color:#404040;text-decoration:none}
+html body.pv-page .pv-next .pv-card img{display:block;width:100%;height:auto;border-radius:0}
+html body.pv-page .pv-next .pv-card span{display:block;margin-top:12px}
+@media (max-width:767px){html body.pv-page .pv-next .pv-cards{grid-template-columns:1fr;gap:28px}}
