@@ -2264,7 +2264,7 @@ html.hq-js body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):
 }
 /* cursor tooltip */
 html body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9) .hq-tip{position:fixed;left:0;top:0;z-index:4;pointer-events:none;will-change:transform}
-html body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9) .hq-tip span{display:block;background:#1d1d1f;color:#fff;font-size:16px!important;line-height:22px!important;font-weight:500;padding:8px 12px;white-space:nowrap;opacity:0;transform:scale(.8);transition:opacity .3s ease,transform .67s var(--eas)}
+html body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9) .hq-tip span{display:block;color:#fff;font-size:16px!important;line-height:22px!important;font-weight:500;padding:8px 12px;white-space:nowrap;opacity:0;transform:scale(.8);transition:opacity .3s ease,transform .67s var(--eas)}
 html body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9) .hq-tip.is-on span{opacity:1;transform:scale(1)}
 @media (hover:hover) and (pointer:fine) and (min-width:768px){html body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9) .hq-media,html body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9) .hq-media *{cursor:none}}
 @media (max-width:767px),(hover:none){html body.home-page:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9) .hq-tip{display:none}}
