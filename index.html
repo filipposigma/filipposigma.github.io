@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="style.css?v=435">
+<link rel="stylesheet" href="style.css?v=436">
 </head><body class="home-page">
 <header class="bar"><a href="/">Filippos Saltsidis</a><nav class="bar-nav" aria-label="Work categories"><a class="bar-f" data-f="digital" href="/?f=digital">Digital Products</a><a class="bar-f" data-f="development" href="/?f=development">Development</a><a class="bar-f" data-f="branding" href="/?f=branding">Branding</a><a class="bar-f" data-f="publication" href="/?f=publication">Publication</a><a class="bar-mail" href="mailto:filipposaltsidis@icloud.com">Get in touch</a></nav></header>
 <script>document.documentElement.classList.add("hq-js")</script>
@@ -25,21 +25,35 @@
 </main>
 <script>
 (function(){
-var items=[].slice.call(document.querySelectorAll(".hq-item"));
+var items=[].slice.call(document.querySelectorAll(".hq-item")),io=null;
 var rm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if(!("IntersectionObserver" in window)||rm){items.forEach(function(i){i.classList.add("is-in")});}
-else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("is-in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -12% 0px",threshold:.05});items.forEach(function(i){io.observe(i)});}
+else{io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("is-in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -12% 0px",threshold:.05});items.forEach(function(i){io.observe(i)});}
 var main=document.querySelector(".hq"),empty=document.querySelector(".hq-empty"),fl=[].slice.call(document.getElementsByClassName("bar-f"));
-function applyF(f,push){var shown=0,vis=[];items.forEach(function(it){var ok=!f||(" "+it.getAttribute("data-cat")+" ").indexOf(" "+f+" ")>-1;it.hidden=!ok;it.classList.remove("hq-r");if(ok){it.classList.add("is-in");vis.push(it)}});
+var timer=0,OUT=340,STG=90;
+function setNav(f,push){fl.forEach(function(a){a.classList.toggle("is-active",a.getAttribute("data-f")===f)});if(push)history.pushState({f:f||""},"",f?"/?f="+f:"/")}
+function swap(f){var vis=[],k=0;
+items.forEach(function(it){var ok=!f||(" "+it.getAttribute("data-cat")+" ").indexOf(" "+f+" ")>-1;it.classList.remove("is-leaving","hq-r","is-in");it.style.removeProperty("--d");it.hidden=!ok;if(ok)vis.push(it)});
 vis.forEach(function(it,i){if(f&&i%2===1)it.classList.add("hq-r")});
 main.classList.toggle("is-filtered",!!f);if(empty)empty.hidden=!(f&&!vis.length);
-fl.forEach(function(a){a.classList.toggle("is-active",a.getAttribute("data-f")===f)});
-if(push)history.pushState({f:f||""},"",f?"/?f="+f:"/");window.scrollTo(0,0)}
+window.scrollTo(0,0);main.classList.add("hq-nt");void main.offsetWidth;main.classList.remove("hq-nt");void main.offsetWidth;
+vis.forEach(function(it){var r=it.getBoundingClientRect();
+if(rm||!("IntersectionObserver" in window)){it.classList.add("is-in")}
+else if(r.top<window.innerHeight*.88){it.style.setProperty("--d",(k++*STG)+"ms");it.classList.add("is-in")}
+else io&&io.observe(it)});
+if(k)setTimeout(function(){vis.forEach(function(it){it.style.removeProperty("--d")})},1700+k*STG)}
+function applyF(f,push){clearTimeout(timer);setNav(f,push);
+var cur=items.filter(function(it){return!it.hidden});
+if(rm||!cur.length||!main.classList.contains("hq-ready")){swap(f);return}
+cur.forEach(function(it){it.classList.add("is-leaving")});
+var y=window.pageYOffset;if(y>40)window.scrollTo({top:0,behavior:"smooth"});
+var t0=Date.now();
+(function wait(){if(Date.now()-t0<OUT||(window.pageYOffset>2&&Date.now()-t0<750)){timer=setTimeout(wait,40)}else{swap(f)}})()}
 function curF(){var m=/[?&]f=([a-z]+)/.exec(location.search);return m?m[1]:""}
 fl.forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var f=a.getAttribute("data-f");applyF(curF()===f?"":f,true)})});
 var nm=document.querySelector(".bar > a");if(nm)nm.addEventListener("click",function(e){e.preventDefault();applyF("",true)});
 window.addEventListener("popstate",function(){applyF(curF(),false)});
-if(curF())applyF(curF(),false);
+if(curF())swap(curF());setNav(curF(),false);main.classList.add("hq-ready");
 var tip=document.querySelector(".hq-tip");
 if(tip&&window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 768px)").matches){
 var x=0,y=0,tx=0,ty=0,on=false,raf=0;
