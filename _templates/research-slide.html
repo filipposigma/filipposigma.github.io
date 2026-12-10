@@ -1,0 +1,107 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Research slide template</title>
+<style>
+@font-face{font-family:"HN";font-weight:400;src:url(../fonts/HelveticaNowText-Regular.woff2) format("woff2")}
+@font-face{font-family:"HN";font-weight:500;src:url(../fonts/HelveticaNowText-Medium.woff2) format("woff2")}
+:root{--ink:#1c1830;--sec:#6b6e73;--pri:#7c3aed;--tint:#f3eefe;--panel:#f5f4f8;--acc:#c2410c;--prog:#8b5cf6;--line:#e4e2ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1390px;height:782px;background:#cecece;font-family:"HN",Helvetica,Arial,sans-serif;color:var(--ink);position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.card{position:absolute;left:178px;top:100px;width:1034px;height:582px;background:#fff;border-radius:36px}
+h1{position:absolute;left:37px;top:30px;font-weight:500;font-size:36px;line-height:42px;letter-spacing:-.4px}
+.tag{position:absolute;right:37px;top:36px;display:flex;gap:8px;align-items:center;font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:var(--sec)}
+.tag b{font-weight:500;color:var(--acc);border:1px solid #f0c9b6;background:#fff4ee;border-radius:99px;padding:3px 8px}
+.cols{position:absolute;left:37px;top:100px;width:960px;display:flex;gap:14px}
+.col{display:flex;flex-direction:column}
+.head{display:flex;align-items:center;gap:9px;height:36px;margin-bottom:10px}
+.num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--pri);color:#fff;font-weight:500;font-size:12px;display:grid;place-items:center}
+.head b{display:block;font-weight:500;font-size:15px;line-height:17px}
+.head small{display:block;font-size:10.5px;line-height:13px;color:var(--sec)}
+.panel{background:var(--panel);border-radius:16px;padding:14px 14px 14px;height:386px;position:relative}
+.lab{font-size:9.5px;letter-spacing:.5px;text-transform:uppercase;color:var(--sec);margin-bottom:10px}
+.big{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.big strong{font-weight:500;font-size:30px;line-height:32px;color:var(--pri);letter-spacing:-.5px}
+.big span{font-size:11px;line-height:14px;color:var(--ink)}
+.kv{border-top:1px solid var(--line)}
+.kv div{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:10.5px;line-height:13px}
+.kv span{color:var(--sec);flex:none}.kv em{font-style:normal;text-align:right}
+.slot{margin-top:12px;border:1.2px dashed #b9a5ee;border-radius:10px;background:#fbf9ff;display:flex;align-items:center;justify-content:center;text-align:center;color:#7a60c9;font-size:10px;line-height:13px}
+.slot i{display:block;font-style:normal;font-weight:500;font-size:10.5px}
+.bars{display:grid;gap:11px;margin-top:2px}
+.bar .t{display:flex;justify-content:space-between;font-size:10.5px;line-height:13px;margin-bottom:5px}
+.bar .t b{font-weight:500}
+.bar .tr{height:7px;border-radius:9px;background:#e6e0f8;overflow:hidden}.bar .tr i{display:block;height:100%;border-radius:9px;background:var(--prog)}
+.q{margin-top:14px;background:#fff;border-radius:12px;padding:11px 12px;font-size:10.5px;line-height:14.5px}
+.q small{display:block;margin-top:6px;font-size:9.5px;color:var(--sec)}
+.cap{margin-top:12px;font-size:9.5px;line-height:12px;color:var(--sec)}
+.ins{display:grid;gap:0}
+.ins div{display:grid;grid-template-columns:62px 1fr;align-items:center;gap:6px;padding:10px 0;border-bottom:1px solid var(--line);font-size:10.5px;line-height:14px}
+.ins div:first-child{padding-top:2px}.ins div:last-child{border:0}
+.ins strong{font-weight:500;font-size:25px;line-height:28px;letter-spacing:-.4px;color:var(--pri)}
+.dec{display:grid;gap:9px}
+.dec div{border:1.5px solid var(--pri);border-radius:11px;background:#fff;padding:8px 10px 8px;font-size:11px;line-height:14px;font-weight:500;color:var(--pri)}
+.dec div small{display:block;margin-top:3px;font-weight:400;font-size:9.5px;line-height:12px;color:var(--sec)}
+.dec .n{border-style:dashed;border-color:#9a8ad0;color:var(--ink);background:transparent;font-weight:500}
+.arrow{position:absolute;top:14px;right:-12px}
+</style></head><body>
+<div class="card">
+ <h1>Research</h1>
+ <div class="tag"><span>Sample data · replace with your results</span><b>Template</b></div>
+ <div class="cols">
+  <div class="col" style="width:240px">
+   <div class="head"><span class="num">1</span><div><b>Ask</b><small>Survey with real students</small></div></div>
+   <div class="panel">
+    <div class="lab">Google Forms survey</div>
+    <div class="big"><strong>12</strong><span>questions, one<br>short form</span></div>
+    <div class="kv">
+     <div><span>Where</span><em>In class, via QR code</em></div>
+     <div><span>Time</span><em>5 minutes of a lesson</em></div>
+     <div><span>Who</span><em>[00] Capital City College students</em></div>
+     <div><span>Help</span><em>A teacher at the college</em></div>
+    </div>
+    <div class="slot" style="height:112px"><div><i>Screenshot of the form</i>Add your Google Forms<br>question page here</div></div>
+    <div class="slot" style="height:50px;margin-top:8px"><div><i>QR code or class photo</i></div></div>
+   </div>
+  </div>
+  <div class="col" style="width:288px">
+   <div class="head"><span class="num">2</span><div><b>Hear</b><small>What students answered</small></div></div>
+   <div class="panel">
+    <div class="lab">Results</div>
+    <div class="big"><strong>[00]</strong><span>responses in<br>[00] minutes</span></div>
+    <div class="lab" style="margin:12px 0 8px">Q4 · First thing you check</div>
+    <div class="bars">
+     <div class="bar"><div class="t"><span>Next lesson</span><b>82%</b></div><div class="tr"><i style="width:82%"></i></div></div>
+     <div class="bar"><div class="t"><span>Attendance</span><b>67%</b></div><div class="tr"><i style="width:67%"></i></div></div>
+     <div class="bar"><div class="t"><span>Messages</span><b>54%</b></div><div class="tr"><i style="width:54%"></i></div></div>
+     <div class="bar"><div class="t"><span>Timetable</span><b>41%</b></div><div class="tr"><i style="width:41%"></i></div></div>
+    </div>
+    <div class="q">“[A real quote from a student, in their own words.]”<small>Student, [course], [year]</small></div>
+    <div class="cap">Sample numbers. Add a second chart or screenshot of the Google Forms summary here.</div>
+   </div>
+  </div>
+  <div class="col" style="width:190px">
+   <div class="head"><span class="num">3</span><div><b>Understand</b><small>What it means</small></div></div>
+   <div class="panel">
+    <div class="lab">Key findings</div>
+    <div class="ins">
+     <div><strong>8/10</strong><span>look for their next lesson first</span></div>
+     <div><strong>1 in 3</strong><span>did not know how to report an absence</span></div>
+     <div><strong>[00]</strong><span>found the old tiles hard to scan</span></div>
+    </div>
+    <div class="slot" style="position:absolute;left:14px;right:14px;bottom:14px;height:104px"><div><i>Excel sheet or affinity map</i>Show how you grouped<br>the answers</div></div>
+   </div>
+  </div>
+  <div class="col" style="width:200px">
+   <div class="head"><span class="num">4</span><div><b>Decide</b><small>What changed in the design</small></div></div>
+   <div class="panel">
+    <div class="lab">Design decisions</div>
+    <div class="dec">
+     <div>Next lesson comes first<small>From finding 1</small></div>
+     <div>Report an absence in one button<small>From finding 2</small></div>
+     <div>Calmer cards, plain labels<small>From finding 3</small></div>
+     <div class="n">Next: test the prototype with [00] students<small>Then refine</small></div>
+    </div>
+    <div class="slot" style="position:absolute;left:14px;right:14px;bottom:14px;height:70px"><div><i>Before → after</i>Old tiles next to the new card</div></div>
+   </div>
+  </div>
+ </div>
+</div>
+</body></html>
