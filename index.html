@@ -32,7 +32,6 @@ window.addEventListener("pageshow",function(){set(false)});})();
 <a class="hg-card" data-cat="publication" href="/work/kozani-carnival"><span class="hg-img"><img src="img/home/t-koz4.jpg?v=9" alt="A fan of Kozani Carnival pocket booklets with a die-cut K cover" width="2000" height="1331" loading="lazy" decoding="async"></span><span class="hg-txt"><span class="hg-t1">Kozani Carnival</span><span class="hg-t2">A pocket booklet with a die-cut K</span></span></a>
 </div>
 <p class="hg-empty" hidden>Development projects are coming soon.</p>
-<div class="hq-tip" aria-hidden="true"><span>View case study</span></div>
 <h1 class="hq-sr">London based UX/UI Designer.</h1>
 </main>
 <script>
@@ -65,16 +64,6 @@ fl.forEach(function(a){a.addEventListener("click",function(e){e.preventDefault()
 var nm=document.querySelector(".bar > a");if(nm)nm.addEventListener("click",function(e){e.preventDefault();applyF("",true)});
 window.addEventListener("popstate",function(){applyF(curF(),false)});
 if(curF())swap(curF());setNav(curF(),false);main.classList.add("hg-ready");
-var tip=document.querySelector(".hq-tip");
-if(tip&&window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 768px)").matches){
-var x=0,y=0,tx=0,ty=0,on=false,raf=0;
-function loop(){tx+=(x-tx)*.28;ty+=(y-ty)*.28;tip.style.transform="translate3d("+tx+"px,"+ty+"px,0) translate(-50%,-50%)";if(Math.abs(x-tx)>.1||Math.abs(y-ty)>.1){raf=requestAnimationFrame(loop)}else{raf=0}}
-function kick(){if(!raf)raf=requestAnimationFrame(loop)}
-items.forEach(function(it){var m=it.querySelector(".hg-img");
-m.addEventListener("mouseenter",function(e){x=e.clientX;y=e.clientY;if(!on){tx=x;ty=y;on=true}tip.classList.add("is-on");kick()});
-m.addEventListener("mousemove",function(e){x=e.clientX;y=e.clientY;kick()});
-m.addEventListener("mouseleave",function(){tip.classList.remove("is-on");on=false});});
-}
 })();
 </script>
 
