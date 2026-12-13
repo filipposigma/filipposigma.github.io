@@ -1,4 +1,4 @@
-@font-face{font-family:"Plain Trial";font-weight:100 900;font-style:normal;font-display:swap;src:url("fonts/PlainTrial-Regular.woff?v=1") format("woff")}
+@font-face{font-family:"Plain Trial";font-weight:100 900;font-style:normal;font-display:swap;src:url("fonts/PlainTrial-Regular.woff?v=1") format("woff");unicode-range:U+20,U+27,U+2C-2E,U+30-39,U+41-5A,U+61-7A,U+A0,U+2019} /* trial font: only letters, digits and . , - ' are real glyphs, everything else falls back to Helvetica Now; remove unicode-range when the full licensed font is installed */
 /* Portfolio v9: built from the Figma v2 designs (1440 wide). Type: Helvetica Now Text Regular 400 + Medium 500 (self-hosted). */
 @font-face{font-family:"Helvetica Now Text";font-weight:100 400;font-style:normal;font-display:swap;src:url("fonts/HelveticaNowText-Regular.woff2?v=1") format("woff2")}
 @font-face{font-family:"Helvetica Now Text";font-weight:500 900;font-style:normal;font-display:swap;src:url("fonts/HelveticaNowText-Medium.woff2?v=1") format("woff2")}
