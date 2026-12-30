@@ -21,7 +21,7 @@ if(u.origin!==location.origin||!/^https?:$/.test(u.protocol))return;
 if(u.pathname===location.pathname&&u.search===location.search)return;
 e.preventDefault();d.classList.add("pg-out");setTimeout(function(){location.href=u.href},300);setTimeout(function(){d.classList.remove("pg-out")},2500)})})()</script>
 </head><body class="home-page">
-<header class="bar"><a href="/">Filippos Saltsidis <span class="hr">UX/UI Designer, London</span></a><nav class="bar-nav" aria-label="Main"><a class="bar-f bar-work" data-f="" href="/">Work</a><a class="bar-mail bar-serv" href="/services">Services</a><a class="bar-mail bar-about" href="/about">About</a><a class="bar-mail" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a></nav><button class="bar-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></header><div class="menu" id="menu" aria-hidden="true"><div class="menu-in"><nav class="menu-links" aria-label="Main"><a class="bar-f menu-f bar-work" data-f="" href="/">Work</a><a class="menu-f" href="/services">Services</a><a class="menu-f" href="/about">About</a></nav><div class="menu-foot"><a class="menu-lab" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a><a class="menu-mail" href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></div></div></div><script>
+<header class="bar"><a href="/">Filippos Saltsidis</a><nav class="bar-nav" aria-label="Main"><a class="bar-f bar-work" data-f="" href="/">Work</a><a class="bar-mail bar-serv" href="/services">Services</a><a class="bar-mail bar-about" href="/about">About</a><a class="bar-mail" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a></nav><button class="bar-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></header><div class="menu" id="menu" aria-hidden="true"><div class="menu-in"><nav class="menu-links" aria-label="Main"><a class="bar-f menu-f bar-work" data-f="" href="/">Work</a><a class="menu-f" href="/services">Services</a><a class="menu-f" href="/about">About</a></nav><div class="menu-foot"><a class="menu-lab" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a><a class="menu-mail" href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></div></div></div><script>
 (function(){var b=document.querySelector(".bar-burger"),m=document.getElementById("menu");if(!b||!m)return;var h=document.documentElement,mq=window.matchMedia("(min-width:1250px)");
 function set(o){h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");m.setAttribute("aria-hidden",o?"false":"true")}
 b.addEventListener("click",function(){set(!h.classList.contains("menu-open"))});
@@ -32,11 +32,7 @@ window.addEventListener("pageshow",function(){set(false)});})();
 </script>
 <script>document.documentElement.classList.add("hg-js")</script>
 <main class="hg">
-<style>@layer hg{.bar .hr{display:inline!important;margin:0 0 0 12px!important;font-size:20px!important;line-height:30px!important;font-weight:400!important;letter-spacing:0!important;color:#707072!important;white-space:nowrap!important}
-@media(max-width:1023px){.bar .hr{position:absolute!important;left:25px!important;top:46px!important;margin:0!important;font-size:15px!important;line-height:18px!important}}
-@media(max-width:767px){.bar .hr{top:40px!important}}
-html.menu-open .bar .hr{visibility:hidden!important}
-main.hg{padding-top:calc(var(--hh) + 53px)!important}
+<style>@layer hg{main.hg{padding-top:calc(var(--hh) + 53px)!important}
 .hg-grid .hg-img .hg-v{position:absolute!important;inset:-1px!important;display:block!important;width:calc(100% + 2px)!important;height:calc(100% + 2px)!important;max-width:none!important;margin:0!important;object-fit:cover!important;pointer-events:none!important}
 .hg .hg-intro{margin:0 0 96px!important;max-width:900px!important;font-size:37px!important;line-height:45px!important;letter-spacing:0!important}
 .hg-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;column-gap:20px!important;row-gap:81px!important}
