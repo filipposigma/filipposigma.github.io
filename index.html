@@ -33,7 +33,8 @@ window.addEventListener("pageshow",function(){set(false)});})();
 <script>document.documentElement.classList.add("hg-js")</script>
 <main class="hg">
 <p class="hg-intro">London-based UX/UI designer.<br>I make complex products clear.</p>
-<style>@layer hg{.hg .hg-intro{margin:0 0 96px!important;max-width:900px!important;font-size:37px!important;line-height:45px!important;letter-spacing:0!important}
+<style>@layer hg{.hg-grid .hg-img .hg-v{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;object-fit:cover!important;pointer-events:none!important}
+.hg .hg-intro{margin:0 0 96px!important;max-width:900px!important;font-size:37px!important;line-height:45px!important;letter-spacing:0!important}
 .hg-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:22px!important;row-gap:80px!important}
 .hg-grid .hg-card,.hg-grid .hg-card:first-child{grid-column:auto!important}
 .hg-grid .hg-img,.hg-grid .hg-card:first-child .hg-img{aspect-ratio:687/772!important}
@@ -46,9 +47,13 @@ window.addEventListener("pageshow",function(){set(false)});})();
 <a class="hg-card" data-cat="digital" href="/work/dashboard"><span class="hg-img"><img src="img/home/p-ccc.jpg?v=9" alt="The Capital City College mobile dashboard on an iPhone held in a hand" width="1186" height="1333" decoding="async" fetchpriority="high"></span><span class="hg-txt"><span class="hg-t1">Capital City College</span><span class="hg-t2">A clearer student portal for lessons and messages</span></span></a>
 <a class="hg-card" data-cat="digital" href="/work/nsi-app"><span class="hg-img"><img src="img/home/p-nsi.jpg?v=9" alt="The redesigned NS&amp;I app home screen in light and dark mode on a pale grey background" width="1360" height="1528" loading="lazy" decoding="async"></span><span class="hg-txt"><span class="hg-t1">NS&amp;I</span><span class="hg-t2">A Premium Bonds app that earns trust</span></span></a>
 <a class="hg-card" data-cat="digital branding" href="/work/lifescience-dynamics"><span class="hg-img"><img src="img/home/p-lsd.jpg?v=9" alt="The Lifescience Dynamics logo on a purple background" width="1246" height="1400" loading="lazy" decoding="async"></span><span class="hg-txt"><span class="hg-t1">Lifescience Dynamics</span><span class="hg-t2">Brand and website for market insight</span></span></a>
-<a class="hg-card" data-cat="digital branding" href="/work/become-busy"><span class="hg-img"><img src="img/home/p-moxie.jpg?v=9" alt="Two mobile screens of the Moxie game, a scenario and the business numbers, on a light grey background" width="1600" height="1798" loading="lazy" decoding="async"></span><span class="hg-txt"><span class="hg-t1">Moxie</span><span class="hg-t2">A business game for young people</span></span></a>
+<a class="hg-card" data-cat="digital branding" href="/work/become-busy"><span class="hg-img"><img src="img/home/p-moxie-idea.jpg?v=1" alt="What&#39;s your idea? in large type over a giant letter m from the Moxie logo, in lime and lilac" width="1080" height="1214" loading="lazy" decoding="async"><video class="hg-v" data-src="img/home/p-moxie-idea.mp4?v=1" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" aria-hidden="true" tabindex="-1"></video></span><span class="hg-txt"><span class="hg-t1">Moxie</span><span class="hg-t2">A business game for young people</span></span></a>
 <a class="hg-card" data-cat="publication" href="/work/kozani-carnival"><span class="hg-img"><img src="img/home/p-koz.jpg?v=9" alt="A fan of Kozani Carnival pocket booklets with a die-cut K cover" width="1184" height="1331" loading="lazy" decoding="async"></span><span class="hg-txt"><span class="hg-t1">Kozani Carnival</span><span class="hg-t2">A pocket booklet with a die-cut K</span></span></a>
 </div>
+<script>(function(){var v=document.querySelector(".hg-v"),on=false;if(!v||matchMedia("(prefers-reduced-motion: reduce)").matches){if(v)v.remove();return}
+function go(){if(!on||document.hidden)return;if(!v.src)v.src=v.dataset.src;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
+if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[e.length-1].isIntersecting;on?go():v.pause()},{rootMargin:"200px 0px"}).observe(v);else{on=true;go()}
+document.addEventListener("visibilitychange",go);["touchstart","click"].forEach(function(e){addEventListener(e,go,{once:true,passive:true})})})();</script>
 <p class="hg-empty" hidden>Development projects are coming soon.</p>
 <h1 class="hq-sr">London based UX/UI Designer.</h1>
 </main>
