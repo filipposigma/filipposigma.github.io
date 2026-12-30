@@ -3303,3 +3303,9 @@ html body:not(#g0):not(#g1):not(#g2):not(#g3):not(#g4):not(#g5):not(#g6):not(#g7
 @media(max-width:1023px){.bar>a:first-child,.bar .bar-nav a{font-size:20px!important}.bar .bar-nav{column-gap:26px!important;gap:26px!important}}
 @media(max-width:767px){.bar .bar-nav{display:none!important}.bar .bar-burger{display:block!important}}
 }
+/* 25px side margins on every page (Dec 2026) */
+@layer nv{html body,html body.home-page,html body.pv-page,html body.pj-page,html body.pv-page.ccc{--pm:25px!important;--m:25px!important}
+.ab{--abm:25px!important}}
+/* Get in touch: 12px corners, the iOS standard for buttons and fields */
+@layer nv{html body .ct .ct-f input,html body .ct .ct-f textarea,html body .ct .ct-chip span:not(.ct-sr),html body .ct .ct-send{border-radius:12px!important}
+html body .ct .ct-chip{border-radius:12px!important}}
