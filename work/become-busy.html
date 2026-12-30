@@ -111,11 +111,11 @@ html.cx-nav .bar a::after,html.cx-nav .bar-burger span{background:#fff!important
 .cx .cx-nx strong{margin:12px 0 40px!important}
 }}</style>
 <style>@layer cx{.cx .cx-dk,.cx .cx-dk.cx-s,.cx a.cx-nx{background:#015e5d!important}
-.cx .mx-hero{position:relative!important;width:100%!important;height:100vh!important;height:100svh!important;min-height:420px!important;margin:0!important;padding:0!important;overflow:hidden!important;background:#e9e7e2!important}
+.cx .mx-hero{position:relative!important;width:100%!important;height:100vh!important;height:100svh!important;min-height:420px!important;margin:0!important;padding:0!important;overflow:hidden!important;background:#f1ffbc!important}
 .cx .mx-v{position:absolute!important;left:0!important;top:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;object-fit:cover!important;object-position:50% 50%!important}
 .cx .cx-s.mx-tt{padding-top:28px!important;padding-bottom:0!important}
 .cx .mx-t{margin:0!important;padding:0!important;max-width:1180px!important;width:auto!important;font-size:37px!important;line-height:45px!important;font-weight:400!important;letter-spacing:0!important;color:#111!important;text-align:left!important}
-@media(min-aspect-ratio:13/20) and (max-aspect-ratio:4/5){.cx .mx-v{object-position:50% 17%!important}}
+@media(min-aspect-ratio:13/20) and (max-aspect-ratio:4/5){.cx .mx-v{object-position:50% 34%!important}}
 @media(max-width:767px){.cx .cx-s.mx-tt{padding-top:24px!important}.cx .mx-t{font-size:32px!important;line-height:39px!important}}
 @media(min-width:768px){.cx .mx-in .cx-tx{width:auto!important;max-width:min(900px,calc((100vw - 50px)*.6667))!important}}
 @media(min-width:768px){.cx h2,.cx .cx-nx strong{font-size:37px!important;line-height:45px!important}}
@@ -132,13 +132,12 @@ html.mx-top.mx-w:not(.menu-open) .bar-burger span{background:#fff!important}
 .cx ul.cx-st3 .cx-cap{margin-top:32px!important;color:#4a4a4a!important}
 @media(max-width:767px){.cx ul.cx-st3{padding:12px var(--pm)!important}.cx .cx-fr{padding:5px!important;border-radius:12px!important}.cx .cx-fr img{border-radius:8px!important}.cx .cx-b.cx-lt figure:nth-child(n){grid-column:1!important;grid-row:auto!important}}
 html.cx-nav:not(.menu-open) .bar{background:rgba(1,94,93,.78)!important}}</style><div class="cx">
-<div class="mx-hero"><video class="mx-v" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="A looping film of the project: a photo of a young woman working on a laptop, the game on desktop, mobile screens, the tote bag, drawings of a pop-up cafe, a repair shop and online lessons, twelve icons and the design system, ending on the photo again"></video></div>
+<div class="mx-hero"><video class="mx-v" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="A looping film: What&#39;s your idea? in large type, with giant letter m shapes from the Moxie logo sliding over it. Inside each one the words change: teal with spreading lime lines, yellow with the words cut into strips, lavender with stacked copies"></video></div>
 <script>(function(){var v=document.querySelector(".mx-v"),r=document.documentElement,tall=null,rm=matchMedia("(prefers-reduced-motion: reduce)").matches,on=true;
-function pick(){var t=innerWidth/innerHeight<.8;if(t===tall)return;tall=t;var n=t?"../img/moxie-m-top":"../img/moxie-top";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
+function pick(){var t=innerWidth/innerHeight<.8;if(t===tall)return;tall=t;var n=t?"../img/moxie-m-idea":"../img/moxie-idea";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
 function go(){if(rm||!on||document.hidden)return;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
 function top(){r.classList.toggle("mx-top",scrollY<=8)}
-function tone(){var t=v.currentTime,a=tall?11.62:11.5,z=tall?13.72:13.6;r.classList.toggle("mx-w",!rm&&t>a&&t<z)}
-pick();top();addEventListener("resize",pick);addEventListener("scroll",top,{passive:true});addEventListener("pageshow",top);setInterval(tone,60);
+pick();top();addEventListener("resize",pick);addEventListener("scroll",top,{passive:true});addEventListener("pageshow",top);
 if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[0].isIntersecting;on?go():v.pause()},{threshold:.05}).observe(v);
 document.addEventListener("visibilitychange",go);["touchstart","click"].forEach(function(e){addEventListener(e,go,{once:true,passive:true})})})();</script>
 <section class="cx-s mx-tt"><p class="mx-t" aria-hidden="true">Moxie, a business game for young people</p></section>
