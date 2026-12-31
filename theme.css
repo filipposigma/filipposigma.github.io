@@ -57,7 +57,12 @@ html:not(.menu-open) .home-page .bar>a:first-child{color:#404040!important}html:
 html:not(.locked):has(main.sx),html:not(.locked) body:has(main.sx){background:#fff!important;background-color:#fff!important}
 html:not(.mx-top):not(.menu-open) body:has(main.sx) .bar{background:rgba(255,255,255,.72)!important}
 .sx :is(h1,h1 span,h2,h3,p,li span){color:#404040!important}
-.sx a{color:#707072!important}.sx a:hover,.sx a:focus-visible{color:#000!important}.sx a:focus-visible{outline-color:#404040!important}
+.sx a{color:#404040!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:.18em!important}.sx a:hover,.sx a:focus-visible{color:#000!important}.sx a:focus-visible{outline-color:#404040!important}
+/* one text colour everywhere, black at 75% like the reference (#404040 on white). Only titles on project pages use the project colour */
+.hg-grid :is(.hg-txt,.hg-t1){color:#404040!important}
+.home-page main:not(.sx) :is(.hm-lead,a:not(.hg-grid a)){color:#404040!important}
+.pv-page .cx .cx-s:not(.cx-dk) .cx-cap{color:#404040!important}
+.ct .ct-panel :is(h2,.ct-done-h,.ct-done p,legend,.ct-note,.ct-note a,.ct-x,.ct-f input,.ct-f textarea),.ct .ct-chip input:not(:checked)+span{color:#404040!important}
 /* project pages */
 html:not(.cx-nav):not(.menu-open) .pv-page .bar{background:rgba(255,255,255,.72)!important;color:#404040!important}
 html:not(.cx-nav) .pv-page .bar>a:first-child,html.menu-open .pv-page .bar>a:first-child{color:#404040!important}
@@ -78,7 +83,7 @@ html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!
 .pv-page .cx .cx-st{max-width:993px!important;margin:0 auto!important;font-size:25px!important;line-height:30px!important;font-weight:600!important;letter-spacing:0!important}
 .pv-page .cx .cx-in{display:block!important}
 .pv-page .cx ul.cx-dl{display:block!important;margin-top:25px!important}
-.pv-page .cx .cx-dl li{display:inline!important;margin:0!important;font-size:25px!important;line-height:30px!important;font-weight:600!important;color:var(--pj,#404040)!important}
+.pv-page .cx .cx-dl li{display:inline!important;margin:0!important;font-size:25px!important;line-height:30px!important;font-weight:600!important;color:#404040!important}
 .pv-page .cx .cx-dl li:not(:last-child)::after{content:", "}
 .pv-page .cx .cx-bl{width:auto!important;margin:0 25px!important}
 .pv-page .cx .cx-m{margin-top:100px!important}
@@ -102,6 +107,13 @@ main.hg:not(.sx),main.sx{padding-left:var(--dm)!important;padding-right:var(--dm
    75px between text and pictures, 15px between pictures */
 @media(max-width:767px){
 .bar{padding:0 15px!important}
+/* phone header, same as the reference: always visible, 45px high, icons 15px wide */
+.bar.away{transform:none!important;opacity:1!important;pointer-events:auto!important}
+.bar .bar-back svg{width:14.44px!important;height:10.11px!important;margin-left:.28px!important;overflow:visible!important}.bar .bar-back svg *{vector-effect:non-scaling-stroke!important}
+.bar .bar-burger span{left:15px!important;width:15px!important}
+.bar .bar-burger span:nth-child(1){transform:translateY(-3px)!important}
+.bar .bar-burger span:nth-child(2){width:11px!important;transform:translateY(3px)!important}
+.menu-open .bar .bar-burger span:nth-child(2){width:15px!important}
 .menu .menu-in{padding:calc(var(--hh) + 30px) 15px var(--hh)!important}
 .menu .menu-links a,.menu .menu-foot a.menu-lab{font-size:26px!important;line-height:48px!important}
 main.hg:not(.sx){padding:calc(var(--hh) + 45px) 15px 75px!important}
