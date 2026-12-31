@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
-<link rel="stylesheet" href="/theme.css?v=2">
+<link rel="stylesheet" href="/theme.css?v=3">
 <link rel="stylesheet" href="../style.css?v=529">
 <script>(function(){var d=document.documentElement,rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 addEventListener("pageshow",function(e){if(e.persisted)d.classList.remove("pg-out")});
@@ -136,7 +136,7 @@ html.mx-top.mx-w:not(.menu-open) .bar-burger span{background:#fff!important}
 html.cx-nav:not(.menu-open) .bar{background:rgba(1,94,93,.78)!important}}</style><div class="cx">
 <style>@layer cx{@media(max-width:767px){.cx .mx-hero{height:auto!important;min-height:0!important;aspect-ratio:4/5!important}}}</style><div class="mx-hero"><video class="mx-v" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="A looping film: What&#39;s your idea? in large type, with giant letter m shapes from the Moxie logo sliding over it. Inside each one the words change: teal with spreading lime lines, yellow with the words cut into strips, lavender with stacked copies"></video></div>
 <script>(function(){var v=document.querySelector(".mx-v"),r=document.documentElement,tall=null,rm=matchMedia("(prefers-reduced-motion: reduce)").matches,on=true;
-function pick(){var t=innerWidth<768;if(t===tall)return;tall=t;var n=t?"../img/moxie-m-idea":"../img/moxie-idea";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
+function pick(){var t=false;if(t===tall)return;tall=t;var n=t?"../img/moxie-m-idea":"../img/moxie-idea";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
 function go(){if(rm||!on||document.hidden)return;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
 function top(){r.classList.toggle("mx-top",scrollY<=8)}
 pick();top();addEventListener("resize",pick);addEventListener("scroll",top,{passive:true});addEventListener("pageshow",top);
