@@ -86,6 +86,15 @@ html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!
 .pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in{max-width:71%!important}.pv-page .cx .cx-in .cx-tx{max-width:none!important}
 .pv-page .cx h2,.pv-page .cx .cx-s .cx-tx p,.pv-page .cx .cx-dl li{font-size:18px!important;line-height:22px!important}
 .pv-page .cx .cx-st{max-width:71%!important;font-size:18px!important;line-height:22px!important}.pv-page .cx h2{margin-bottom:18px!important}.pv-page .cx ul.cx-dl{margin-top:18px!important}.pv-page .cx .cx-m{margin-top:75px!important}}
+/* desktop side margins: change this one number to try another size */
+@media(min-width:1250px){html body{--dm:120px!important}
+.bar{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
+main.hg:not(.sx),main.sx{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
+.pj-h,.pv-page .cx .cx-s,.pv-page .cx .cx-s.mx-in{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
+.pv-page .cx .mx-hero,.pv-page .cx .cx-bl{margin-left:var(--dm)!important;margin-right:var(--dm)!important}
+.pv-page .nw-in{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
+.pv-page .nw-absv{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
+}
 /* phones: same measurements as the reference project page. Pictures 15px from the edge, text 30px,
    75px between text and pictures, 15px between pictures */
 @media(max-width:767px){
