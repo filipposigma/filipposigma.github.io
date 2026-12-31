@@ -86,8 +86,9 @@ html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!
 .pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in{max-width:71%!important}.pv-page .cx .cx-in .cx-tx{max-width:none!important}
 .pv-page .cx h2,.pv-page .cx .cx-s .cx-tx p,.pv-page .cx .cx-dl li{font-size:18px!important;line-height:22px!important}
 .pv-page .cx .cx-st{max-width:71%!important;font-size:18px!important;line-height:22px!important}.pv-page .cx h2{margin-bottom:18px!important}.pv-page .cx ul.cx-dl{margin-top:18px!important}.pv-page .cx .cx-m{margin-top:75px!important}}
-/* desktop side margins: change this one number to try another size */
-@media(min-width:1250px){html body{--dm:120px!important}
+/* desktop side margins, same as the reference: 25px, and from 1500px wide the page stops at 1450px and stays centred */
+@media(min-width:1500px){.pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in,.pv-page .cx .cx-st{max-width:1038px!important}.pj-h h1,.pj-h p{max-width:1050px!important}}
+@media(min-width:1250px){html body{--dm:max(25px,calc(50% - 725px))!important}
 .bar{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
 main.hg:not(.sx),main.sx{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
 .pj-h,.pv-page .cx .cx-s,.pv-page .cx .cx-s.mx-in{padding-left:var(--dm)!important;padding-right:var(--dm)!important}
