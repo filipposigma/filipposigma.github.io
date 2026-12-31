@@ -17,16 +17,16 @@ html:not(.locked) .bar{display:grid!important}
 .bar .bar-back{grid-column:1!important;grid-row:1!important;justify-self:start!important;display:flex!important;align-items:center!important;width:63px!important;height:var(--hh)!important;margin:0!important;padding:0!important}
 .bar .bar-back svg{display:block!important;width:26px!important;height:25px!important;margin-left:-1px!important;fill:currentColor!important}
 .bar .bar-burger{grid-column:3!important;grid-row:1!important;justify-self:end!important;display:block!important;position:relative!important;width:63px!important;height:var(--hh)!important;margin:0 -21px 0 0!important;padding:0!important;border:0!important;background:none!important;cursor:pointer!important}
-.bar .bar-burger::before{content:""!important;display:block!important}
-.bar .bar-burger span,.bar .bar-burger::before{position:absolute!important;left:21px!important;top:50%!important;width:21px!important;height:2px!important;margin:-1px 0 0!important;border-radius:0!important;opacity:1!important}
-.bar .bar-burger::before{background:currentColor!important;transition:opacity .1s ease .12s!important}
-.bar .bar-burger span:nth-child(1){transform:translateY(-7px)!important}
-.bar .bar-burger span:nth-child(2){transform:translateY(7px)!important}
-.bar .bar-burger span{transition:transform .22s cubic-bezier(.215,.61,.355,1)!important}
-.menu-open .bar .bar-burger::before{opacity:0!important}
+/* burger: two round lines, 20px and 14px wide, 2px thick, 8px apart; they turn into an X */
+.bar .bar-burger::before{display:none!important}
+.bar .bar-burger span{position:absolute!important;left:22px!important;top:50%!important;width:20px!important;height:2px!important;margin:-1px 0 0!important;border-radius:2px!important;opacity:1!important;transition:transform .22s cubic-bezier(.215,.61,.355,1),width .22s cubic-bezier(.215,.61,.355,1)!important}
+.bar .bar-burger span:nth-child(1){transform:translateY(-4px)!important}
+.bar .bar-burger span:nth-child(2){width:14px!important;transform:translateY(4px)!important}
 .menu-open .bar .bar-burger span:nth-child(1){transform:rotate(45deg)!important}
-.menu-open .bar .bar-burger span:nth-child(2){transform:rotate(-45deg)!important}
+.menu-open .bar .bar-burger span:nth-child(2){width:20px!important;transform:rotate(-45deg)!important}
 .bar .bar-back,.bar .bar-burger{color:#404040!important}
+.pv-page .bar .bar-back,.pv-page .bar .bar-back svg,.pv-page .bar .bar-back svg *{color:#404040!important;fill:#404040!important}
+html.cx-nav:not(.menu-open) .pv-page .bar .bar-back svg,html.cx-nav:not(.menu-open) .pv-page .bar .bar-back svg *{color:#fff!important;fill:#fff!important}
 .menu-open .bar .bar-back{visibility:hidden!important}
 /* full-screen menu */
 html:not(.locked) .menu{display:block!important}
@@ -45,8 +45,7 @@ html:not(.locked) .menu{display:block!important}
 .bar>a:first-child{font-size:18px!important;line-height:22px!important}
 .bar .bar-back{width:45px!important}.bar .bar-back svg{width:20px!important;height:19px!important}
 .bar .bar-burger{width:45px!important;margin-right:-15px!important}
-.bar .bar-burger span,.bar .bar-burger::before{left:12px!important;width:18px!important}
-.bar .bar-burger span:nth-child(1){transform:translateY(-6px)!important}.bar .bar-burger span:nth-child(2){transform:translateY(6px)!important}
+.bar .bar-burger span{left:10px!important}
 .menu .menu-links a,.menu .menu-foot a.menu-lab{font-size:44px!important;line-height:56px!important}}
 @media(prefers-reduced-motion:reduce){.menu,.menu-open .menu,.bar .bar-burger span{transition:none!important}}
 html.menu-open body .bar{background:#fff!important}
@@ -92,8 +91,6 @@ html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!
 @media(max-width:767px){
 .bar{padding:0 15px!important}
 .bar .bar-back svg{width:15px!important;height:15px!important;margin-left:0!important}
-.bar .bar-burger span,.bar .bar-burger::before{left:15px!important;width:15px!important}
-.bar .bar-burger span:nth-child(1){transform:translateY(-5px)!important}.bar .bar-burger span:nth-child(2){transform:translateY(5px)!important}
 .menu .menu-in{padding:calc(var(--hh) + 30px) 15px var(--hh)!important}
 .menu .menu-links a,.menu .menu-foot a.menu-lab{font-size:26px!important;line-height:48px!important}
 main.hg:not(.sx){padding:calc(var(--hh) + 45px) 15px 75px!important}
