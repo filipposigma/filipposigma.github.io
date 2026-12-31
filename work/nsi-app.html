@@ -10,6 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
+<link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="../style.css?v=529">
 <script>(function(){var d=document.documentElement,rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 addEventListener("pageshow",function(e){if(e.persisted)d.classList.remove("pg-out")});
@@ -21,7 +22,7 @@ if(u.origin!==location.origin||!/^https?:$/.test(u.protocol))return;
 if(u.pathname===location.pathname&&u.search===location.search)return;
 e.preventDefault();d.classList.add("pg-out");setTimeout(function(){location.href=u.href},300);setTimeout(function(){d.classList.remove("pg-out")},2500)})})()</script>
 </head><body class="pv-page ccc nw ref">
-<header class="bar"><a href="/" aria-label="Filippos Saltsidis, back to homepage">Filippos Saltsidis</a><nav class="bar-nav" aria-label="Main"><a class="bar-f bar-work" data-f="" href="/">Work</a><a class="bar-mail bar-serv" href="/services">Services</a><a class="bar-mail bar-about" href="/about">About</a><a class="bar-mail" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a></nav><button class="bar-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></header><div class="menu" id="menu" aria-hidden="true"><div class="menu-in"><nav class="menu-links" aria-label="Main"><a class="bar-f menu-f bar-work" data-f="" href="/">Work</a><a class="menu-f" href="/services">Services</a><a class="menu-f" href="/about">About</a></nav><div class="menu-foot"><a class="menu-lab" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a><a class="menu-mail" href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></div></div></div><script>
+<header class="bar"><a href="/" aria-label="Filippos Saltsidis, back to homepage">Filippos Saltsidis</a><a class="bar-back" href="/" aria-label="Back to all projects"><svg viewBox="2.833 0 26.5 25.333" aria-hidden="true"><path d="M23.791 13.647H6.784l5.57-5.57-1.705-1.705-7.396 7.396a1.61 1.61 0 0 0 0 2.169l7.396 7.396 1.705-1.705-5.57-5.57h17.007v-2.411z"/></svg></a><button class="bar-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></header><div class="menu" id="menu" aria-hidden="true"><div class="menu-in"><nav class="menu-links" aria-label="Main"><a class="bar-f menu-f bar-work" data-f="" href="/">Work</a><a class="menu-f" href="/services">Services</a><a class="menu-f" href="/about">About</a></nav><div class="menu-foot"><a class="menu-lab" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a><a class="menu-mail" href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></div></div></div><script>
 (function(){var b=document.querySelector(".bar-burger"),m=document.getElementById("menu");if(!b||!m)return;var h=document.documentElement,mq=window.matchMedia("(min-width:1250px)");
 function set(o){h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");m.setAttribute("aria-hidden",o?"false":"true")}
 b.addEventListener("click",function(){set(!h.classList.contains("menu-open"))});
@@ -31,8 +32,8 @@ if(mq.addEventListener)mq.addEventListener("change",function(e){if(e.matches)set
 window.addEventListener("pageshow",function(){set(false)});})();
 </script>
 <div class="leftbar" aria-hidden="true"></div><div class="rightbar" aria-hidden="true"></div><div class="bottombar" aria-hidden="true"></div>
-<main class="pv nwm">
-<h1 class="sr">NS&amp;I app</h1>
+<main class="pv nwm" style="--pj:#1b1d3f">
+<header class="pj-h"><h1>A calmer way in to your savings and prizes</h1><p>NS&amp;I app</p></header>
 <style>@layer cx{
 .cx{--g:16px!important;color:#050411!important;background:#fff!important;margin:0!important;padding:0!important}
 .cx *{box-sizing:border-box!important}
@@ -130,13 +131,12 @@ html.mx-top.mx-w:not(.menu-open) .bar-burger span{background:#fff!important}
 }</style><style>@layer cx{.cx .mx-hero{background:#d3cbfb!important}
 .cx .mx-hero video{position:absolute!important;left:0!important;top:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;border-radius:0!important;object-fit:cover!important;object-position:50% 0!important}}</style><div class="cx"><style>@layer cx{@media(max-width:767px){.cx .mx-hero{height:auto!important;min-height:0!important;aspect-ratio:4/5!important}}}</style><div class="mx-hero"><video class="mx-v" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="A looping film of the redesigned NS&amp;I app on a lavender background. Cards with the monthly draw results slide across a large phone: 50 pounds, 100 pounds, no win and 275 pounds. A tap on See your prizes opens the prize list, which scrolls down and back"></video></div>
 <script>(function(){var v=document.querySelector(".mx-v"),r=document.documentElement,tall=null,rm=matchMedia("(prefers-reduced-motion: reduce)").matches,on=true;
-function pick(){var t=innerWidth/innerHeight<1;if(t===tall)return;tall=t;var n=t?"../img/nsi-m-prizes-hero":"../img/nsi-prizes-hero";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
+function pick(){var t=innerWidth<768;if(t===tall)return;tall=t;var n=t?"../img/nsi-m-prizes-hero":"../img/nsi-prizes-hero";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
 function go(){if(rm||!on||document.hidden)return;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
 function top(){r.classList.toggle("mx-top",scrollY<=8)}
 pick();top();addEventListener("resize",pick);addEventListener("scroll",top,{passive:true});addEventListener("pageshow",top);
 if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[e.length-1].isIntersecting;on?go():v.pause()},{threshold:.05}).observe(v);
 document.addEventListener("visibilitychange",go);["touchstart","click"].forEach(function(e){addEventListener(e,go,{once:true,passive:true})})})();</script>
-<section class="cx-s mx-tt"><p class="mx-t" aria-hidden="true">NS&amp;I app, a calmer way in to your savings and prizes</p></section>
 <section class="cx-s mx-in"><div class="cx-in"><div class="cx-tx"><p>NS&amp;I is the home of Premium Bonds, but many people struggle to get into its app. On 2 December 2026 it had 1.6 stars on the App Store. This redesign fixes the way in first, then answers the big question: did I win? It is a concept project, not affiliated with NS&amp;I.</p></div><ul class="cx-dl"><li>UX Research</li><li>UX/UI Design</li><li>Interaction Design</li><li>Design System</li></ul></div></section></div>
 <section class="cx-s"><h2>What people told me</h2><div class="cx-tx"><p>I logged 137 comments and facts from reviews, forums and help pages. Most were not about how the app looks. People could not get in, and when something failed the app did not tell them what to do. I turned each problem into one clear design decision.</p></div><div class="cx-l cx-m"><figure class="cx-f "><picture><source media="(max-width:767px)" srcset="../img/nsi-m-research.png?v=9" width="1080" height="1500"><img src="../img/nsi-research-sq.png?v=9" alt="Four problems, each matched with a design decision: buttons that stay in place above the keyboard, errors that show the next step, a way out when the phone number is old, and a Home screen that opens with the result" width="1718" height="1718" loading="lazy" decoding="async"></picture></figure><figure class="cx-f cx-n"><picture><img src="../img/nsi-research-num.png?v=9" alt="102 of 137 comments and facts were about signing in, errors and support. 18 were about things the app cannot do, 11 about trust and 6 about being hard to understand" width="830" height="1718" loading="lazy" decoding="async"></picture></figure></div></section>
 <section class="cx-s"><div class="cx-tx"><p>In the current app, Home lists your accounts. The prize list is two taps away, under Premium Bonds and then Prize history. The redesign puts the result on the first screen.</p></div></section>

@@ -1,0 +1,90 @@
+/* Theme (Dec 2026): Figtree type, centred header with a burger on every size, project page layout.
+   This file loads before style.css, so its rules win. */
+@font-face{font-family:"Figtree";font-weight:300 900;font-style:normal;font-display:swap;src:url("fonts/Figtree.woff2?v=1") format("woff2")}
+@layer th{
+html body,html body *{font-family:"Figtree",Helvetica,Arial,sans-serif!important}
+html body{--hh:63px!important}
+/* password page: nothing else shows, white text on black */
+html.locked .bar,html.locked .menu{display:none!important}
+#gate a{color:#fff!important}#gate input::placeholder{color:#a0a0a0!important;opacity:1!important}
+#gate .g-name{top:16px!important;font-size:25px!important;line-height:30px!important;font-weight:500!important}
+@media(max-width:1023px){#gate .g-name{top:12px!important;font-size:18px!important;line-height:22px!important}}
+/* header */
+html:not(.locked) .bar{display:grid!important}
+.bar{z-index:1030!important;grid-template-columns:minmax(63px,1fr) auto minmax(63px,1fr)!important;align-items:center!important;height:var(--hh)!important;padding:0 25px!important}
+.bar>a:first-child{grid-column:2!important;grid-row:1!important;margin:0!important;padding:0!important;height:auto!important;font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important;white-space:nowrap!important;text-align:center!important}
+.bar .bar-nav{display:none!important}
+.bar .bar-back{grid-column:1!important;grid-row:1!important;justify-self:start!important;display:flex!important;align-items:center!important;width:63px!important;height:var(--hh)!important;margin:0!important;padding:0!important}
+.bar .bar-back svg{display:block!important;width:26px!important;height:25px!important;margin-left:-1px!important;fill:currentColor!important}
+.bar .bar-burger{grid-column:3!important;grid-row:1!important;justify-self:end!important;display:block!important;position:relative!important;width:63px!important;height:var(--hh)!important;margin:0 -21px 0 0!important;padding:0!important;border:0!important;background:none!important;cursor:pointer!important}
+.bar .bar-burger::before{content:""!important;display:block!important}
+.bar .bar-burger span,.bar .bar-burger::before{position:absolute!important;left:21px!important;top:50%!important;width:21px!important;height:2px!important;margin:-1px 0 0!important;border-radius:0!important;opacity:1!important}
+.bar .bar-burger::before{background:currentColor!important;transition:opacity .1s ease .12s!important}
+.bar .bar-burger span:nth-child(1){transform:translateY(-7px)!important}
+.bar .bar-burger span:nth-child(2){transform:translateY(7px)!important}
+.bar .bar-burger span{transition:transform .22s cubic-bezier(.215,.61,.355,1)!important}
+.menu-open .bar .bar-burger::before{opacity:0!important}
+.menu-open .bar .bar-burger span:nth-child(1){transform:rotate(45deg)!important}
+.menu-open .bar .bar-burger span:nth-child(2){transform:rotate(-45deg)!important}
+.bar .bar-back,.bar .bar-burger{color:#404040!important}
+.menu-open .bar .bar-back{visibility:hidden!important}
+/* full-screen menu */
+html:not(.locked) .menu{display:block!important}
+.menu{position:fixed!important;z-index:1020!important;background:#fff!important;clip-path:none!important;-webkit-clip-path:none!important;inset:0!important;width:100%!important;height:100vh!important;height:100dvh!important;opacity:1!important;transform:translateY(-100%)!important;visibility:hidden!important;overflow:auto!important;transition:transform .8s cubic-bezier(.77,0,.175,1),visibility 0s linear .8s!important}
+.menu-open .menu{transform:none!important;visibility:visible!important;transition:transform .8s cubic-bezier(.77,0,.175,1),visibility 0s!important}
+.menu .menu-in{display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;min-height:100%!important;height:auto!important;padding:calc(var(--hh) + 20px) 25px!important;opacity:1!important;transform:none!important}
+.menu .menu-links,.menu .menu-foot{display:block!important;width:auto!important;margin:0!important;padding:0!important;border:0!important;text-align:center!important;opacity:1!important;transform:none!important}
+.menu .menu-links a,.menu .menu-foot a.menu-lab{display:block!important;margin:0!important;padding:0!important;border:0!important;font-size:70px!important;line-height:81px!important;font-weight:500!important;letter-spacing:0!important;text-align:center!important;text-decoration:none!important;opacity:1!important;transform:none!important;color:#404040!important;transition:opacity .4s ease!important}
+.menu .menu-foot .menu-lab{position:static!important}.menu .menu-foot .menu-lab::before{display:none!important}
+body:has(main.sx) .menu{background:#000!important}body:has(main.sx) .menu .menu-in a{color:#fff!important}
+body:has(main.sx) .bar :is(.bar-back,.bar-burger){color:#fff!important}
+.menu .menu-foot{order:0!important;align-self:center!important}
+.menu .menu-foot .menu-mail{display:none!important}
+@media(hover:hover){.menu .menu-in:hover a{opacity:.3!important}.menu .menu-in a:hover{opacity:1!important}}
+.menu a:focus-visible{opacity:1!important;outline:2px solid currentColor!important;outline-offset:4px!important}
+@media(max-width:1023px){html body{--hh:45px!important}
+.bar{grid-template-columns:minmax(45px,1fr) auto minmax(45px,1fr)!important}
+.bar>a:first-child{font-size:18px!important;line-height:22px!important}
+.bar .bar-back{width:45px!important}.bar .bar-back svg{width:20px!important;height:19px!important}
+.bar .bar-burger{width:45px!important;margin-right:-15px!important}
+.bar .bar-burger span,.bar .bar-burger::before{left:12px!important;width:18px!important}
+.bar .bar-burger span:nth-child(1){transform:translateY(-6px)!important}.bar .bar-burger span:nth-child(2){transform:translateY(6px)!important}
+.menu .menu-links a,.menu .menu-foot a.menu-lab{font-size:44px!important;line-height:56px!important}}
+@media(prefers-reduced-motion:reduce){.menu,.menu-open .menu,.bar .bar-burger span{transition:none!important}}
+html.menu-open body:not(:has(main.sx)) .bar{background:#fff!important}html.menu-open body:has(main.sx) .bar{background:#000!important}
+html.menu-open body:not(:has(main.sx)) .bar>a:first-child{color:#404040!important}html.menu-open body:not(:has(main.sx)) .bar .bar-burger span{background:#404040!important}
+html:not(.menu-open) .home-page:not(:has(main.sx)) .bar>a:first-child{color:#404040!important}html:not(.menu-open) .home-page:not(:has(main.sx)) .bar .bar-burger span{background:#404040!important}
+/* project pages */
+html:not(.cx-nav):not(.menu-open) .pv-page .bar{background:rgba(255,255,255,.72)!important;color:#404040!important}
+html:not(.cx-nav) .pv-page .bar>a:first-child,html.menu-open .pv-page .bar>a:first-child{color:#404040!important}
+html:not(.cx-nav) .pv-page .bar .bar-burger span,html.menu-open .pv-page .bar .bar-burger span{background:#404040!important}
+html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!important}
+.pj-h{padding:calc(var(--hh) + 75px) 25px 75px!important;background:#fff!important;text-align:center!important}
+.pj-h h1,.pj-h p{margin:0 auto!important;padding:0!important;width:auto!important;max-width:1043px!important;letter-spacing:0!important;text-align:center!important;text-wrap:balance!important;color:var(--pj,#404040)!important}
+.pj-h h1{font-size:40px!important;line-height:44px!important;font-weight:700!important}
+.pj-h p{margin-top:25px!important;font-size:25px!important;line-height:28px!important;font-weight:500!important}
+.pv-page .cx .mx-hero{width:auto!important;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;margin:0 25px!important}
+.pv-page .cx .cx-s,.pv-page .cx .cx-s.mx-in{padding:100px 25px!important}
+.pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in{width:auto!important;max-width:993px!important;margin-left:auto!important;margin-right:auto!important}
+.pv-page .cx h2{margin-bottom:25px!important;font-size:25px!important;line-height:30px!important;font-weight:700!important;letter-spacing:0!important}
+.pv-page .cx .cx-s .cx-tx p{font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important}
+.pv-page .cx .cx-s:not(.cx-dk) :is(h2,.cx-tx p){color:#404040!important}
+.pv-page .cx .cx-st{max-width:993px!important;margin:0 auto!important;font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important}
+.pv-page .cx .cx-in{display:block!important}
+.pv-page .cx ul.cx-dl{display:block!important;margin-top:25px!important}
+.pv-page .cx .cx-dl li{display:inline!important;margin:0!important;font-size:25px!important;line-height:30px!important;font-weight:500!important;color:var(--pj,#404040)!important}
+.pv-page .cx .cx-dl li:not(:last-child)::after{content:", "}
+.pv-page .cx .cx-bl{width:auto!important;margin:0 25px!important}
+.pv-page .cx .cx-m{margin-top:100px!important}
+.pv-page .cx .cx-cap{font-size:18px!important;line-height:22px!important;font-weight:500!important}
+@media(max-width:1023px){.pj-h{padding:calc(var(--hh) + 45px) 25px 45px!important}.pj-h h1{font-size:34px!important;line-height:38px!important}.pj-h p{margin-top:15px!important;font-size:18px!important;line-height:20px!important}
+.pv-page .cx .cx-s,.pv-page .cx .cx-s.mx-in{padding:75px 25px!important}
+.pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in{max-width:71%!important}.pv-page .cx .cx-in .cx-tx{max-width:none!important}
+.pv-page .cx h2,.pv-page .cx .cx-s .cx-tx p,.pv-page .cx .cx-dl li{font-size:18px!important;line-height:22px!important}
+.pv-page .cx .cx-st{max-width:71%!important;font-size:18px!important;line-height:22px!important}.pv-page .cx h2{margin-bottom:18px!important}.pv-page .cx ul.cx-dl{margin-top:18px!important}.pv-page .cx .cx-m{margin-top:75px!important}}
+@media(max-width:767px){.pj-h h1{font-size:24px!important;line-height:27px!important}
+.pv-page .cx .mx-hero{aspect-ratio:4/5!important}
+.pv-page .cx .cx-s,.pv-page .cx .cx-s.mx-in{padding:60px 25px!important}
+.pv-page .cx .cx-s :is(h2,.cx-tx,.cx-st),.pv-page .cx .cx-in{max-width:none!important}
+.pv-page .cx .cx-m{margin-top:45px!important}}
+}

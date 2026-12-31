@@ -10,6 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta name="robots" content="noindex,nofollow">
 <script src="/gate.js?v=3"></script>
+<link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="../style.css?v=529">
 <script>(function(){var d=document.documentElement,rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 addEventListener("pageshow",function(e){if(e.persisted)d.classList.remove("pg-out")});
@@ -21,7 +22,7 @@ if(u.origin!==location.origin||!/^https?:$/.test(u.protocol))return;
 if(u.pathname===location.pathname&&u.search===location.search)return;
 e.preventDefault();d.classList.add("pg-out");setTimeout(function(){location.href=u.href},300);setTimeout(function(){d.classList.remove("pg-out")},2500)})})()</script>
 </head><body class="pv-page ccc nw ref">
-<header class="bar"><a href="/" aria-label="Filippos Saltsidis, back to homepage">Filippos Saltsidis</a><nav class="bar-nav" aria-label="Main"><a class="bar-f bar-work" data-f="" href="/">Work</a><a class="bar-mail bar-serv" href="/services">Services</a><a class="bar-mail bar-about" href="/about">About</a><a class="bar-mail" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a></nav><button class="bar-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></header><div class="menu" id="menu" aria-hidden="true"><div class="menu-in"><nav class="menu-links" aria-label="Main"><a class="bar-f menu-f bar-work" data-f="" href="/">Work</a><a class="menu-f" href="/services">Services</a><a class="menu-f" href="/about">About</a></nav><div class="menu-foot"><a class="menu-lab" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a><a class="menu-mail" href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></div></div></div><script>
+<header class="bar"><a href="/" aria-label="Filippos Saltsidis, back to homepage">Filippos Saltsidis</a><a class="bar-back" href="/" aria-label="Back to all projects"><svg viewBox="2.833 0 26.5 25.333" aria-hidden="true"><path d="M23.791 13.647H6.784l5.57-5.57-1.705-1.705-7.396 7.396a1.61 1.61 0 0 0 0 2.169l7.396 7.396 1.705-1.705-5.57-5.57h17.007v-2.411z"/></svg></a><button class="bar-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></header><div class="menu" id="menu" aria-hidden="true"><div class="menu-in"><nav class="menu-links" aria-label="Main"><a class="bar-f menu-f bar-work" data-f="" href="/">Work</a><a class="menu-f" href="/services">Services</a><a class="menu-f" href="/about">About</a></nav><div class="menu-foot"><a class="menu-lab" data-contact href="mailto:filipposaltsidis@icloud.com">Get in touch</a><a class="menu-mail" href="mailto:filipposaltsidis@icloud.com">filipposaltsidis@icloud.com</a></div></div></div><script>
 (function(){var b=document.querySelector(".bar-burger"),m=document.getElementById("menu");if(!b||!m)return;var h=document.documentElement,mq=window.matchMedia("(min-width:1250px)");
 function set(o){h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");m.setAttribute("aria-hidden",o?"false":"true")}
 b.addEventListener("click",function(){set(!h.classList.contains("menu-open"))});
@@ -31,8 +32,8 @@ if(mq.addEventListener)mq.addEventListener("change",function(e){if(e.matches)set
 window.addEventListener("pageshow",function(){set(false)});})();
 </script>
 <div class="leftbar" aria-hidden="true"></div><div class="rightbar" aria-hidden="true"></div><div class="bottombar" aria-hidden="true"></div>
-<main class="pv nwm">
-<h1 class="sr">Moxie</h1>
+<main class="pv nwm" style="--pj:#015e5d">
+<header class="pj-h"><h1>A business game for young people</h1><p>Moxie</p></header>
 <style>@layer cx{
 .cx{--g:16px!important;color:#050411!important;background:#fff!important;margin:0!important;padding:0!important}
 .cx *{box-sizing:border-box!important}
@@ -135,13 +136,12 @@ html.mx-top.mx-w:not(.menu-open) .bar-burger span{background:#fff!important}
 html.cx-nav:not(.menu-open) .bar{background:rgba(1,94,93,.78)!important}}</style><div class="cx">
 <style>@layer cx{@media(max-width:767px){.cx .mx-hero{height:auto!important;min-height:0!important;aspect-ratio:4/5!important}}}</style><div class="mx-hero"><video class="mx-v" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="A looping film: What&#39;s your idea? in large type, with giant letter m shapes from the Moxie logo sliding over it. Inside each one the words change: teal with spreading lime lines, yellow with the words cut into strips, lavender with stacked copies"></video></div>
 <script>(function(){var v=document.querySelector(".mx-v"),r=document.documentElement,tall=null,rm=matchMedia("(prefers-reduced-motion: reduce)").matches,on=true;
-function pick(){var t=innerWidth/innerHeight<.8;if(t===tall)return;tall=t;var n=t?"../img/moxie-m-idea":"../img/moxie-idea";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
+function pick(){var t=innerWidth<768;if(t===tall)return;tall=t;var n=t?"../img/moxie-m-idea":"../img/moxie-idea";v.poster=n+"-poster.jpg?v=1";if(!rm){v.src=n+".mp4?v=1";v.load();go()}}
 function go(){if(rm||!on||document.hidden)return;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
 function top(){r.classList.toggle("mx-top",scrollY<=8)}
 pick();top();addEventListener("resize",pick);addEventListener("scroll",top,{passive:true});addEventListener("pageshow",top);
 if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[0].isIntersecting;on?go():v.pause()},{threshold:.05}).observe(v);
 document.addEventListener("visibilitychange",go);["touchstart","click"].forEach(function(e){addEventListener(e,go,{once:true,passive:true})})})();</script>
-<section class="cx-s mx-tt"><p class="mx-t" aria-hidden="true">Moxie, a business game for young people</p></section>
 <section class="cx-s mx-in"><div class="cx-in"><div class="cx-tx"><p>Moxie is a business simulation for young people. You choose an idea for a business, then answer scenarios that test it. Each answer changes your budget, your customers and your score. The project was first presented in 2018 as Become Busy, with a poster and a workshop. In 2026 I designed it again as a concept, with a new name, new type and new colours.</p></div><ul class="cx-dl"><li>Branding</li><li>UX/UI Design</li><li>Motion</li></ul></div></section>
 <section class="cx-s"><h2>One question at a time</h2><div class="cx-tx"><p>The question is the biggest thing on the screen, with three answers below it. On desktop your business stays beside the question, so you can check your budget before you decide.</p></div><div class="cx-m"><figure class="cx-f cx-fr"><picture><img src="../img/moxie-desk.png?v=13" alt="The scenario on desktop: a supplier raises prices by 15 percent just before your launch, with three answers below, and the budget, customers, score and risks in a lime panel on the right" width="2880" height="1800" loading="lazy" decoding="async"></picture></figure></div></section>
 <figure class="cx-f cx-bl"><picture><source media="(max-width:767px)" srcset="../img/moxie-m-bag.jpg?v=13" width="1170" height="1400"><img src="../img/moxie-bag.jpg?v=13" alt="A person carrying a teal cotton tote bag with the moxie logo in lime at the top right, and What&#39;s your idea? A business game for young people at the bottom" width="3200" height="2000" loading="lazy" decoding="async"></picture></figure><section class="cx-s"><h2>Typography and colour</h2><div class="cx-tx"><p>Moulin sets the logo, the questions and the numbers. FT Aktual sets the answers and the small text. The page stays white, and colour marks the parts that matter: your choice, your budget and the reason why.</p></div></section>
