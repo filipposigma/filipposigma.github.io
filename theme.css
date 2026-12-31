@@ -36,8 +36,6 @@ html:not(.locked) .menu{display:block!important}
 .menu .menu-links,.menu .menu-foot{display:block!important;width:auto!important;margin:0!important;padding:0!important;border:0!important;text-align:center!important;opacity:1!important;transform:none!important}
 .menu .menu-links a,.menu .menu-foot a.menu-lab{display:block!important;margin:0!important;padding:0!important;border:0!important;font-size:70px!important;line-height:81px!important;font-weight:500!important;letter-spacing:0!important;text-align:center!important;text-decoration:none!important;opacity:1!important;transform:none!important;color:#404040!important;transition:opacity .4s ease!important}
 .menu .menu-foot .menu-lab{position:static!important}.menu .menu-foot .menu-lab::before{display:none!important}
-body:has(main.sx) .menu{background:#000!important}body:has(main.sx) .menu .menu-in a{color:#fff!important}
-body:has(main.sx) .bar :is(.bar-back,.bar-burger){color:#fff!important}
 .menu .menu-foot{order:0!important;align-self:center!important}
 .menu .menu-foot .menu-mail{display:none!important}
 @media(hover:hover){.menu .menu-in:hover a{opacity:.3!important}.menu .menu-in a:hover{opacity:1!important}}
@@ -51,9 +49,14 @@ body:has(main.sx) .bar :is(.bar-back,.bar-burger){color:#fff!important}
 .bar .bar-burger span:nth-child(1){transform:translateY(-6px)!important}.bar .bar-burger span:nth-child(2){transform:translateY(6px)!important}
 .menu .menu-links a,.menu .menu-foot a.menu-lab{font-size:44px!important;line-height:56px!important}}
 @media(prefers-reduced-motion:reduce){.menu,.menu-open .menu,.bar .bar-burger span{transition:none!important}}
-html.menu-open body:not(:has(main.sx)) .bar{background:#fff!important}html.menu-open body:has(main.sx) .bar{background:#000!important}
-html.menu-open body:not(:has(main.sx)) .bar>a:first-child{color:#404040!important}html.menu-open body:not(:has(main.sx)) .bar .bar-burger span{background:#404040!important}
-html:not(.menu-open) .home-page:not(:has(main.sx)) .bar>a:first-child{color:#404040!important}html:not(.menu-open) .home-page:not(:has(main.sx)) .bar .bar-burger span{background:#404040!important}
+html.menu-open body .bar{background:#fff!important}
+html.menu-open body .bar>a:first-child{color:#404040!important}html.menu-open body .bar .bar-burger span{background:#404040!important}
+html:not(.menu-open) .home-page .bar>a:first-child{color:#404040!important}html:not(.menu-open) .home-page .bar .bar-burger span{background:#404040!important}
+/* About and Services: white, like the rest of the site */
+html:not(.locked):has(main.sx),html:not(.locked) body:has(main.sx){background:#fff!important;background-color:#fff!important}
+html:not(.mx-top):not(.menu-open) body:has(main.sx) .bar{background:rgba(255,255,255,.72)!important}
+.sx :is(h1,h1 span,h2,h3,p,li span){color:#404040!important}
+.sx a{color:#707072!important}.sx a:hover,.sx a:focus-visible{color:#000!important}.sx a:focus-visible{outline-color:#404040!important}
 /* project pages */
 html:not(.cx-nav):not(.menu-open) .pv-page .bar{background:rgba(255,255,255,.72)!important;color:#404040!important}
 html:not(.cx-nav) .pv-page .bar>a:first-child,html.menu-open .pv-page .bar>a:first-child{color:#404040!important}
