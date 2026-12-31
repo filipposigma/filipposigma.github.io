@@ -15,7 +15,7 @@ html:not(.locked) .bar{display:grid!important}
 .bar>a:first-child{grid-column:2!important;grid-row:1!important;margin:0!important;padding:0!important;height:auto!important;font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important;white-space:nowrap!important;text-align:center!important}
 .bar .bar-nav{display:none!important}
 .bar .bar-back{grid-column:1!important;grid-row:1!important;justify-self:start!important;display:flex!important;align-items:center!important;width:63px!important;height:var(--hh)!important;margin:0!important;padding:0!important}
-.bar .bar-back svg{display:block!important;width:26px!important;height:25px!important;margin-left:-1px!important;fill:currentColor!important}
+.bar .bar-back svg{display:block!important;width:20px!important;height:14px!important;margin:0!important;fill:none!important;stroke:currentColor!important;stroke-width:2px!important;stroke-linecap:round!important;stroke-linejoin:round!important}
 .bar .bar-burger{grid-column:3!important;grid-row:1!important;justify-self:end!important;display:block!important;position:relative!important;width:63px!important;height:var(--hh)!important;margin:0 -21px 0 0!important;padding:0!important;border:0!important;background:none!important;cursor:pointer!important}
 /* burger: two round lines, 20px and 14px wide, 2px thick, 8px apart; they turn into an X */
 .bar .bar-burger::before{display:none!important}
@@ -25,8 +25,8 @@ html:not(.locked) .bar{display:grid!important}
 .menu-open .bar .bar-burger span:nth-child(1){transform:rotate(45deg)!important}
 .menu-open .bar .bar-burger span:nth-child(2){width:20px!important;transform:rotate(-45deg)!important}
 .bar .bar-back,.bar .bar-burger{color:#404040!important}
-.pv-page .bar .bar-back,.pv-page .bar .bar-back svg,.pv-page .bar .bar-back svg *{color:#404040!important;fill:#404040!important}
-html.cx-nav:not(.menu-open) .pv-page .bar .bar-back svg,html.cx-nav:not(.menu-open) .pv-page .bar .bar-back svg *{color:#fff!important;fill:#fff!important}
+.pv-page .bar .bar-back,.pv-page .bar .bar-back svg,.pv-page .bar .bar-back svg *{color:#404040!important;fill:none!important;stroke:#404040!important}
+html.cx-nav:not(.menu-open) .pv-page .bar .bar-back svg,html.cx-nav:not(.menu-open) .pv-page .bar .bar-back svg *{color:#fff!important;fill:none!important;stroke:#fff!important}
 .menu-open .bar .bar-back{visibility:hidden!important}
 /* full-screen menu */
 html:not(.locked) .menu{display:block!important}
@@ -43,7 +43,7 @@ html:not(.locked) .menu{display:block!important}
 @media(max-width:1023px){html body{--hh:45px!important}
 .bar{grid-template-columns:minmax(45px,1fr) auto minmax(45px,1fr)!important}
 .bar>a:first-child{font-size:18px!important;line-height:22px!important}
-.bar .bar-back{width:45px!important}.bar .bar-back svg{width:20px!important;height:19px!important}
+.bar .bar-back{width:45px!important}
 .bar .bar-burger{width:45px!important;margin-right:-15px!important}
 .bar .bar-burger span{left:10px!important}
 .menu .menu-links a,.menu .menu-foot a.menu-lab{font-size:44px!important;line-height:56px!important}}
@@ -90,7 +90,6 @@ html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!
    75px between text and pictures, 15px between pictures */
 @media(max-width:767px){
 .bar{padding:0 15px!important}
-.bar .bar-back svg{width:15px!important;height:15px!important;margin-left:0!important}
 .menu .menu-in{padding:calc(var(--hh) + 30px) 15px var(--hh)!important}
 .menu .menu-links a,.menu .menu-foot a.menu-lab{font-size:26px!important;line-height:48px!important}
 main.hg:not(.sx){padding:calc(var(--hh) + 45px) 15px 75px!important}
