@@ -1,8 +1,8 @@
-/* Theme (Dec 2026): Figtree type, centred header with a burger on every size, project page layout.
+/* Theme (Dec 2026): Suisse Intl type (Regular only), centred header with a burger on every size, project page layout.
    This file loads before style.css, so its rules win. */
-@font-face{font-family:"Figtree";font-weight:300 900;font-style:normal;font-display:swap;src:url("fonts/Figtree.woff2?v=1") format("woff2")}
+@font-face{font-family:"Suisse Intl";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/SuisseIntl-Regular-WebM.woff2?v=1") format("woff2")}
 @layer th{
-html body,html body *{font-family:"Figtree",Helvetica,Arial,sans-serif!important}
+html body,html body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important;font-synthesis:none!important}
 html body{--hh:63px!important}
 /* password page: nothing else shows, white text on black */
 html.locked .bar,html.locked .menu{display:none!important}
@@ -68,7 +68,9 @@ html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!
 .pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in{width:auto!important;max-width:993px!important;margin-left:auto!important;margin-right:auto!important}
 .pv-page .cx h2{margin-bottom:25px!important;font-size:25px!important;line-height:30px!important;font-weight:700!important;letter-spacing:0!important}
 .pv-page .cx .cx-s .cx-tx p{font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important}
-.pv-page .cx .cx-s:not(.cx-dk) :is(h2,.cx-tx p){color:#404040!important}
+.pv-page .cx .cx-s:not(.cx-dk) .cx-tx p{color:#404040!important}
+/* one weight only, so section titles use the project colour to stand out */
+.pv-page .cx .cx-s:not(.cx-dk) h2{color:var(--pj,#404040)!important}
 .pv-page .cx .cx-st{max-width:993px!important;margin:0 auto!important;font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important}
 .pv-page .cx .cx-in{display:block!important}
 .pv-page .cx ul.cx-dl{display:block!important;margin-top:25px!important}
