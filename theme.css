@@ -1,14 +1,16 @@
-/* Theme (Dec 2026): Suisse Intl type (Regular only), centred header with a burger on every size, project page layout.
+/* Theme (Dec 2026): Figtree type (Medium everywhere), centred header with a burger on every size, project page layout.
    This file loads before style.css, so its rules win. */
-@font-face{font-family:"Suisse Intl";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/SuisseIntl-Regular-WebM.woff2?v=1") format("woff2")}
+@font-face{font-family:"Figtree";font-weight:300 900;font-style:normal;font-display:swap;src:url("fonts/Figtree.woff2?v=1") format("woff2")}
 @layer th{
-html body,html body *{font-family:"Suisse Intl",Helvetica,Arial,sans-serif!important;font-synthesis:none!important}
+html body,html body *{font-family:"Figtree",Helvetica,Arial,sans-serif!important;font-weight:500!important;font-synthesis:none!important}
 html body{--hh:63px!important}
 /* password page: nothing else shows, white text on black */
 html.locked .bar,html.locked .menu{display:none!important}
 #gate a{color:#fff!important}#gate input::placeholder{color:#a0a0a0!important;opacity:1!important}
 #gate .g-name{top:16px!important;font-size:25px!important;line-height:30px!important;font-weight:500!important}
 @media(max-width:1023px){#gate .g-name{top:12px!important;font-size:18px!important;line-height:22px!important}}
+@media(min-width:768px) and (max-width:1023px){#gate .g-txt,#gate .g-mail,#gate .g-mail a{font-size:30px!important;line-height:36px!important}}
+@media(max-width:374px){#gate .g-mail,#gate .g-mail a{font-size:21px!important;line-height:26px!important}}
 /* header */
 html:not(.locked) .bar{display:grid!important}
 .bar{z-index:1030!important;grid-template-columns:minmax(63px,1fr) auto minmax(63px,1fr)!important;align-items:center!important;height:var(--hh)!important;padding:0 25px!important}
@@ -63,12 +65,12 @@ html:not(.cx-nav) .pv-page .bar .bar-burger span,html.menu-open .pv-page .bar .b
 html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!important}
 .pj-h{padding:calc(var(--hh) + 75px) 25px 75px!important;background:#fff!important;text-align:center!important}
 .pj-h h1,.pj-h p{margin:0 auto!important;padding:0!important;width:auto!important;max-width:1043px!important;letter-spacing:0!important;text-align:center!important;text-wrap:balance!important;color:var(--pj,#404040)!important}
-.pj-h h1{font-size:40px!important;line-height:44px!important;font-weight:700!important}
+.pj-h h1{font-size:40px!important;line-height:44px!important;font-weight:500!important}
 .pj-h p{margin-top:25px!important;font-size:25px!important;line-height:28px!important;font-weight:500!important}
 .pv-page .cx .mx-hero{width:auto!important;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;margin:0 25px!important}
 .pv-page .cx .cx-s,.pv-page .cx .cx-s.mx-in{padding:100px 25px!important}
 .pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in{width:auto!important;max-width:993px!important;margin-left:auto!important;margin-right:auto!important}
-.pv-page .cx h2{margin-bottom:25px!important;font-size:25px!important;line-height:30px!important;font-weight:700!important;letter-spacing:0!important}
+.pv-page .cx h2{margin-bottom:25px!important;font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important}
 .pv-page .cx .cx-s .cx-tx p{font-size:25px!important;line-height:30px!important;font-weight:500!important;letter-spacing:0!important}
 .pv-page .cx .cx-s:not(.cx-dk) .cx-tx p{color:#404040!important}
 /* one weight only, so section titles use the project colour to stand out */
