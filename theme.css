@@ -58,6 +58,12 @@ html:not(.locked):has(main.sx),html:not(.locked) body:has(main.sx){background:#f
 html:not(.mx-top):not(.menu-open) body:has(main.sx) .bar{background:rgba(255,255,255,.72)!important}
 .sx :is(h1,h1 span,h2,h3,p,li span){color:#404040!important}
 .sx a{color:#404040!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:.18em!important}.sx a:hover,.sx a:focus-visible{color:#000!important}.sx a:focus-visible{outline-color:#404040!important}
+/* About and Services title: centred, same size and spacing as the project titles */
+.sx{padding-top:calc(var(--hh) + 75px)!important}
+.sx h1{margin:0 auto!important;text-align:center!important;font-size:40px!important;line-height:44px!important;letter-spacing:0!important}.sx h1 span{display:inline!important}
+.sx h1+.sx-g{margin-top:100px!important}
+@media(max-width:1023px){.sx{padding-top:calc(var(--hh) + 45px)!important}.sx h1{font-size:34px!important;line-height:38px!important}.sx h1+.sx-g{margin-top:75px!important}}
+@media(max-width:767px){.sx h1{font-size:24px!important;line-height:26.4px!important}}
 /* one text colour everywhere, black at 75% like the reference (#404040 on white). Only titles on project pages use the project colour */
 .hg-grid :is(.hg-txt,.hg-t1){color:#404040!important}
 .home-page main:not(.sx) :is(.hm-lead,a:not(.hg-grid a)){color:#404040!important}
