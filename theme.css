@@ -99,6 +99,14 @@ html.cx-nav:not(.menu-open) .pv-page .bar :is(.bar-back,.bar-burger){color:#fff!
 .pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in{max-width:71%!important}.pv-page .cx .cx-in .cx-tx{max-width:none!important}
 .pv-page .cx h2,.pv-page .cx .cx-s .cx-tx p,.pv-page .cx .cx-dl li{font-size:18px!important;line-height:22px!important}
 .pv-page .cx .cx-st{max-width:71%!important;font-size:18px!important;line-height:22px!important}.pv-page .cx h2{margin-bottom:18px!important}.pv-page .cx ul.cx-dl{margin-top:18px!important}.pv-page .cx .cx-m{margin-top:75px!important}}
+/* project details at the end of a page, same as the reference: 15px (13px on tablet and phone), two columns, lighter grey */
+.pv-page .colo{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:25px!important;width:auto!important;max-width:993px!important;margin:0 auto!important;padding:50px 0 100px!important;background:none!important}
+.pv-page .colo p{margin:0 0 15px!important;padding:0!important;max-width:none!important;width:auto!important;font-size:15px!important;line-height:18px!important;letter-spacing:0!important;text-align:left!important;color:#707070!important}
+@media(min-width:1500px){.pv-page .colo{max-width:1038px!important}}
+@media(max-width:1023px){.pv-page .colo{max-width:calc((100% - 50px)*.71)!important;padding:50px 0 75px!important}.pv-page .colo p{margin-bottom:13px!important;font-size:13px!important;line-height:15.6px!important}}
+@media(max-width:767px){.pv-page .colo{display:block!important;max-width:none!important;margin:0 30px!important;padding:30px 0 62px!important}.pv-page .colo.colo-b{margin-top:-75px!important}}
+.pv-page .colo.colo-a{position:relative!important;margin-top:-100px!important}
+@media(max-width:1023px){.pv-page .colo.colo-a{margin-top:-75px!important}}
 /* desktop side margins, same as the reference: 25px, and from 1500px wide the page stops at 1450px and stays centred */
 @media(min-width:1500px){.pv-page .cx .cx-s :is(h2,.cx-tx),.pv-page .cx .cx-in,.pv-page .cx .cx-st{max-width:1038px!important}.pj-h h1,.pj-h p{max-width:1050px!important}}
 @media(min-width:1250px){html body{--dm:max(25px,calc(50% - 725px))!important}
